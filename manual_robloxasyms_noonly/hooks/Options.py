@@ -353,6 +353,7 @@ class JOMAExclude(OptionSet):
         "sniper",
         "vocalist",
         "sherrif",
+        "poltergeist",
         "spotter",
         "dullahan",
         "anarchist",

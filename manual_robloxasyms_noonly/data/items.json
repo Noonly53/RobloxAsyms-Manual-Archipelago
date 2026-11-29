@@ -1943,6 +1943,16 @@
       "count": 1,
       "progression": true
     },
+    {
+      "name": "Poltergeist",
+      "category": [
+		"All Survivors",
+        "JOMA Survivors",
+        "JOMA"
+      ],
+      "count": 1,
+      "progression": true
+    },
 	{
       "name": "Spotter",
       "category": [

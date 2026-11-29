@@ -164,6 +164,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
         "knight": "Knight Tasks",
         "maniac": "Maniac Tasks",
         "wrecker": "Wrecker Tasks",
+        "poltergeist": "Poltergeist Tasks",
         "spotter": "Spotter Tasks",
         "dullahan": "Dullahan Tasks",
         "anarchist": "Anarchist Tasks",
@@ -363,7 +364,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
         # Pursuit
         "Dante", "Mikaela", "Nyan", "Fukatsuki", "Crafter", "Vinnie", "Tac9", "Roflpix", "The Kit",
         # Joma
-        "Noob (JOMA)", "Doctor", "Jester", "Assistant", "Brawler", "Firefighter", "Shielder", "Knight", "Maniac", "Wrecker", "Guest (JOMA)", "Hemomancer", "Sniper", "Vocalist", "Sherrif"
+        "Noob (JOMA)", "Doctor", "Jester", "Assistant", "Brawler", "Firefighter", "Shielder", "Knight", "Maniac", "Wrecker", "Guest (JOMA)", "Hemomancer", "Sniper", "Vocalist", "Sherrif", "Poltergeist"
     ]
 
     Kill_Map = [
@@ -393,7 +394,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
         # Pick up to `count` unique names from pool, without mutating pool or crashing on oversized counts.
         available = [name for name in pool if name in pool_names and name not in never_pick]
         count = max(0, min(count, len(available)))
-        return world.random.sample(pool, count)
+        return world.random.sample(available, count)
 
     override_survivors = get_option_value(multiworld, player, "Override_Starting_Survivors")
     override_killers = get_option_value(multiworld, player, "Override_Starting_Killers")
@@ -626,7 +627,8 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
             "hemomancer": "|Hemomancer|",
             "sniper": "|Sniper|",
             "vocalist": "|Vocalist|",
-            "sherrif": "|Sherrif|"
+            "sherrif": "|Sherrif|",
+            "poltergeist": "|Poltergeist|"
         }
         for character, requirement in requiresjoma.items():
             if character not in world.options.JOMA_Exclude.value:
@@ -830,6 +832,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
             "sniper": "|Sniper|",
             "vocalist": "|Vocalist|",
             "sherrif": "|Sherrif|",
+            "poltergeist": "|Poltergeist|",
             "spotter": "|Spotter|",
             "dullahan": "|Dullahan|",
             "anarchist": "|Anarchist|",

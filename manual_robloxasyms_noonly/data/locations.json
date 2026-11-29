@@ -42,15 +42,6 @@
       "victory": true
     },
     {
-      "name": "Win 10 times (Civilian)",
-      "category": [
-        "DoD",
-        "Civilian Tasks"
-      ],
-      "region": "DoD_S",
-      "requires": "|@DoD Movesets|"
-    },
-    {
       "name": "Stun the killer 20 times",
       "category": [
         "DoD",
@@ -1176,15 +1167,6 @@
       "requires": "|Noob (Forsaken)| OR (|Bloxy Cola| and |GhostBurger|)"
     },
     {
-      "name": "Win 3 times as Noob (Forsaken)",
-      "category": [
-        "Forsaken",
-        "Noob (Forsaken) Tasks"
-      ],
-      "region": "Forsaken_S",
-      "requires": "|Noob (Forsaken)| OR (|Bloxy Cola| and |Slateskin Potion| and |GhostBurger|)"
-    },
-    {
       "name": "Throw a pizza on top of a teammate 3 times",
       "category": [
         "Forsaken",
@@ -1219,15 +1201,6 @@
       ],
       "region": "Forsaken_S",
       "requires": "|Elliot| or |Pizza Toss|"
-    },
-    {
-      "name": "Win 3 times as Elliot",
-      "category": [
-        "Forsaken",
-        "Elliot Tasks"
-      ],
-      "region": "Forsaken_S",
-      "requires": "|Elliot| OR (|Pizza Toss| and |Rush Hour|)"
     },
     {
       "name": "Stun the killer 5 times",
@@ -1266,15 +1239,6 @@
       "requires": "|Shedletsky| or |Slash|"
     },
     {
-      "name": "Win 3 times as Shedletsky",
-      "category": [
-        "Forsaken",
-        "Shedletsky Tasks"
-      ],
-      "region": "Forsaken_S",
-      "requires": "|Shedletsky| OR (|Slash| and |Fried Chicken|)"
-    },
-    {
       "name": "Reach a stack of Resonance 3",
       "category": [
         "Forsaken",
@@ -1309,15 +1273,6 @@
       ],
       "region": "Forsaken_S",
       "requires": "|Jane Doe| or |Crystal Pitch|"
-    },
-    {
-      "name": "Win 3 times as Jane Doe",
-      "category": [
-        "Forsaken",
-        "Jane Doe Tasks"
-      ],
-      "region": "Forsaken_S",
-      "requires": "|Jane Doe| OR (|Crystal Pitch| and |Hatchet|)"
     },
     {
       "name": "Land 5 trickstabs",
@@ -1366,15 +1321,6 @@
       "requires": "|Two Time| OR (|Sacrificial Dagger| and |Ritual|)"
     },
     {
-      "name": "Win 3 times as Two Time",
-      "category": [
-        "Forsaken",
-        "Two Time Tasks"
-      ],
-      "region": "Forsaken_S",
-      "requires": "|Two Time| OR (|Sacrificial Dagger| and |Crouch| and |Pray| and |Ritual|)"
-    },
-    {
       "name": "Gain +20 overheal with Guest's Block ability",
       "category": [
         "Forsaken",
@@ -1421,15 +1367,6 @@
       "requires": "|Guest 1337| OR (|Guest Punch| and |Guest Block|)"
     },
     {
-      "name": "Win 3 times as Guest 1337",
-      "category": [
-        "Forsaken",
-        "Guest 1337 Tasks"
-      ],
-      "region": "Forsaken_S",
-      "requires": "|Guest 1337| OR (|Guest Block| and |Charge| and |Guest Punch|)"
-    },
-    {
       "name": "Land Plasma Beam 10 times",
       "category": [
         "Forsaken",
@@ -1466,15 +1403,6 @@
       "requires": "|Dusekkar| or |Plasma Beam|"
     },
     {
-      "name": "Win 3 times as Dusekkar",
-      "category": [
-        "Forsaken",
-        "Dusekkar Tasks"
-      ],
-      "region": "Forsaken_S",
-      "requires": "|Dusekkar| OR (|Plasma Beam| and |Spawn Protection|)"
-    },
-    {
       "name": "Blind the killer fully with tripmines 5 times",
       "category": [
         "Forsaken",
@@ -1509,15 +1437,6 @@
       ],
       "region": "Forsaken_S",
       "requires": "|Taph| or |Taph Tripwire|"
-    },
-    {
-      "name": "Win 3 times as Taph",
-      "category": [
-        "Forsaken",
-        "Taph Tasks"
-      ],
-      "region": "Forsaken_S",
-      "requires": "|Taph| OR (|Subspace Tripmine| and |Taph Tripwire|)"
     },
     {
       "name": "Get all 3 spray paints down",
@@ -1565,15 +1484,6 @@
       "requires": "|Veeronica| or |Activate Battery|"
     },
     {
-      "name": "Win 3 times as Veeronica",
-      "category": [
-        "Forsaken",
-        "Veeronica Tasks"
-      ],
-      "region": "Forsaken_S",
-      "requires": "|Veeronica| OR (|Vandalism| and |Sk8| and |Broadcast| and |Activate Battery|)"
-    },
-    {
       "name": "Reroll above 110HP",
       "category": [
         "Forsaken",
@@ -1608,15 +1518,6 @@
       ],
       "region": "Forsaken_S",
       "requires": "|Chance| OR (|Coin Flip| and |One Shot| and |Hat Fix|)"
-    },
-    {
-      "name": "Win 3 times as Chance",
-      "category": [
-        "Forsaken",
-        "Chance Tasks"
-      ],
-      "region": "Forsaken_S",
-      "requires": "|Chance| OR (|Coin Flip| and |One Shot| and |Chance Reroll| and |Hat Fix|)"
     },
     {
       "name": "Fool the killer with a clone",
@@ -1655,24 +1556,6 @@
       "requires": "|007n7| or |C00LGUI|"
     },
     {
-      "name": "Win 3 times as 007n7",
-      "category": [
-        "Forsaken",
-        "007n7 Tasks"
-      ],
-      "region": "Forsaken_S",
-      "requires": "|007n7| OR (|Clone| and |C00LGUI| and |Inject|)"
-    },
-    {
-      "name": "Win 3 times as Builderman",
-      "category": [
-        "Forsaken",
-        "Builderman Tasks"
-      ],
-      "region": "Forsaken_S",
-      "requires": "|Builderman| OR (|Sentry| and |Dispenser| and |Carry|)"
-    },
-    {
       "name": "Deal 50 total damage with a Sentry",
       "category": [
         "Forsaken",
@@ -1707,6 +1590,42 @@
       ],
       "region": "Forsaken_S",
       "requires": "|Builderman| or |Dispenser|"
+    },
+    {
+      "name": "Inspire three Survivors fully with one use",
+      "category": [
+        "Forsaken",
+        "Helperbot Tasks"
+      ],
+      "region": "Forsaken_S",
+      "requires": "|Helperbot| OR |Inspire|"
+    },
+    {
+      "name": "Hit 3+ Survivors with one Pulse use",
+      "category": [
+        "Forsaken",
+        "Helperbot Tasks"
+      ],
+      "region": "Forsaken_S",
+      "requires": "|Helperbot| OR |Pulse|"
+    },
+    {
+      "name": "Land a level 3 pulse on a Survivor",
+      "category": [
+        "Forsaken",
+        "Helperbot Tasks"
+      ],
+      "region": "Forsaken_S",
+      "requires": "|Helperbot| OR {|Pulse| AND |Inspire|}"
+    },
+    {
+      "name": "Use Pulse 5 times",
+      "category": [
+        "Forsaken",
+        "Helperbot Tasks"
+      ],
+      "region": "Forsaken_S",
+      "requires": "|Helperbot| OR {|Pulse| AND |Inspire|}"
     },
     {
       "name": "Land Behead on 2 people at once",
@@ -7066,6 +6985,114 @@
         "JOMA"
       ],
       "requires": "|Hemomancer|"
+    },
+    {
+      "name": "Land Crash with full Rage",
+      "region": "JOMA_Survivor",
+      "category": [
+		"Maniac Tasks",
+        "JOMA"
+      ],
+      "requires": "|Maniac|"
+    },
+    {
+      "name": "Land Swing 20 times",
+      "region": "JOMA_Survivor",
+      "category": [
+		"Maniac Tasks",
+        "JOMA"
+      ],
+      "requires": "|Maniac|"
+    },
+    {
+      "name": "Land Shoulder Bash on an Adversary 10 times",
+      "region": "JOMA_Survivor",
+      "category": [
+		"Maniac Tasks",
+        "JOMA"
+      ],
+      "requires": "|Maniac|"
+    },
+    {
+      "name": "Shoulder Bash an Adversary's weak point",
+      "region": "JOMA_Survivor",
+      "category": [
+		"Maniac Tasks",
+        "JOMA"
+      ],
+      "requires": "|Maniac|"
+    },
+    {
+      "name": "Shotgun an Adversary or Abberant 10 times",
+      "region": "JOMA_Survivor",
+      "category": [
+		"Wrecker Tasks",
+        "JOMA"
+      ],
+      "requires": "|Wrecker|"
+    },
+    {
+      "name": "Land an Overcharged Launcher on an Adversary or Abberant",
+      "region": "JOMA_Survivor",
+      "category": [
+		"Wrecker Tasks",
+        "JOMA"
+      ],
+      "requires": "|Wrecker|"
+    },
+    {
+      "name": "Explode yourself and an Adversary with a Grenade",
+      "region": "JOMA_Survivor",
+      "category": [
+		"Wrecker Tasks",
+        "JOMA"
+      ],
+      "requires": "|Wrecker|"
+    },
+    {
+      "name": "Blow up an Adversary 5 times with a Grenade",
+      "region": "JOMA_Survivor",
+      "category": [
+		"Wrecker Tasks",
+        "JOMA"
+      ],
+      "requires": "|Wrecker|"
+    },
+    {
+      "name": "Land Soulstorm on an Adversary",
+      "region": "JOMA_Survivor",
+      "category": [
+		"Poltergeist Tasks",
+        "JOMA"
+      ],
+      "requires": "|Poltergeist|"
+    },
+    {
+      "name": "Punch an Adversary off an edge with Force Fist",
+      "region": "JOMA_Survivor",
+      "category": [
+		"Poltergeist Tasks",
+        "JOMA"
+      ],
+      "requires": "|Poltergeist|"
+    },
+    {
+      "name": "Hit 3 or more Killers with one Clipthrough use",
+      "region": "JOMA_Survivor",
+      "category": [
+		"Poltergeist Tasks",
+        "JOMA"
+      ],
+      "requires": "|Poltergeist|"
+    },
+    {
+      "name": "Heal yourself 30 HP by switching Hosts",
+      "region": "JOMA_Survivor",
+      "category": [
+		"Poltergeist Tasks",
+        "JOMA"
+      ],
+      "requires": "|Poltergeist|"
     },
 	{
       "name": "Land Seer 5 times on pull mode",
