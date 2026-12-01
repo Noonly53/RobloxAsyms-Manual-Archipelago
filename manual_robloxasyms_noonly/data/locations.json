@@ -821,7 +821,7 @@
       "requires": "|Forsaken - Elliot|"
     },
     {
-      "name": "As Builderman, ",
+      "name": "As Builderman, Have your dispenser destroyed 3 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -830,7 +830,7 @@
       "requires": "|Forsaken - Builderman|"
     },
     {
-      "name": "As Builderman, ",
+      "name": "As Builderman, Heal 100 total HP with Dispenser",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -839,7 +839,7 @@
       "requires": "|Forsaken - Builderman|"
     },
     {
-      "name": "As Builderman, ",
+      "name": "As Builderman, Have your sentry destroyed 3 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -848,7 +848,7 @@
       "requires": "|Forsaken - Builderman|"
     },
     {
-      "name": "As Builderman, ",
+      "name": "As Builderman, Deal 50 total damage with Sentry",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -857,7 +857,7 @@
       "requires": "|Forsaken - Builderman|"
     },
     {
-      "name": "As Builderman, ",
+      "name": "As Builderman, Drop a Sentry on the killer with Carry",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -866,7 +866,7 @@
       "requires": "|Forsaken - Builderman|"
     },
     {
-      "name": "As Builderman, ",
+      "name": "As Builderman, Drop a Dispenser on a teammate with Carry",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -875,7 +875,7 @@
       "requires": "|Forsaken - Builderman|"
     },
     {
-      "name": "As Builderman, ",
+      "name": "As Builderman, Have your sentry protected by your teammates in any way",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -884,7 +884,7 @@
       "requires": "|Forsaken - Builderman|"
     },
     {
-      "name": "As Builderman, ",
+      "name": "As Builderman, Block a killer's attack with Dispenser",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -893,7 +893,7 @@
       "requires": "|Forsaken - Builderman|"
     },
     {
-      "name": "As Builderman, ",
+      "name": "As Builderman, Heal a teammate or yourself to full with Dispenser",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -902,7 +902,7 @@
       "requires": "|Forsaken - Builderman|"
     },
     {
-      "name": "As Builderman, ",
+      "name": "As Builderman, Go a full match without your Dispenser breaking",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -911,13 +911,193 @@
       "requires": "|Forsaken - Builderman|"
     },
     {
-      "name": "As Dusekkar, ",
+      "name": "As Dusekkar, Zap the killer 5 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Dusekkar Tasks"
       ],
       "requires": "|Forsaken - Dusekkar|"
+    },
+    {
+      "name": "As Dusekkar, Zap a teammate 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Dusekkar Tasks"
+      ],
+      "requires": "|Forsaken - Dusekkar|"
+    },
+    {
+      "name": "As Dusekkar, Zap the killer and a teammate with one Plasma Beam",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Dusekkar Tasks"
+      ],
+      "requires": "|Forsaken - Dusekkar|"
+    },
+    {
+      "name": "As Dusekkar, Protect a Survivor from an attack 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Dusekkar Tasks"
+      ],
+      "requires": "|Forsaken - Dusekkar|"
+    },
+    {
+      "name": "As Dusekkar, Protect a Survivor from a fatal attack such as gashing wound",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Dusekkar Tasks"
+      ],
+      "requires": "|Forsaken - Dusekkar|"
+    },
+    {
+      "name": "As Dusekkar, Save a teammate from death with Spawn Protection",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Dusekkar Tasks"
+      ],
+      "requires": "|Forsaken - Dusekkar|"
+    },
+    {
+      "name": "As Dusekkar, Protect a Survivor for 30 total seconds",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Dusekkar Tasks"
+      ],
+      "requires": "|Forsaken - Dusekkar|"
+    },
+    {
+      "name": "As Dusekkar, Hit a Survivor and Killer through a wall with Plasma Beam",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Dusekkar Tasks"
+      ],
+      "requires": "|Forsaken - Dusekkar|"
+    },
+    {
+      "name": "As Dusekkar, Protect a Survivor that missed a move",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Dusekkar Tasks"
+      ],
+      "requires": "|Forsaken - Dusekkar|"
+    },
+    {
+      "name": "As Dusekkar, Save a Survivor from death with the overheal of Plasma Beam",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Dusekkar Tasks"
+      ],
+      "requires": "|Forsaken - Dusekkar|"
+    },
+    {
+      "name": "As Taph, Explode a killer with a Tripmine 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Taph Tasks"
+      ],
+      "requires": "|Forsaken - Taph|"
+    },
+    {
+      "name": "As Taph, Trip a killer 3 times with Tripwire",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Taph Tasks"
+      ],
+      "requires": "|Forsaken - Taph|"
+    },
+    {
+      "name": "As Taph, Explode a killer with 2 Tripmines at once",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Taph Tasks"
+      ],
+      "requires": "|Forsaken - Taph|"
+    },
+    {
+      "name": "As Taph, Self-Apply Subspaced 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Taph Tasks"
+      ],
+      "requires": "|Forsaken - Taph|"
+    },
+    {
+      "name": "As Taph, Trip a Subspaced Killer 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Taph Tasks"
+      ],
+      "requires": "|Forsaken - Taph|"
+    },
+    {
+      "name": "As Taph, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Taph Tasks"
+      ],
+      "requires": "|Forsaken - Taph|"
+    },
+    {
+      "name": "As Taph, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Taph Tasks"
+      ],
+      "requires": "|Forsaken - Taph|"
+    },
+    {
+      "name": "As Taph, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Taph Tasks"
+      ],
+      "requires": "|Forsaken - Taph|"
+    },
+    {
+      "name": "As Taph, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Taph Tasks"
+      ],
+      "requires": "|Forsaken - Taph|"
+    },
+    {
+      "name": "As Taph, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Taph Tasks"
+      ],
+      "requires": "|Forsaken - Taph|"
+    },
+    {
+      "name": "As Slasher, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Slasher Tasks"
+      ],
+      "requires": "|Forsaken - Slasher|"
     },
     
   ]
