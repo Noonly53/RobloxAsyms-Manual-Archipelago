@@ -776,7 +776,7 @@
       "requires": "|Forsaken - Elliot|"
     },
     {
-      "name": "As Elliot, ",
+      "name": "As Elliot, Heal a survivor with a +20 Pizza Throw",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -785,7 +785,7 @@
       "requires": "|Forsaken - Elliot|"
     },
     {
-      "name": "As Elliot, ",
+      "name": "As Elliot, Use a 2 stack Rush hour to escape from chase",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -794,7 +794,7 @@
       "requires": "|Forsaken - Elliot|"
     },
     {
-      "name": "As Elliot, ",
+      "name": "As Elliot, Escape from chase 3 time with Rush Hour",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -803,7 +803,7 @@
       "requires": "|Forsaken - Elliot|"
     },
     {
-      "name": "As Elliot, ",
+      "name": "As Elliot, Heal a teammate in chase without getting hit",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -812,7 +812,7 @@
       "requires": "|Forsaken - Elliot|"
     },
     {
-      "name": "As Elliot, ",
+      "name": "As Elliot, Throw a pizza while directly on top of a teammate in chase",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -828,6 +828,96 @@
         "Forsaken - Builderman Tasks"
       ],
       "requires": "|Forsaken - Builderman|"
+    },
+    {
+      "name": "As Builderman, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Builderman Tasks"
+      ],
+      "requires": "|Forsaken - Builderman|"
+    },
+    {
+      "name": "As Builderman, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Builderman Tasks"
+      ],
+      "requires": "|Forsaken - Builderman|"
+    },
+    {
+      "name": "As Builderman, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Builderman Tasks"
+      ],
+      "requires": "|Forsaken - Builderman|"
+    },
+    {
+      "name": "As Builderman, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Builderman Tasks"
+      ],
+      "requires": "|Forsaken - Builderman|"
+    },
+    {
+      "name": "As Builderman, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Builderman Tasks"
+      ],
+      "requires": "|Forsaken - Builderman|"
+    },
+    {
+      "name": "As Builderman, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Builderman Tasks"
+      ],
+      "requires": "|Forsaken - Builderman|"
+    },
+    {
+      "name": "As Builderman, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Builderman Tasks"
+      ],
+      "requires": "|Forsaken - Builderman|"
+    },
+    {
+      "name": "As Builderman, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Builderman Tasks"
+      ],
+      "requires": "|Forsaken - Builderman|"
+    },
+    {
+      "name": "As Builderman, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Builderman Tasks"
+      ],
+      "requires": "|Forsaken - Builderman|"
+    },
+    {
+      "name": "As Dusekkar, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Dusekkar Tasks"
+      ],
+      "requires": "|Forsaken - Dusekkar|"
     },
     
   ]
