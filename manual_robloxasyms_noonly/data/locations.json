@@ -13,7 +13,7 @@
     {
       "name": "As Noob, Stay in chase for a full minute",
       "region": "Survivor Tasks",
-      "category": [
+      "category": [ 
         "Forsaken",
         "Forsaken - Noob Tasks"
       ],
@@ -1046,7 +1046,7 @@
       "requires": "|Forsaken - Taph|"
     },
     {
-      "name": "As Taph, ",
+      "name": "As Taph, Have a killer break or walk through 3 tripwires in quick succession",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -1055,7 +1055,7 @@
       "requires": "|Forsaken - Taph|"
     },
     {
-      "name": "As Taph, ",
+      "name": "As Taph, Have yourself and the Killer subspaced",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -1064,7 +1064,7 @@
       "requires": "|Forsaken - Taph|"
     },
     {
-      "name": "As Taph, ",
+      "name": "As Taph, Throw a Tripmine and have it immediately go off",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -1073,7 +1073,7 @@
       "requires": "|Forsaken - Taph|"
     },
     {
-      "name": "As Taph, ",
+      "name": "As Taph, Trip a killer 5 times in one match",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -1082,7 +1082,7 @@
       "requires": "|Forsaken - Taph|"
     },
     {
-      "name": "As Taph, ",
+      "name": "As Taph, Explode a killer 5 times in one match",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -1091,14 +1091,373 @@
       "requires": "|Forsaken - Taph|"
     },
     {
-      "name": "As Slasher, ",
+      "name": "As Helperbot, Heal 3+ Survivors with one Pulse",
       "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Helperbot Tasks"
+      ],
+      "requires": "|Forsaken - Helperbot|"
+    },
+    {
+      "name": "As Helperbot, Heal 2 Survivors with one Pulse",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Helperbot Tasks"
+      ],
+      "requires": "|Forsaken - Helperbot|"
+    },
+    {
+      "name": "As Helperbot, Heal 3+ Survivors with a level 3 Pulse",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Helperbot Tasks"
+      ],
+      "requires": "|Forsaken - Helperbot|"
+    },
+    {
+      "name": "As Helperbot, Inspire 3 Survivors fully with one Inspire usage",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Helperbot Tasks"
+      ],
+      "requires": "|Forsaken - Helperbot|"
+    },
+    {
+      "name": "As Helperbot, Fully Inspire 5 Survivors",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Helperbot Tasks"
+      ],
+      "requires": "|Forsaken - Helperbot|"
+    },
+    {
+      "name": "As Helperbot, Inspire a Survivor while they're in chase",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Helperbot Tasks"
+      ],
+      "requires": "|Forsaken - Helperbot|"
+    },
+    {
+      "name": "As Helperbot, Heal yourself to full HP with Pulse",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Helperbot Tasks"
+      ],
+      "requires": "|Forsaken - Helperbot|"
+    },
+    {
+      "name": "As Helperbot, Heal 0 people with a level 0 Pulse",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Helperbot Tasks"
+      ],
+      "requires": "|Forsaken - Helperbot|"
+    },
+    {
+      "name": "As Helperbot, Use Pulse 10 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Helperbot Tasks"
+      ],
+      "requires": "|Forsaken - Helperbot|"
+    },
+    {
+      "name": "As Helperbot, Win a match",
+      "region": "Survivor Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Helperbot Tasks"
+      ],
+      "requires": "|Forsaken - Helperbot|"
+    },
+    {
+      "name": "As Slasher, Kill a Survivor with Behead",
+      "region": "Killer Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Slasher Tasks"
       ],
       "requires": "|Forsaken - Slasher|"
     },
-    
+    {
+      "name": "As Slasher, Land Gashing Wound",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Slasher Tasks"
+      ],
+      "requires": "|Forsaken - Slasher|"
+    },
+    {
+      "name": "As Slasher, Land Gashing Wound while in Raging Pace",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Slasher Tasks"
+      ],
+      "requires": "|Forsaken - Slasher|"
+    },
+    {
+      "name": "As Slasher, Kill 5 Survivors",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Slasher Tasks"
+      ],
+      "requires": "|Forsaken - Slasher|"
+    },
+    {
+      "name": "As Slasher, Deflect 3 attacks while in Raging Pace",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Slasher Tasks"
+      ],
+      "requires": "|Forsaken - Slasher|"
+    },
+    {
+      "name": "As Slasher, ",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Slasher Tasks"
+      ],
+      "requires": "|Forsaken - Slasher|"
+    },
+    {
+      "name": "As Slasher, Kill a Guest 1337",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Slasher Tasks"
+      ],
+      "requires": "|Forsaken - Slasher|"
+    },
+    {
+      "name": "As Slasher, Kill a Survivor with Behead out of Raging Pace",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Slasher Tasks"
+      ],
+      "requires": "|Forsaken - Slasher|"
+    },
+    {
+      "name": "As Slasher, Have Raging Pace run out on it's own",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Slasher Tasks"
+      ],
+      "requires": "|Forsaken - Slasher|"
+    },
+    {
+      "name": "As Slasher, Kill a Survivor with Slash out of Raging Pace",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Slasher Tasks"
+      ],
+      "requires": "|Forsaken - Slasher|"
+    },
+    {
+      "name": "As c00lkidd, Kill a Survivor with Walkspeed Override",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - c00lkidd Tasks"
+      ],
+      "requires": "|Forsaken - c00lkidd|"
+    },
+    {
+      "name": "As c00lkidd, Kill a Survivor via damage over time",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - c00lkidd Tasks"
+      ],
+      "requires": "|Forsaken - c00lkidd|"
+    },
+    {
+      "name": "As c00lkidd, Hit a Survivor with your minions 4 times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - c00lkidd Tasks"
+      ],
+      "requires": "|Forsaken - c00lkidd|"
+    },
+    {
+      "name": "As c00lkidd, Land Walkspeed Override from a sizable distance",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - c00lkidd Tasks"
+      ],
+      "requires": "|Forsaken - c00lkidd|"
+    },
+    {
+      "name": "As c00lkidd, Hit a Survivor with Corrupt Nature 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - c00lkidd Tasks"
+      ],
+      "requires": "|Forsaken - c00lkidd|"
+    },
+    {
+      "name": "As c00lkidd, Hit a Survivor with Corrupt Nature through a wall",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - c00lkidd Tasks"
+      ],
+      "requires": "|Forsaken - c00lkidd|"
+    },
+    {
+      "name": "As c00lkidd, Hit a Survivor with Corrupt Nature from a sizable distance",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - c00lkidd Tasks"
+      ],
+      "requires": "|Forsaken - c00lkidd|"
+    },
+    {
+      "name": "As c00lkidd, Hit a Survivor with Walkspeed after they've just been hit by Corrupt Nature",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - c00lkidd Tasks"
+      ],
+      "requires": "|Forsaken - c00lkidd|"
+    },
+    {
+      "name": "As c00lkidd, Kill a Survivor while they're slowed",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - c00lkidd Tasks"
+      ],
+      "requires": "|Forsaken - c00lkidd|"
+    },
+    {
+      "name": "As c00lkidd, Kill a 007n7",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - c00lkidd Tasks"
+      ],
+      "requires": "|Forsaken - c00lkidd|"
+    },
+    {
+      "name": "As John Doe, ",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - John Doe Tasks"
+      ],
+      "requires": "|Forsaken - John Doe|"
+    },
+    {
+      "name": "As John Doe, ",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - John Doe Tasks"
+      ],
+      "requires": "|Forsaken - John Doe|"
+    },
+    {
+      "name": "As John Doe, ",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - John Doe Tasks"
+      ],
+      "requires": "|Forsaken - John Doe|"
+    },
+    {
+      "name": "As John Doe, ",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - John Doe Tasks"
+      ],
+      "requires": "|Forsaken - John Doe|"
+    },
+    {
+      "name": "As John Doe, ",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - John Doe Tasks"
+      ],
+      "requires": "|Forsaken - John Doe|"
+    },
+    {
+      "name": "As John Doe, ",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - John Doe Tasks"
+      ],
+      "requires": "|Forsaken - John Doe|"
+    },
+    {
+      "name": "As John Doe, ",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - John Doe Tasks"
+      ],
+      "requires": "|Forsaken - John Doe|"
+    },
+    {
+      "name": "As John Doe, ",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - John Doe Tasks"
+      ],
+      "requires": "|Forsaken - John Doe|"
+    },
+    {
+      "name": "As John Doe, ",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - John Doe Tasks"
+      ],
+      "requires": "|Forsaken - John Doe|"
+    },
+    {
+      "name": "As John Doe, ",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - John Doe Tasks"
+      ],
+      "requires": "|Forsaken - John Doe|"
+    },
+    {
+      "name": "As 1x1x1x1, ",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - 1x1x1x1 Tasks"
+      ],
+      "requires": "|Forsaken - 1x1x1x1|"
+    }
   ]
 }
