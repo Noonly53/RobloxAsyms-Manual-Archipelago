@@ -1,0 +1,202 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+  "data": [
+    {
+      "count": 10,
+      "name": "Wintoken",
+      "category": [
+        "Wintokens"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Noob",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - 007n7",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Veeronica",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Shedletsky",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Two Time",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Guest 1337",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Chance",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Jane Doe",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Elliot",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Builderman",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Dusekkar",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Taph",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Helperbot",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Slasher",
+      "category": [
+        "All Killers",
+        "Forsaken",
+        "Forsaken Killers"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - c00lkidd",
+      "category": [
+        "All Killers",
+        "Forsaken",
+        "Forsaken Killers"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - John Doe",
+      "category": [
+        "All Killers",
+        "Forsaken",
+        "Forsaken Killers"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - 1x1x1x1",
+      "category": [
+        "All Killers",
+        "Forsaken",
+        "Forsaken Killers"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Noli",
+      "category": [
+        "All Killers",
+        "Forsaken",
+        "Forsaken Killers"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Guest 666",
+      "category": [
+        "All Killers",
+        "Forsaken",
+        "Forsaken Killers"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Nosferatu",
+      "category": [
+        "All Killers",
+        "Forsaken",
+        "Forsaken Killers"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Azure",
+      "category": [
+        "All Killers",
+        "Forsaken",
+        "Forsaken Killers"
+      ],
+      "progression": true
+    }
+  ]
+}

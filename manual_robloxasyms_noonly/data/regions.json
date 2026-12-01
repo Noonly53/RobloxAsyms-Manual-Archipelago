@@ -1,0 +1,8 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+  "Survivor Tasks": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "|@All Survivors:1|"
+  }
+}

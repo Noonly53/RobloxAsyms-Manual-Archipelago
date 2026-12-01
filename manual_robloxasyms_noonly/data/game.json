@@ -1,0 +1,13 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+  "game": "RobloxAsyms",
+  "creator": "Noonly",
+  "death_link": true,
+  "filler_item_name": "Random Skins of Your Choice!",
+  "starting_items": [
+    {
+      "item_categories": ["All Survivors"],
+      "random": 1
+    }
+  ]
+}
