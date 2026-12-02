@@ -4,5 +4,10 @@
     "starting": true,
     "connects_to": [],
     "requires": "|@All Survivors:1|"
+  },
+  "Killer Tasks": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "|@All Survivors:1|, |@All Killers:1|"
   }
 }

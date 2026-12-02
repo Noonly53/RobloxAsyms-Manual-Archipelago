@@ -17,7 +17,7 @@
         "Forsaken",
         "Forsaken - Noob Tasks"
       ],
-      "requires": "|Forsaken - Noob|"
+      "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Bloxy Cola|"
     },
     {
       "name": "As Noob, Tank a hit for a teammate while in Slateskin",
@@ -26,7 +26,7 @@
         "Forsaken",
         "Forsaken - Noob Tasks"
       ],
-      "requires": "|Forsaken - Noob|"
+      "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Slateskin Potion|"
     },
     {
       "name": "As Noob, Travel 150 studs with Bloxy Cola 10 times",
@@ -35,7 +35,7 @@
         "Forsaken",
         "Forsaken - Noob Tasks"
       ],
-      "requires": "|Forsaken - Noob|"
+      "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Bloxy Cola|"
     },
     {
       "name": "As Noob, Push the killer off an edge by leaving Slateskin Potion early",
@@ -44,7 +44,7 @@
         "Forsaken",
         "Forsaken - Noob Tasks"
       ],
-      "requires": "|Forsaken - Noob|"
+      "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Slateskin Potion|"
     },
     {
       "name": "As Noob, Use Bloxy Cola while in chase",
@@ -53,7 +53,7 @@
         "Forsaken",
         "Forsaken - Noob Tasks"
       ],
-      "requires": "|Forsaken - Noob|"
+      "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Bloxy Cola|"
     },
     {
       "name": "As Noob, Tank a brutal hit while in Slateskin, such as Gashing Wound",
@@ -62,7 +62,7 @@
         "Forsaken",
         "Forsaken - Noob Tasks"
       ],
-      "requires": "|Forsaken - Noob|"
+      "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Slateskin Potion|"
     },
     {
       "name": "As Noob, Evade detection with Ghostburger 3 times",
@@ -71,7 +71,7 @@
         "Forsaken",
         "Forsaken - Noob Tasks"
       ],
-      "requires": "|Forsaken - Noob|"
+      "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Ghostburger|"
     },
     {
       "name": "As Noob, Have the killer not notice you while in Ghostburger",
@@ -80,7 +80,7 @@
         "Forsaken",
         "Forsaken - Noob Tasks"
       ],
-      "requires": "|Forsaken - Noob|"
+      "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Ghostburger|"
     },
     {
       "name": "As Noob, Block a killer's path while in Slateskin",
@@ -89,7 +89,7 @@
         "Forsaken",
         "Forsaken - Noob Tasks"
       ],
-      "requires": "|Forsaken - Noob|"
+      "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Slateskin Potion|"
     },
     {
       "name": "As Noob, have speed, Slateskin, and Ghostburger active at once",
@@ -98,7 +98,7 @@
         "Forsaken",
         "Forsaken - Noob Tasks"
       ],
-      "requires": "|Forsaken - Noob|"
+      "requires": "|Forsaken - Noob| OR {|Forsaken - Noob - Bloxy Cola| AND |Forsaken - Noob - Slateskin Potion| AND |Forsaken - Noob - Ghostburger|}"
     },
     {
       "name": "As 007n7, Have the killer kill your clone",
@@ -107,7 +107,7 @@
         "Forsaken",
         "Forsaken - 007n7 Tasks"
       ],
-      "requires": "|Forsaken - 007n7|"
+      "requires": "|Forsaken - 007n7| OR |Forsaken - 007n7 - Clone|"
     },
     {
       "name": "As 007n7, Have the killer fall for your clone in Pathfind mode",
@@ -116,7 +116,7 @@
         "Forsaken",
         "Forsaken - 007n7 Tasks"
       ],
-      "requires": "|Forsaken - 007n7|"
+      "requires": "|Forsaken - 007n7| OR {|Forsaken - 007n7 - Clone| AND |Forsaken - 007n7 - Inject|}"
     },
     {
       "name": "As 007n7, Use c00lgui 10 times",
@@ -125,7 +125,7 @@
         "Forsaken",
         "Forsaken - 007n7 Tasks"
       ],
-      "requires": "|Forsaken - 007n7|"
+      "requires": "|Forsaken - 007n7| OR |Forsaken - 007n7 - c00lgui|"
     },
     {
       "name": "As 007n7, Use c00lgui 50 studs from the killer",
@@ -134,7 +134,7 @@
         "Forsaken",
         "Forsaken - 007n7 Tasks"
       ],
-      "requires": "|Forsaken - 007n7|"
+      "requires": "|Forsaken - 007n7| OR |Forsaken - 007n7 - c00lgui|"
     },
     {
       "name": "As 007n7, Block a killer's attack for a teammate with a Clone",
@@ -143,7 +143,7 @@
         "Forsaken",
         "Forsaken - 007n7 Tasks"
       ],
-      "requires": "|Forsaken - 007n7|"
+      "requires": "|Forsaken - 007n7| OR {|Forsaken - 007n7 - Clone| AND |Forsaken - 007n7 - Inject|}"
     },
     {
       "name": "As 007n7, Have your clone sustain a brutal attack, such as Gashing Wound",
@@ -152,7 +152,7 @@
         "Forsaken",
         "Forsaken - 007n7 Tasks"
       ],
-      "requires": "|Forsaken - 007n7|"
+      "requires": "|Forsaken - 007n7| OR {|Forsaken - 007n7 - Clone| AND |Forsaken - 007n7 - Inject|}"
     },
     {
       "name": "As 007n7, Parry a killer's attack with your clone",
@@ -161,7 +161,7 @@
         "Forsaken",
         "Forsaken - 007n7 Tasks"
       ],
-      "requires": "|Forsaken - 007n7|"
+      "requires": "|Forsaken - 007n7| OR {|Forsaken - 007n7 - Clone| AND |Forsaken - 007n7 - Inject|}"
     },
     {
       "name": "As 007n7, Use Inject 50 times",
@@ -170,7 +170,7 @@
         "Forsaken",
         "Forsaken - 007n7 Tasks"
       ],
-      "requires": "|Forsaken - 007n7|"
+      "requires": "|Forsaken - 007n7| OR |Forsaken - 007n7 - Inject|"
     },
     {
       "name": "As 007n7, Teleport onto a killer with c00lgui",
@@ -179,7 +179,7 @@
         "Forsaken",
         "Forsaken - 007n7 Tasks"
       ],
-      "requires": "|Forsaken - 007n7|"
+      "requires": "|Forsaken - 007n7| OR |Forsaken - 007n7 - c00lgui|"
     },
     {
       "name": "As 007n7, Have the killer fall for your clone while in Aimless mode",
@@ -188,7 +188,7 @@
         "Forsaken",
         "Forsaken - 007n7 Tasks"
       ],
-      "requires": "|Forsaken - 007n7|"
+      "requires": "|Forsaken - 007n7| or |Forsaken - 007n7 - Clone|"
     },
     {
       "name": "As Veeronica, Bump the killer 5 times",
@@ -197,7 +197,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica|"
+      "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8| AND |Forsaken - Veeronica - Broadcast|}"
     },
     {
       "name": "As Veeronica, Phase the killer 5 times",
@@ -206,7 +206,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica|"
+      "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|}"
     },
     {
       "name": "As Veeronica, Perform 10 or more tricks in one Sk8",
@@ -215,7 +215,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica|"
+      "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|}"
     },
     {
       "name": "As Veeronica, Have all three spray paints down",
@@ -224,7 +224,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica|"
+      "requires": "|Forsaken - Veeronica| OR |Forsaken - Veeronica - Vandalism|"
     },
     {
       "name": "As Veeronica, Have 5 spray paints taken down by the killer",
@@ -233,7 +233,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica|"
+      "requires": "|Forsaken - Veeronica| OR |Forsaken - Veeronica - Vandalism|"
     },
     {
       "name": "As Veeronica, Successfully escape from the killer by Sk8ing",
@@ -242,7 +242,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica|"
+      "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|}"
     },
     {
       "name": "As Veeronica, Jump over a killer's head while Sk8ing",
@@ -251,7 +251,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica|"
+      "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|}"
     },
     {
       "name": "As Veeronica, Reach 100 Battery",
@@ -260,7 +260,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica|"
+      "requires": "|Forsaken - Veeronica| OR |Forsaken - Veeronica - Activate Battery|"
     },
     {
       "name": "As Veeronica, Heal yourself to full with Battery",
@@ -269,7 +269,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica|"
+      "requires": "|Forsaken - Veeronica| OR |Forsaken - Veeronica - Activate Battery|"
     },
     {
       "name": "As Veeronica, Die via bonking into a wall",
@@ -278,7 +278,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica|"
+      "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|}"
     },
     {
       "name": "As Shedletsky, Stun the killer 5 times",
@@ -287,7 +287,7 @@
         "Forsaken",
         "Forsaken - Shedletsky Tasks"
       ],
-      "requires": "|Forsaken - Shedletsky|"
+      "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Slash|"
     },
     {
       "name": "As Shedletsky, Stun the killer 10 times",
@@ -296,16 +296,16 @@
         "Forsaken",
         "Forsaken - Shedletsky Tasks"
       ],
-      "requires": "|Forsaken - Shedletsky|"
+      "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Slash|"
     },
     {
-      "name": "As Shedletsky, Eat a chicken 5 times",
+      "name": "As Shedletsky, Eat a chicken 4 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Shedletsky Tasks"
       ],
-      "requires": "|Forsaken - Shedletsky|"
+      "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Fried Chicken|"
     },
     {
       "name": "As Shedletsky, Get interrupted while eating a chicken",
@@ -314,7 +314,7 @@
         "Forsaken",
         "Forsaken - Shedletsky Tasks"
       ],
-      "requires": "|Forsaken - Shedletsky|"
+      "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Fried Chicken|"
     },
     {
       "name": "As Shedletsky, Stun a killer out of the endlag of their move",
@@ -323,7 +323,7 @@
         "Forsaken",
         "Forsaken - Shedletsky Tasks"
       ],
-      "requires": "|Forsaken - Shedletsky|"
+      "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Slash|"
     },
     {
       "name": "As Shedletsky, Stun a killer during the windup of their move",
@@ -332,7 +332,7 @@
         "Forsaken",
         "Forsaken - Shedletsky Tasks"
       ],
-      "requires": "|Forsaken - Shedletsky|"
+      "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Slash|"
     },
     {
       "name": "As Shedletsky, Stun a killer around a corner",
@@ -341,7 +341,7 @@
         "Forsaken",
         "Forsaken - Shedletsky Tasks"
       ],
-      "requires": "|Forsaken - Shedletsky|"
+      "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Slash|"
     },
     {
       "name": "As Shedletsky, Eat both chicken in one round",
@@ -350,7 +350,7 @@
         "Forsaken",
         "Forsaken - Shedletsky Tasks"
       ],
-      "requires": "|Forsaken - Shedletsky|"
+      "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Fried Chicken|"
     },
     {
       "name": "As Shedletsky, Stun the killer then eat a chicken in front of them",
@@ -359,7 +359,7 @@
         "Forsaken",
         "Forsaken - Shedletsky Tasks"
       ],
-      "requires": "|Forsaken - Shedletsky|"
+      "requires": "|Forsaken - Shedletsky| OR {|Forsaken - Shedletsky - Slash| AND |Forsaken - Shedletsky - Fried Chicken|}"
     },
     {
       "name": "As Shedletsky, Hit a killer while they're invincible",
@@ -368,7 +368,7 @@
         "Forsaken",
         "Forsaken - Shedletsky Tasks"
       ],
-      "requires": "|Forsaken - Shedletsky|"
+      "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Slash|"
     },
     {
       "name": "As Two Time, Frontstab the killer 5 times",
@@ -1361,7 +1361,7 @@
       "requires": "|Forsaken - c00lkidd|"
     },
     {
-      "name": "As John Doe, ",
+      "name": "As John Doe, Kill a Jane Doe",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1370,7 +1370,7 @@
       "requires": "|Forsaken - John Doe|"
     },
     {
-      "name": "As John Doe, ",
+      "name": "As John Doe, Kill a trapped Survivor",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1379,7 +1379,7 @@
       "requires": "|Forsaken - John Doe|"
     },
     {
-      "name": "As John Doe, ",
+      "name": "As John Doe, Kill a Survivor with Corrupt Energy",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1388,7 +1388,7 @@
       "requires": "|Forsaken - John Doe|"
     },
     {
-      "name": "As John Doe, ",
+      "name": "As John Doe, Kill a Survivor while you have speed",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1397,7 +1397,7 @@
       "requires": "|Forsaken - John Doe|"
     },
     {
-      "name": "As John Doe, ",
+      "name": "As John Doe, Activate Unstoppable 5 times",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1406,7 +1406,7 @@
       "requires": "|Forsaken - John Doe|"
     },
     {
-      "name": "As John Doe, ",
+      "name": "As John Doe, Have a Survivor walk into Digital Footprint 3 times",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1415,7 +1415,7 @@
       "requires": "|Forsaken - John Doe|"
     },
     {
-      "name": "As John Doe, ",
+      "name": "As John Doe, Deal 24+ damage with one Corrupt Energy usage",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1424,7 +1424,7 @@
       "requires": "|Forsaken - John Doe|"
     },
     {
-      "name": "As John Doe, ",
+      "name": "As John Doe, Hit 3 Survivors with one Corrupt Energy use",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1433,7 +1433,7 @@
       "requires": "|Forsaken - John Doe|"
     },
     {
-      "name": "As John Doe, ",
+      "name": "As John Doe, Parry a stun with Error 404",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1442,7 +1442,7 @@
       "requires": "|Forsaken - John Doe|"
     },
     {
-      "name": "As John Doe, ",
+      "name": "As John Doe, Kill a Corrupted Survivor",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1451,13 +1451,454 @@
       "requires": "|Forsaken - John Doe|"
     },
     {
-      "name": "As 1x1x1x1, ",
+      "name": "As 1x1x1x1, Kill a Shedletsky",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
         "Forsaken - 1x1x1x1 Tasks"
       ],
       "requires": "|Forsaken - 1x1x1x1|"
+    },
+    {
+      "name": "As 1x1x1x1, Land Entanglement 5 times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - 1x1x1x1 Tasks"
+      ],
+      "requires": "|Forsaken - 1x1x1x1|"
+    },
+    {
+      "name": "As 1x1x1x1, Land Mass Infection 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - 1x1x1x1 Tasks"
+      ],
+      "requires": "|Forsaken - 1x1x1x1|"
+    },
+    {
+      "name": "As 1x1x1x1, Hit 2+ Survivors with one Mass Infection",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - 1x1x1x1 Tasks"
+      ],
+      "requires": "|Forsaken - 1x1x1x1|"
+    },
+    {
+      "name": "As 1x1x1x1, Kill a Survivor with Mass Infection",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - 1x1x1x1 Tasks"
+      ],
+      "requires": "|Forsaken - 1x1x1x1|"
+    },
+    {
+      "name": "As 1x1x1x1, Kill a Survivor with Mass Infection",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - 1x1x1x1 Tasks"
+      ],
+      "requires": "|Forsaken - 1x1x1x1|"
+    },
+    {
+      "name": "As 1x1x1x1, Hit a Survivor with Mass Infection through a wall",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - 1x1x1x1 Tasks"
+      ],
+      "requires": "|Forsaken - 1x1x1x1|"
+    },
+    {
+      "name": "As 1x1x1x1, Hit a Survivor with Entanglement through a wall",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - 1x1x1x1 Tasks"
+      ],
+      "requires": "|Forsaken - 1x1x1x1|"
+    },
+    {
+      "name": "As 1x1x1x1, Kill a Survivor while Blinded",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - 1x1x1x1 Tasks"
+      ],
+      "requires": "|Forsaken - 1x1x1x1|"
+    },
+    {
+      "name": "As 1x1x1x1, Hit a Survivor from a sizable distance",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - 1x1x1x1 Tasks"
+      ],
+      "requires": "|Forsaken - 1x1x1x1|"
+    },
+    {
+      "name": "As Noli, Land a Void Rush slam 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Noli Tasks"
+      ],
+      "requires": "|Forsaken - Noli|"
+    },
+    {
+      "name": "As Noli, Ambush a Survivor out of Observant",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Noli Tasks"
+      ],
+      "requires": "|Forsaken - Noli|"
+    },
+    {
+      "name": "As Noli, Hit a Survivor with Nova 5 times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Noli Tasks"
+      ],
+      "requires": "|Forsaken - Noli|"
+    },
+    {
+      "name": "As Noli, Kill a Survivor with Nova",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Noli Tasks"
+      ],
+      "requires": "|Forsaken - Noli|"
+    },
+    {
+      "name": "As Noli, Kill a Survivor with Void Rush",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Noli Tasks"
+      ],
+      "requires": "|Forsaken - Noli|"
+    },
+    {
+      "name": "As Noli, Land a Void Rush slam after hitting 3 Survivors",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Noli Tasks"
+      ],
+      "requires": "|Forsaken - Noli|"
+    },
+    {
+      "name": "As Noli, Kill a Survivor inflicted with Hallucination",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Noli Tasks"
+      ],
+      "requires": "|Forsaken - Noli|"
+    },
+    {
+      "name": "As Noli, Pull a Survivor upwards with Nova",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Noli Tasks"
+      ],
+      "requires": "|Forsaken - Noli|"
+    },
+    {
+      "name": "As Noli, Hit a Survivor with Nova through a wall",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Noli Tasks"
+      ],
+      "requires": "|Forsaken - Noli|"
+    },
+    {
+      "name": "As Noli, land a Void Rush chain of 3+",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Noli Tasks"
+      ],
+      "requires": "|Forsaken - Noli|"
+    },
+    {
+      "name": "As Nosferatu, Kill a Survivor while Invisible",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Nosferatu Tasks"
+      ],
+      "requires": "|Forsaken - Nosferatu|"
+    },
+    {
+      "name": "As Nosferatu, Kill a Survivor inflicted with Slowness",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Nosferatu Tasks"
+      ],
+      "requires": "|Forsaken - Nosferatu|"
+    },
+    {
+      "name": "As Nosferatu, Kill a Survivor with Bloodhook",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Nosferatu Tasks"
+      ],
+      "requires": "|Forsaken - Nosferatu|"
+    },
+    {
+      "name": "As Nosferatu, Win a Bloodhook struggle 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Nosferatu Tasks"
+      ],
+      "requires": "|Forsaken - Nosferatu|"
+    },
+    {
+      "name": "As Nosferatu, Dive onto a Survivor 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Nosferatu Tasks"
+      ],
+      "requires": "|Forsaken - Nosferatu|"
+    },
+    {
+      "name": "As Nosferatu, Land a max damage Ascension",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Nosferatu Tasks"
+      ],
+      "requires": "|Forsaken - Nosferatu|"
+    },
+    {
+      "name": "As Nosferatu, Hit a Survivor with Hunter's Feast 5 times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Nosferatu Tasks"
+      ],
+      "requires": "|Forsaken - Nosferatu|"
+    },
+    {
+      "name": "As Nosferatu, Trap a Survivor with Cataclysm",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Nosferatu Tasks"
+      ],
+      "requires": "|Forsaken - Nosferatu|"
+    },
+    {
+      "name": "As Nosferatu, Kill a Survivor with Cataclysm",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Nosferatu Tasks"
+      ],
+      "requires": "|Forsaken - Nosferatu|"
+    },
+    {
+      "name": "As Nosferatu, Kill a Survivor with Hunter's Feast",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Nosferatu Tasks"
+      ],
+      "requires": "|Forsaken - Nosferatu|"
+    },
+    {
+      "name": "As Guest 666, Pounce on a Survivor with Demonic Pursuit 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Guest 666 Tasks"
+      ],
+      "requires": "|Forsaken - Guest 666|"
+    },
+    {
+      "name": "As Guest 666, Kill a Survivor with Demonic Pursuit",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Guest 666 Tasks"
+      ],
+      "requires": "|Forsaken - Guest 666|"
+    },
+    {
+      "name": "As Guest 666, Kill a Highlighted Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Guest 666 Tasks"
+      ],
+      "requires": "|Forsaken - Guest 666|"
+    },
+    {
+      "name": "As Guest 666, Activate Blood Hunt twice in one match",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Guest 666 Tasks"
+      ],
+      "requires": "|Forsaken - Guest 666|"
+    },
+    {
+      "name": "As Guest 666, Kill a Noob",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Guest 666 Tasks"
+      ],
+      "requires": "|Forsaken - Guest 666|"
+    },
+    {
+      "name": "As Guest 666, Kill 2 Survivors while in Blood Hunt",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Guest 666 Tasks"
+      ],
+      "requires": "|Forsaken - Guest 666|"
+    },
+    {
+      "name": "As Guest 666, Kill a Survivor with Infernal Cry",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Guest 666 Tasks"
+      ],
+      "requires": "|Forsaken - Guest 666|"
+    },
+    {
+      "name": "As Guest 666, Land Eviscerate 5 times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Guest 666 Tasks"
+      ],
+      "requires": "|Forsaken - Guest 666|"
+    },
+    {
+      "name": "As Guest 666, Inflict Hemmorhage to every Survivor in a round",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Guest 666 Tasks"
+      ],
+      "requires": "|Forsaken - Guest 666|"
+    },
+    {
+      "name": "As Guest 666, Land a fully charged Demonic Pursuit",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Guest 666 Tasks"
+      ],
+      "requires": "|Forsaken - Guest 666|"
+    },
+    {
+      "name": "As Azure, Kill a Two Time",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Azure Tasks"
+      ],
+      "requires": "|Forsaken - Azure|"
+    },
+    {
+      "name": "As Azure, Summon a Golem two times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Azure Tasks"
+      ],
+      "requires": "|Forsaken - Azure|"
+    },
+    {
+      "name": "As Azure, Kill 2 Survivors with Golem moves",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Azure Tasks"
+      ],
+      "requires": "|Forsaken - Azure|"
+    },
+    {
+      "name": "As Azure, Squish a Survivor with Blooming",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Azure Tasks"
+      ],
+      "requires": "|Forsaken - Azure|"
+    },
+    {
+      "name": "As Azure, Trap a Survivor with Stigmatize 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Azure Tasks"
+      ],
+      "requires": "|Forsaken - Azure|"
+    },
+    {
+      "name": "As Azure, Have a Seeker Bulb hit a Survivor 10 times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Azure Tasks"
+      ],
+      "requires": "|Forsaken - Azure|"
+    },
+    {
+      "name": "As Azure, Throw a Survivor into a trap with Enstrangle",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Azure Tasks"
+      ],
+      "requires": "|Forsaken - Azure|"
+    },
+    {
+      "name": "As Azure, Land Enstrangle 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Azure Tasks"
+      ],
+      "requires": "|Forsaken - Azure|"
+    },
+    {
+      "name": "As Azure, Launch a Survivor with Unearthing",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Azure Tasks"
+      ],
+      "requires": "|Forsaken - Azure|"
+    },
+    {
+      "name": "As Azure, Kill a Survivor with any trap",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Azure Tasks"
+      ],
+      "requires": "|Forsaken - Azure|"
     }
   ]
 }
