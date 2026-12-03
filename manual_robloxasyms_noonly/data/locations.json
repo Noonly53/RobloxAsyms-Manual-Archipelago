@@ -38,7 +38,7 @@
       "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Bloxy Cola|"
     },
     {
-      "name": "As Noob, Push the killer off an edge by leaving Slateskin Potion early",
+      "name": "As Noob, Push the Killer off an edge by leaving Slateskin Potion early",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -74,7 +74,7 @@
       "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Ghostburger|"
     },
     {
-      "name": "As Noob, Have the killer not notice you while in Ghostburger",
+      "name": "As Noob, Have the Killer not notice you while in Ghostburger",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -83,7 +83,7 @@
       "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Ghostburger|"
     },
     {
-      "name": "As Noob, Block a killer's path while in Slateskin",
+      "name": "As Noob, Block a Killer's path while in Slateskin",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -101,7 +101,7 @@
       "requires": "|Forsaken - Noob| OR {|Forsaken - Noob - Bloxy Cola| AND |Forsaken - Noob - Slateskin Potion| AND |Forsaken - Noob - Ghostburger|}"
     },
     {
-      "name": "As 007n7, Have the killer kill your clone",
+      "name": "As 007n7, Have the Killer kill your clone",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -110,7 +110,7 @@
       "requires": "|Forsaken - 007n7| OR |Forsaken - 007n7 - Clone|"
     },
     {
-      "name": "As 007n7, Have the killer fall for your clone in Pathfind mode",
+      "name": "As 007n7, Have the Killer fall for your clone in Pathfind mode",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -128,7 +128,7 @@
       "requires": "|Forsaken - 007n7| OR |Forsaken - 007n7 - c00lgui|"
     },
     {
-      "name": "As 007n7, Use c00lgui 50 studs from the killer",
+      "name": "As 007n7, Use c00lgui 50 studs from the Killer",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -137,7 +137,7 @@
       "requires": "|Forsaken - 007n7| OR |Forsaken - 007n7 - c00lgui|"
     },
     {
-      "name": "As 007n7, Block a killer's attack for a teammate with a Clone",
+      "name": "As 007n7, Block a Killer's attack for a teammate with a Clone",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -155,7 +155,7 @@
       "requires": "|Forsaken - 007n7| OR {|Forsaken - 007n7 - Clone| AND |Forsaken - 007n7 - Inject|}"
     },
     {
-      "name": "As 007n7, Parry a killer's attack with your clone",
+      "name": "As 007n7, Parry a Killer's attack with your clone",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -173,7 +173,7 @@
       "requires": "|Forsaken - 007n7| OR |Forsaken - 007n7 - Inject|"
     },
     {
-      "name": "As 007n7, Teleport onto a killer with c00lgui",
+      "name": "As 007n7, Teleport onto a Killer with c00lgui",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -182,7 +182,7 @@
       "requires": "|Forsaken - 007n7| OR |Forsaken - 007n7 - c00lgui|"
     },
     {
-      "name": "As 007n7, Have the killer fall for your clone while in Aimless mode",
+      "name": "As 007n7, Have the Killer fall for your clone while in Aimless mode",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -191,7 +191,7 @@
       "requires": "|Forsaken - 007n7| or |Forsaken - 007n7 - Clone|"
     },
     {
-      "name": "As Veeronica, Bump the killer 5 times",
+      "name": "As Veeronica, Bump the Killer 5 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -200,7 +200,7 @@
       "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8| AND |Forsaken - Veeronica - Broadcast|}"
     },
     {
-      "name": "As Veeronica, Phase the killer 5 times",
+      "name": "As Veeronica, Phase the Killer 5 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -227,7 +227,7 @@
       "requires": "|Forsaken - Veeronica| OR |Forsaken - Veeronica - Vandalism|"
     },
     {
-      "name": "As Veeronica, Have 5 spray paints taken down by the killer",
+      "name": "As Veeronica, Have 5 spray paints taken down by the Killer",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -236,7 +236,7 @@
       "requires": "|Forsaken - Veeronica| OR |Forsaken - Veeronica - Vandalism|"
     },
     {
-      "name": "As Veeronica, Successfully escape from the killer by Sk8ing",
+      "name": "As Veeronica, Successfully escape from the Killer by Sk8ing",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -245,7 +245,7 @@
       "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|}"
     },
     {
-      "name": "As Veeronica, Jump over a killer's head while Sk8ing",
+      "name": "As Veeronica, Jump over a Killer's head while Sk8ing",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -281,7 +281,7 @@
       "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|}"
     },
     {
-      "name": "As Shedletsky, Stun the killer 5 times",
+      "name": "As Shedletsky, Stun the Killer 5 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -290,7 +290,7 @@
       "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Slash|"
     },
     {
-      "name": "As Shedletsky, Stun the killer 10 times",
+      "name": "As Shedletsky, Stun the Killer 10 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -317,7 +317,7 @@
       "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Fried Chicken|"
     },
     {
-      "name": "As Shedletsky, Stun a killer out of the endlag of their move",
+      "name": "As Shedletsky, Stun a Killer out of the endlag of their move",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -326,7 +326,7 @@
       "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Slash|"
     },
     {
-      "name": "As Shedletsky, Stun a killer during the windup of their move",
+      "name": "As Shedletsky, Stun a Killer during the windup of their move",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -335,7 +335,7 @@
       "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Slash|"
     },
     {
-      "name": "As Shedletsky, Stun a killer around a corner",
+      "name": "As Shedletsky, Stun a Killer around a corner",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -353,7 +353,7 @@
       "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Fried Chicken|"
     },
     {
-      "name": "As Shedletsky, Stun the killer then eat a chicken in front of them",
+      "name": "As Shedletsky, Stun the Killer then eat a chicken in front of them",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -362,7 +362,7 @@
       "requires": "|Forsaken - Shedletsky| OR {|Forsaken - Shedletsky - Slash| AND |Forsaken - Shedletsky - Fried Chicken|}"
     },
     {
-      "name": "As Shedletsky, Hit a killer while they're invincible",
+      "name": "As Shedletsky, Hit a Killer while they're invincible",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -371,31 +371,31 @@
       "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Slash|"
     },
     {
-      "name": "As Two Time, Frontstab the killer 5 times",
+      "name": "As Two Time, Frontstab the Killer 5 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Two Time Tasks"
       ],
-      "requires": "|Forsaken - Two Time|"
+      "requires": "|Forsaken - Two Time| OR |Forsaken - Two Time - Sacrificial Dagger|"
     },
     {
-      "name": "As Two Time, Backstab the killer 3 times",
+      "name": "As Two Time, Backstab the Killer 3 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Two Time Tasks"
       ],
-      "requires": "|Forsaken - Two Time|"
+      "requires": "|Forsaken - Two Time| OR |Forsaken - Two Time - Sacrificial Dagger|"
     },
     {
-      "name": "As Two Time, Use crouch speed to escape from the killer",
+      "name": "As Two Time, Use crouch speed to escape from the Killer",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Two Time Tasks"
       ],
-      "requires": "|Forsaken - Two Time|"
+      "requires": "|Forsaken - Two Time| OR |Forsaken - Two Time - Crouch|"
     },
     {
       "name": "As Two Time, Pray to full hp",
@@ -404,7 +404,7 @@
         "Forsaken",
         "Forsaken - Two Time Tasks"
       ],
-      "requires": "|Forsaken - Two Time|"
+      "requires": "|Forsaken - Two Time| OR {|Forsaken - Two Time - Sacrificial Dagger| AND |Forsaken - Two Time - Pray| AND |Forsaken - Two Time - Ritual|}"
     },
     {
       "name": "As Two Time, Reach full oblation two times",
@@ -413,7 +413,7 @@
         "Forsaken",
         "Forsaken - Two Time Tasks"
       ],
-      "requires": "|Forsaken - Two Time|"
+      "requires": "|Forsaken - Two Time| OR |Forsaken - Two Time - Sacrificial Dagger|"
     },
     {
       "name": "As Two Time, Enter your second life",
@@ -422,34 +422,34 @@
         "Forsaken",
         "Forsaken - Two Time Tasks"
       ],
-      "requires": "|Forsaken - Two Time|"
+      "requires": "|Forsaken - Two Time| OR {|Forsaken - Two Time - Sacrificial Dagger| AND |Forsaken - Two Time - Ritual|}"
     },
     {
-      "name": "As Two Time, Stab the killer by lunging",
+      "name": "As Two Time, Stab the Killer by lunging",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Two Time Tasks"
       ],
-      "requires": "|Forsaken - Two Time|"
+      "requires": "|Forsaken - Two Time| OR {|Forsaken - Two Time - Sacrificial Dagger| AND |Forsaken - Two Time - Crouch|}"
     },
     {
-      "name": "As Two Time, Backstab the killer 10 times",
+      "name": "As Two Time, Backstab the Killer 10 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Two Time Tasks"
       ],
-      "requires": "|Forsaken - Two Time|"
+      "requires": "|Forsaken - Two Time| OR |Forsaken - Two Time - Sacrificial Dagger|"
     },
     {
-      "name": "As Two Time, Stab the killer 10 times",
+      "name": "As Two Time, Stab the Killer 10 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Two Time Tasks"
       ],
-      "requires": "|Forsaken - Two Time|"
+      "requires": "|Forsaken - Two Time| OR |Forsaken - Two Time - Sacrificial Dagger|"
     },
     {
       "name": "As Two Time, Get full oblation without Crouching once",
@@ -458,7 +458,7 @@
         "Forsaken",
         "Forsaken - Two Time Tasks"
       ],
-      "requires": "|Forsaken - Two Time|"
+      "requires": "|Forsaken - Two Time| OR |Forsaken - Two Time - Sacrificial Dagger|"
     },
     {
       "name": "As Guest 1337, Have +20 overheal by Blocking",
@@ -467,43 +467,43 @@
         "Forsaken",
         "Forsaken - Guest 1337 Tasks"
       ],
-      "requires": "|Forsaken - Guest 1337|"
+      "requires": "|Forsaken - Guest 1337| OR |Forsaken - Guest 1337 - Block|"
     },
     {
-      "name": "As Guest 1337, Parry the killer 5 times",
+      "name": "As Guest 1337, Parry the Killer 5 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Guest 1337 Tasks"
       ],
-      "requires": "|Forsaken - Guest 1337|"
+      "requires": "|Forsaken - Guest 1337| OR {|Forsaken - Guest 1337 - Block| AND |Forsaken - Guest 1337 - Punch|}"
     },
     {
-      "name": "As Guest 1337, Punch the killer 3 times",
+      "name": "As Guest 1337, Punch the Killer 3 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Guest 1337 Tasks"
       ],
-      "requires": "|Forsaken - Guest 1337|"
+      "requires": "|Forsaken - Guest 1337| OR |Forsaken - Guest 1337 - Punch|"
     },
     {
-      "name": "As Guest 1337, Charge the killer off an edge",
+      "name": "As Guest 1337, Charge the Killer off an edge",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Guest 1337 Tasks"
       ],
-      "requires": "|Forsaken - Guest 1337|"
+      "requires": "|Forsaken - Guest 1337| OR |Forsaken - Guest 1337 - Charge|"
     },
     {
-      "name": "As Guest 1337, Charge the killer 5 times",
+      "name": "As Guest 1337, Charge the Killer 5 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Guest 1337 Tasks"
       ],
-      "requires": "|Forsaken - Guest 1337|"
+      "requires": "|Forsaken - Guest 1337| OR |Forsaken - Guest 1337 - Charge|"
     },
     {
       "name": "As Guest 1337, Have your block broken by an attack",
@@ -512,7 +512,7 @@
         "Forsaken",
         "Forsaken - Guest 1337 Tasks"
       ],
-      "requires": "|Forsaken - Guest 1337|"
+      "requires": "|Forsaken - Guest 1337| OR |Forsaken - Guest 1337 - Block|"
     },
     {
       "name": "As Guest 1337, Complete a round without contributing to a single generator",
@@ -521,7 +521,7 @@
         "Forsaken",
         "Forsaken - Guest 1337 Tasks"
       ],
-      "requires": "|Forsaken - Guest 1337|"
+      "requires": "|Forsaken - Guest 1337| OR |Forsaken - Guest 1337 - Block|"
     },
     {
       "name": "As Guest 1337, Block an attack that would have otherwise hit a teammate",
@@ -530,7 +530,7 @@
         "Forsaken",
         "Forsaken - Guest 1337 Tasks"
       ],
-      "requires": "|Forsaken - Guest 1337|"
+      "requires": "|Forsaken - Guest 1337| OR |Forsaken - Guest 1337 - Block|"
     },
     {
       "name": "As Guest 1337, Use all three moves in rapid succession",
@@ -539,7 +539,7 @@
         "Forsaken",
         "Forsaken - Guest 1337 Tasks"
       ],
-      "requires": "|Forsaken - Guest 1337|"
+      "requires": "|Forsaken - Guest 1337| OR {|Forsaken - Guest 1337 - Block| AND |Forsaken - Guest 1337 - Charge| AND |Forsaken - Guest 1337 - Punch|}"
     },
     {
       "name": "As Guest 1337, Block a quick m1 such as Slasher or c00lkidd",
@@ -548,16 +548,16 @@
         "Forsaken",
         "Forsaken - Guest 1337 Tasks"
       ],
-      "requires": "|Forsaken - Guest 1337|"
+      "requires": "|Forsaken - Guest 1337| OR |Forsaken - Guest 1337 - Block|"
     },
     {
-      "name": "As Chance, Shoot the killer 5 times",
+      "name": "As Chance, Shoot the Killer 5 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance|"
+      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|}"
     },
     {
       "name": "As Chance, Reroll 110+ HP",
@@ -566,7 +566,7 @@
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance|"
+      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - Reroll|}"
     },
     {
       "name": "As Chance, Reroll less than 80 HP",
@@ -575,16 +575,16 @@
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance|"
+      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - Reroll|}"
     },
     {
-      "name": "As Chance, Stun the killer via your gun exploding",
+      "name": "As Chance, Stun the Killer via your gun exploding",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance|"
+      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|}"
     },
     {
       "name": "As Chance, Fix an exploded gun with Hat Fix",
@@ -593,7 +593,7 @@
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance|"
+      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot| AND |Forsaken - Chance - Hat Fix|}"
     },
     {
       "name": "As Chance, Land 5 tails in a row",
@@ -602,7 +602,7 @@
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance|"
+      "requires": "|Forsaken - Chance| OR |Forsaken - Chance - Coin Flip|"
     },
     {
       "name": "As Chance, Have your gun not go off 3 times",
@@ -611,7 +611,7 @@
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance|"
+      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|}"
     },
     {
       "name": "As Chance, Gain 30+ Vulnurability",
@@ -620,16 +620,16 @@
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance|"
+      "requires": "|Forsaken - Chance| OR |Forsaken - Chance - Coin Flip|"
     },
     {
-      "name": "As Chance, Do a 360 and land a shot after",
+      "name": "As Chance, Do a 360 and land a shot after without scoping",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance|"
+      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|}"
     },
     {
       "name": "As Chance, Shoot 2 or more targets with one shot",
@@ -638,25 +638,25 @@
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance|"
+      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|}"
     },
     {
-      "name": "As Jane Doe, Stun the killer 5 times",
+      "name": "As Jane Doe, Stun the Killer 5 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Jane Doe Tasks"
       ],
-      "requires": "|Forsaken - Jane Doe|"
+      "requires": "|Forsaken - Jane Doe| OR {|Forsaken - Jane Doe - Crystal Pitch| AND |Forsaken - Jane Doe - Hatchet|}"
     },
     {
-      "name": "As Jane Doe, Stun the killer with level 3 Resonance",
+      "name": "As Jane Doe, Stun the Killer with level 3 Resonance",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Jane Doe Tasks"
       ],
-      "requires": "|Forsaken - Jane Doe|"
+      "requires": "|Forsaken - Jane Doe| OR {|Forsaken - Jane Doe - Crystal Pitch| AND |Forsaken - Jane Doe - Hatchet|}"
     },
     {
       "name": "As Jane Doe, Land a Crystal Pitch from far away",
@@ -665,7 +665,7 @@
         "Forsaken",
         "Forsaken - Jane Doe Tasks"
       ],
-      "requires": "|Forsaken - Jane Doe|"
+      "requires": "|Forsaken - Jane Doe| OR |Forsaken - Jane Doe - Crystal Pitch|"
     },
     {
       "name": "As Jane Doe, Land 10 Crystal Pitches",
@@ -674,16 +674,16 @@
         "Forsaken",
         "Forsaken - Jane Doe Tasks"
       ],
-      "requires": "|Forsaken - Jane Doe|"
+      "requires": "|Forsaken - Jane Doe| OR |Forsaken - Jane Doe - Crystal Pitch|"
     },
     {
-      "name": "As Jane Doe, Throw your crystal up and have it hit the killer",
+      "name": "As Jane Doe, Throw your crystal up and have it hit the Killer",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Jane Doe Tasks"
       ],
-      "requires": "|Forsaken - Jane Doe|"
+      "requires": "|Forsaken - Jane Doe| OR |Forsaken - Jane Doe - Crystal Pitch|"
     },
     {
       "name": "As Jane Doe, Have your Shatterpoint broken twice in one match",
@@ -692,25 +692,25 @@
         "Forsaken",
         "Forsaken - Jane Doe Tasks"
       ],
-      "requires": "|Forsaken - Jane Doe|"
+      "requires": "|Forsaken - Jane Doe| OR {|Forsaken - Jane Doe - Crystal Pitch| AND |Forsaken - Jane Doe - Hatchet|}"
     },
     {
-      "name": "As Jane Doe, Hit the killer with Hatchet 10 times",
+      "name": "As Jane Doe, Hit the Killer with Hatchet 10 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Jane Doe Tasks"
       ],
-      "requires": "|Forsaken - Jane Doe|"
+      "requires": "|Forsaken - Jane Doe| OR |Forsaken - Jane Doe - Hatchet|"
     },
     {
-      "name": "As Jane Doe, Stun the killer while a teammate is in chase",
+      "name": "As Jane Doe, Stun the Killer while a teammate is in chase",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Jane Doe Tasks"
       ],
-      "requires": "|Forsaken - Jane Doe|"
+      "requires": "|Forsaken - Jane Doe| OR {|Forsaken - Jane Doe - Crystal Pitch| AND |Forsaken - Jane Doe - Hatchet|}"
     },
     {
       "name": "As Jane Doe, Have a teammate sustain damage after being Purified",
@@ -719,7 +719,7 @@
         "Forsaken",
         "Forsaken - Jane Doe Tasks"
       ],
-      "requires": "|Forsaken - Jane Doe|"
+      "requires": "|Forsaken - Jane Doe| OR |Forsaken - Jane Doe - Crystal Pitch|"
     },
     {
       "name": "As Jane Doe, Purify three or more Survivors at once",
@@ -728,7 +728,7 @@
         "Forsaken",
         "Forsaken - Jane Doe Tasks"
       ],
-      "requires": "|Forsaken - Jane Doe|"
+      "requires": "|Forsaken - Jane Doe| OR |Forsaken - Jane Doe - Crystal Pitch|"
     },
     {
       "name": "As Elliot, Heal a teammate 5 times",
@@ -746,7 +746,7 @@
         "Forsaken",
         "Forsaken - Elliot Tasks"
       ],
-      "requires": "|Forsaken - Elliot|"
+      "requires": "|Forsaken - Elliot| OR |Forsaken - Elliot - Pizza Toss|"
     },
     {
       "name": "As Elliot, Heal a teammate without the pizza touching the floor",
@@ -755,7 +755,7 @@
         "Forsaken",
         "Forsaken - Elliot Tasks"
       ],
-      "requires": "|Forsaken - Elliot|"
+      "requires": "|Forsaken - Elliot| OR |Forsaken - Elliot - Pizza Toss|"
     },
     {
       "name": "As Elliot, Use a full three stacked Rush Hour",
@@ -764,7 +764,7 @@
         "Forsaken",
         "Forsaken - Elliot Tasks"
       ],
-      "requires": "|Forsaken - Elliot|"
+      "requires": "|Forsaken - Elliot| OR {|Forsaken - Elliot - Pizza Toss| AND |Forsaken - Elliot - Rush Hour|}"
     },
     {
       "name": "As Elliot, Use Rush Hour 5 times",
@@ -773,16 +773,16 @@
         "Forsaken",
         "Forsaken - Elliot Tasks"
       ],
-      "requires": "|Forsaken - Elliot|"
+      "requires": "|Forsaken - Elliot| OR {|Forsaken - Elliot - Pizza Toss| AND |Forsaken - Elliot - Rush Hour|}"
     },
     {
-      "name": "As Elliot, Heal a survivor with a +20 Pizza Throw",
+      "name": "As Elliot, Heal a Survivor with a +20 Pizza Throw",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Elliot Tasks"
       ],
-      "requires": "|Forsaken - Elliot|"
+      "requires": "|Forsaken - Elliot| OR |Forsaken - Elliot - Pizza Toss|"
     },
     {
       "name": "As Elliot, Use a 2 stack Rush hour to escape from chase",
@@ -791,7 +791,7 @@
         "Forsaken",
         "Forsaken - Elliot Tasks"
       ],
-      "requires": "|Forsaken - Elliot|"
+      "requires": "|Forsaken - Elliot| OR {|Forsaken - Elliot - Pizza Toss| AND |Forsaken - Elliot - Rush Hour|}"
     },
     {
       "name": "As Elliot, Escape from chase 3 time with Rush Hour",
@@ -800,7 +800,7 @@
         "Forsaken",
         "Forsaken - Elliot Tasks"
       ],
-      "requires": "|Forsaken - Elliot|"
+      "requires": "|Forsaken - Elliot| OR {|Forsaken - Elliot - Pizza Toss| AND |Forsaken - Elliot - Rush Hour|}"
     },
     {
       "name": "As Elliot, Heal a teammate in chase without getting hit",
@@ -809,16 +809,16 @@
         "Forsaken",
         "Forsaken - Elliot Tasks"
       ],
-      "requires": "|Forsaken - Elliot|"
+      "requires": "|Forsaken - Elliot| OR |Forsaken - Elliot - Pizza Toss|"
     },
     {
-      "name": "As Elliot, Throw a pizza while directly on top of a teammate in chase",
+      "name": "As Elliot, Escape from chase with a 1 stacked Rush Hour",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Elliot Tasks"
       ],
-      "requires": "|Forsaken - Elliot|"
+      "requires": "|Forsaken - Elliot| OR |Forsaken - Elliot - Rush Hour|"
     },
     {
       "name": "As Builderman, Have your dispenser destroyed 3 times",
@@ -827,7 +827,7 @@
         "Forsaken",
         "Forsaken - Builderman Tasks"
       ],
-      "requires": "|Forsaken - Builderman|"
+      "requires": "|Forsaken - Builderman| OR |Forsaken - Builderman - Dispenser|"
     },
     {
       "name": "As Builderman, Heal 100 total HP with Dispenser",
@@ -836,7 +836,7 @@
         "Forsaken",
         "Forsaken - Builderman Tasks"
       ],
-      "requires": "|Forsaken - Builderman|"
+      "requires": "|Forsaken - Builderman| OR |Forsaken - Builderman - Dispenser|"
     },
     {
       "name": "As Builderman, Have your sentry destroyed 3 times",
@@ -845,7 +845,7 @@
         "Forsaken",
         "Forsaken - Builderman Tasks"
       ],
-      "requires": "|Forsaken - Builderman|"
+      "requires": "|Forsaken - Builderman| OR |Forsaken - Builderman - Sentry|"
     },
     {
       "name": "As Builderman, Deal 50 total damage with Sentry",
@@ -854,16 +854,16 @@
         "Forsaken",
         "Forsaken - Builderman Tasks"
       ],
-      "requires": "|Forsaken - Builderman|"
+      "requires": "|Forsaken - Builderman| OR |Forsaken - Builderman - Sentry|"
     },
     {
-      "name": "As Builderman, Drop a Sentry on the killer with Carry",
+      "name": "As Builderman, Drop a Sentry on the Killer with Carry",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Builderman Tasks"
       ],
-      "requires": "|Forsaken - Builderman|"
+      "requires": "|Forsaken - Builderman| OR {|Forsaken - Builderman - Sentry| AND |Forsaken - Builderman - Carry|}"
     },
     {
       "name": "As Builderman, Drop a Dispenser on a teammate with Carry",
@@ -872,7 +872,7 @@
         "Forsaken",
         "Forsaken - Builderman Tasks"
       ],
-      "requires": "|Forsaken - Builderman|"
+      "requires": "|Forsaken - Builderman| OR {|Forsaken - Builderman - Dispenser| AND |Forsaken - Builderman - Carry|}"
     },
     {
       "name": "As Builderman, Have your sentry protected by your teammates in any way",
@@ -881,16 +881,16 @@
         "Forsaken",
         "Forsaken - Builderman Tasks"
       ],
-      "requires": "|Forsaken - Builderman|"
+      "requires": "|Forsaken - Builderman| OR |Forsaken - Builderman - Sentry|"
     },
     {
-      "name": "As Builderman, Block a killer's attack with Dispenser",
+      "name": "As Builderman, Block a Killer's attack with Dispenser",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Builderman Tasks"
       ],
-      "requires": "|Forsaken - Builderman|"
+      "requires": "|Forsaken - Builderman| OR |Forsaken - Builderman - Dispenser|"
     },
     {
       "name": "As Builderman, Heal a teammate or yourself to full with Dispenser",
@@ -899,7 +899,7 @@
         "Forsaken",
         "Forsaken - Builderman Tasks"
       ],
-      "requires": "|Forsaken - Builderman|"
+      "requires": "|Forsaken - Builderman| OR |Forsaken - Builderman - Dispenser|"
     },
     {
       "name": "As Builderman, Go a full match without your Dispenser breaking",
@@ -908,16 +908,16 @@
         "Forsaken",
         "Forsaken - Builderman Tasks"
       ],
-      "requires": "|Forsaken - Builderman|"
+      "requires": "|Forsaken - Builderman| OR |Forsaken - Builderman - Dispenser|"
     },
     {
-      "name": "As Dusekkar, Zap the killer 5 times",
+      "name": "As Dusekkar, Zap the Killer 5 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Dusekkar Tasks"
       ],
-      "requires": "|Forsaken - Dusekkar|"
+      "requires": "|Forsaken - Dusekkar| OR |Forsaken - Dusekkar - Plasma Beam|"
     },
     {
       "name": "As Dusekkar, Zap a teammate 5 times",
@@ -926,16 +926,16 @@
         "Forsaken",
         "Forsaken - Dusekkar Tasks"
       ],
-      "requires": "|Forsaken - Dusekkar|"
+      "requires": "|Forsaken - Dusekkar| OR |Forsaken - Dusekkar - Plasma Beam|"
     },
     {
-      "name": "As Dusekkar, Zap the killer and a teammate with one Plasma Beam",
+      "name": "As Dusekkar, Zap the Killer and a teammate with one Plasma Beam",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Dusekkar Tasks"
       ],
-      "requires": "|Forsaken - Dusekkar|"
+      "requires": "|Forsaken - Dusekkar| OR |Forsaken - Dusekkar - Plasma Beam|"
     },
     {
       "name": "As Dusekkar, Protect a Survivor from an attack 3 times",
@@ -944,7 +944,7 @@
         "Forsaken",
         "Forsaken - Dusekkar Tasks"
       ],
-      "requires": "|Forsaken - Dusekkar|"
+      "requires": "|Forsaken - Dusekkar| OR |Forsaken - Dusekkar - Spawn Protection|"
     },
     {
       "name": "As Dusekkar, Protect a Survivor from a fatal attack such as gashing wound",
@@ -953,7 +953,7 @@
         "Forsaken",
         "Forsaken - Dusekkar Tasks"
       ],
-      "requires": "|Forsaken - Dusekkar|"
+      "requires": "|Forsaken - Dusekkar| OR |Forsaken - Dusekkar - Spawn Protection|"
     },
     {
       "name": "As Dusekkar, Save a teammate from death with Spawn Protection",
@@ -962,7 +962,7 @@
         "Forsaken",
         "Forsaken - Dusekkar Tasks"
       ],
-      "requires": "|Forsaken - Dusekkar|"
+      "requires": "|Forsaken - Dusekkar| OR |Forsaken - Dusekkar - Spawn Protection|"
     },
     {
       "name": "As Dusekkar, Protect a Survivor for 30 total seconds",
@@ -971,7 +971,7 @@
         "Forsaken",
         "Forsaken - Dusekkar Tasks"
       ],
-      "requires": "|Forsaken - Dusekkar|"
+      "requires": "|Forsaken - Dusekkar| OR |Forsaken - Dusekkar - Spawn Protection|"
     },
     {
       "name": "As Dusekkar, Hit a Survivor and Killer through a wall with Plasma Beam",
@@ -980,7 +980,7 @@
         "Forsaken",
         "Forsaken - Dusekkar Tasks"
       ],
-      "requires": "|Forsaken - Dusekkar|"
+      "requires": "|Forsaken - Dusekkar| OR |Forsaken - Dusekkar - Plasma Beam|"
     },
     {
       "name": "As Dusekkar, Protect a Survivor that missed a move",
@@ -989,7 +989,7 @@
         "Forsaken",
         "Forsaken - Dusekkar Tasks"
       ],
-      "requires": "|Forsaken - Dusekkar|"
+      "requires": "|Forsaken - Dusekkar| OR |Forsaken - Dusekkar - Spawn Protection|"
     },
     {
       "name": "As Dusekkar, Save a Survivor from death with the overheal of Plasma Beam",
@@ -998,34 +998,34 @@
         "Forsaken",
         "Forsaken - Dusekkar Tasks"
       ],
-      "requires": "|Forsaken - Dusekkar|"
+      "requires": "|Forsaken - Dusekkar| OR |Forsaken - Dusekkar - Plasma Beam|"
     },
     {
-      "name": "As Taph, Explode a killer with a Tripmine 5 times",
+      "name": "As Taph, Explode a Killer with a Tripmine 5 times",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Taph Tasks"
       ],
-      "requires": "|Forsaken - Taph|"
+      "requires": "|Forsaken - Taph| OR |Forsaken - Taph - Subspace Tripmine|"
     },
     {
-      "name": "As Taph, Trip a killer 3 times with Tripwire",
+      "name": "As Taph, Trip a Killer 3 times with Tripwire",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Taph Tasks"
       ],
-      "requires": "|Forsaken - Taph|"
+      "requires": "|Forsaken - Taph| OR |Forsaken - Taph - Tripwire|"
     },
     {
-      "name": "As Taph, Explode a killer with 2 Tripmines at once",
+      "name": "As Taph, Explode a Killer with 2 Tripmines at once",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Taph Tasks"
       ],
-      "requires": "|Forsaken - Taph|"
+      "requires": "|Forsaken - Taph| OR |Forsaken - Taph - Subspace Tripmine|"
     },
     {
       "name": "As Taph, Self-Apply Subspaced 3 times",
@@ -1034,7 +1034,7 @@
         "Forsaken",
         "Forsaken - Taph Tasks"
       ],
-      "requires": "|Forsaken - Taph|"
+      "requires": "|Forsaken - Taph| OR |Forsaken - Taph - Subspace Tripmine|"
     },
     {
       "name": "As Taph, Trip a Subspaced Killer 3 times",
@@ -1043,16 +1043,16 @@
         "Forsaken",
         "Forsaken - Taph Tasks"
       ],
-      "requires": "|Forsaken - Taph|"
+      "requires": "|Forsaken - Taph| OR {|Forsaken - Taph - Tripwire| AND |Forsaken - Taph - Subspace Tripmine|}"
     },
     {
-      "name": "As Taph, Have a killer break or walk through 3 tripwires in quick succession",
+      "name": "As Taph, Have a Killer break or walk through 3 tripwires in quick succession",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Taph Tasks"
       ],
-      "requires": "|Forsaken - Taph|"
+      "requires": "|Forsaken - Taph| OR |Forsaken - Taph - Tripwire|"
     },
     {
       "name": "As Taph, Have yourself and the Killer subspaced",
@@ -1061,7 +1061,7 @@
         "Forsaken",
         "Forsaken - Taph Tasks"
       ],
-      "requires": "|Forsaken - Taph|"
+      "requires": "|Forsaken - Taph| OR |Forsaken - Taph - Subspace Tripmine|"
     },
     {
       "name": "As Taph, Throw a Tripmine and have it immediately go off",
@@ -1070,25 +1070,25 @@
         "Forsaken",
         "Forsaken - Taph Tasks"
       ],
-      "requires": "|Forsaken - Taph|"
+      "requires": "|Forsaken - Taph| OR |Forsaken - Taph - Subspace Tripmine|"
     },
     {
-      "name": "As Taph, Trip a killer 5 times in one match",
+      "name": "As Taph, Trip a Killer 3 times in one match",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Taph Tasks"
       ],
-      "requires": "|Forsaken - Taph|"
+      "requires": "|Forsaken - Taph| OR |Forsaken - Taph - Tripwire|"
     },
     {
-      "name": "As Taph, Explode a killer 5 times in one match",
+      "name": "As Taph, Explode a Killer 5 times in one match",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Taph Tasks"
       ],
-      "requires": "|Forsaken - Taph|"
+      "requires": "|Forsaken - Taph| OR |Forsaken - Taph - Subspace Tripmine|"
     },
     {
       "name": "As Helperbot, Heal 3+ Survivors with one Pulse",
@@ -1097,7 +1097,7 @@
         "Forsaken",
         "Forsaken - Helperbot Tasks"
       ],
-      "requires": "|Forsaken - Helperbot|"
+      "requires": "|Forsaken - Helperbot| OR |Forsaken - Helperbot - Pulse|"
     },
     {
       "name": "As Helperbot, Heal 2 Survivors with one Pulse",
@@ -1106,7 +1106,7 @@
         "Forsaken",
         "Forsaken - Helperbot Tasks"
       ],
-      "requires": "|Forsaken - Helperbot|"
+      "requires": "|Forsaken - Helperbot| OR {|Forsaken - Helperbot - Inspire| AND |Forsaken - Helperbot - Pulse|}"
     },
     {
       "name": "As Helperbot, Heal 3+ Survivors with a level 3 Pulse",
@@ -1115,7 +1115,7 @@
         "Forsaken",
         "Forsaken - Helperbot Tasks"
       ],
-      "requires": "|Forsaken - Helperbot|"
+      "requires": "|Forsaken - Helperbot| OR {|Forsaken - Helperbot - Inspire| AND |Forsaken - Helperbot - Pulse|}"
     },
     {
       "name": "As Helperbot, Inspire 3 Survivors fully with one Inspire usage",
@@ -1124,7 +1124,7 @@
         "Forsaken",
         "Forsaken - Helperbot Tasks"
       ],
-      "requires": "|Forsaken - Helperbot|"
+      "requires": "|Forsaken - Helperbot| OR |Forsaken - Helperbot - Inspire|"
     },
     {
       "name": "As Helperbot, Fully Inspire 5 Survivors",
@@ -1133,7 +1133,7 @@
         "Forsaken",
         "Forsaken - Helperbot Tasks"
       ],
-      "requires": "|Forsaken - Helperbot|"
+      "requires": "|Forsaken - Helperbot| OR |Forsaken - Helperbot - Inspire|"
     },
     {
       "name": "As Helperbot, Inspire a Survivor while they're in chase",
@@ -1142,7 +1142,7 @@
         "Forsaken",
         "Forsaken - Helperbot Tasks"
       ],
-      "requires": "|Forsaken - Helperbot|"
+      "requires": "|Forsaken - Helperbot| OR |Forsaken - Helperbot - Inspire|"
     },
     {
       "name": "As Helperbot, Heal yourself to full HP with Pulse",
@@ -1151,7 +1151,7 @@
         "Forsaken",
         "Forsaken - Helperbot Tasks"
       ],
-      "requires": "|Forsaken - Helperbot|"
+      "requires": "|Forsaken - Helperbot| OR {|Forsaken - Helperbot - Inspire| AND |Forsaken - Helperbot - Pulse|}"
     },
     {
       "name": "As Helperbot, Heal 0 people with a level 0 Pulse",
@@ -1160,7 +1160,7 @@
         "Forsaken",
         "Forsaken - Helperbot Tasks"
       ],
-      "requires": "|Forsaken - Helperbot|"
+      "requires": "|Forsaken - Helperbot| OR |Forsaken - Helperbot - Pulse|"
     },
     {
       "name": "As Helperbot, Use Pulse 10 times",
@@ -1169,7 +1169,7 @@
         "Forsaken",
         "Forsaken - Helperbot Tasks"
       ],
-      "requires": "|Forsaken - Helperbot|"
+      "requires": "|Forsaken - Helperbot| OR {|Forsaken - Helperbot - Inspire| AND |Forsaken - Helperbot - Pulse|}"
     },
     {
       "name": "As Helperbot, Win a match",
@@ -1178,7 +1178,7 @@
         "Forsaken",
         "Forsaken - Helperbot Tasks"
       ],
-      "requires": "|Forsaken - Helperbot|"
+      "requires": "|Forsaken - Helperbot| OR {|Forsaken - Helperbot - Pulse| AND |Forsaken - Helperbot - Inspire|}"
     },
     {
       "name": "As Slasher, Kill a Survivor with Behead",

@@ -185,11 +185,81 @@
       "progression": true
     },
     {
+      "name": "Forsaken - Two Time - Sacrificial Dagger",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Two Time - Crouch",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Two Time - Pray",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Two Time - Ritual",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
       "name": "Forsaken - Guest 1337",
       "category": [
         "All Survivors",
         "Forsaken",
         "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Guest 1337 - Block",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Guest 1337 - Charge",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Guest 1337 - Punch",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
       ],
       "progression": true
     },
@@ -203,11 +273,71 @@
       "progression": true
     },
     {
+      "name": "Forsaken - Chance - Coin Flip",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Chance - Reroll",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Chance - One Shot",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Chance - Hat Fix",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
       "name": "Forsaken - Jane Doe",
       "category": [
         "All Survivors",
         "Forsaken",
         "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Jane Doe - Crystal Pitch",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Jane Doe - Hatchet",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
       ],
       "progression": true
     },
@@ -221,11 +351,61 @@
       "progression": true
     },
     {
+      "name": "Forsaken - Elliot - Pizza Toss",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Elliot - Rush Hour",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
       "name": "Forsaken - Builderman",
       "category": [
         "All Survivors",
         "Forsaken",
         "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Builderman - Sentry",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Builderman - Dispenser",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Builderman - Carry",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
       ],
       "progression": true
     },
@@ -239,6 +419,26 @@
       "progression": true
     },
     {
+      "name": "Forsaken - Dusekkar - Plasma Beam",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Dusekkar - Spawn Protection",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
       "name": "Forsaken - Taph",
       "category": [
         "All Survivors",
@@ -248,11 +448,51 @@
       "progression": true
     },
     {
+      "name": "Forsaken - Taph - Subspace Tripmine",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Taph - Tripwire",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
       "name": "Forsaken - Helperbot",
       "category": [
         "All Survivors",
         "Forsaken",
         "Forsaken Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Helperbot - Inspire",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Helperbot - Pulse",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Forsaken Moves"
       ],
       "progression": true
     },

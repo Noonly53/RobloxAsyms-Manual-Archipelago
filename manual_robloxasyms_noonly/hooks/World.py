@@ -61,6 +61,12 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
         "Win Button"
     ]
 
+    if not is_option_enabled(multiworld, player, "Playing_Forsaken"):
+        for location in location_table:
+            if "Forsaken" in location["category"]:
+                locationNamesToRemove.append(location["Name"])
+                sacred_categories.extend("Forsaken")
+
     if not getattr(multiworld, "generation_is_fake", False):
 
         for location in location_table:
@@ -75,9 +81,11 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
             for location in location_table:
                 if location["category"] == category:
                     location_in_category.append(location["name"])
-                    if len(location_in_category) == 10:
-                        locations_to_keep.extend(world.random.sample(location_in_category, 5))
+                    if len(location_in_category) == 10 and get_option_value(multiworld, player, "Tasks_Per_Character") != 11:
+                        locations_to_keep.extend(world.random.sample(location_in_category, get_option_value(multiworld, player, "Tasks_Per_Character")))
                         logging.info(locations_to_keep)
+                    elif len(location_in_category == 10) and get_option_value(multiworld,player, "Tasks_Per_Character") == 11:
+                        locations_to_keep.extend(world.random.sample(location_in_category, world.random.randint(1, 10)))
 
         for location in location_table:
             if location["name"] not in locations_to_keep and not any(location in sacred_categories for location in location["category"]):
@@ -98,6 +106,22 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
 #       will create 5 items that are the "useful trap" class
 # {"Item Name": {ItemClassification.useful: 5}} <- You can also use the classification directly
 def before_create_items_all(item_config: dict[str, int|dict], world: World, multiworld: MultiWorld, player: int) -> dict[str, int|dict]:
+
+    if not is_option_enabled(world, player, "Playing_Forsaken"):
+        for item in item_table:
+            if "Forsaken" in item["category"]:
+                item_config.pop(item, None)
+    if is_option_enabled(world, player, "Playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 1:
+        for item in item_table:
+            if "Forsaken Moves" in item["category"]:
+                item_config.pop(item, None)
+    elif is_option_enabled(world, player, "Playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 2:
+        for item in item_table:
+            if not "Forsaken Moves" in item["category"] and "Forsaken Survivors" in item["category"]:
+                item_config.pop(item, None)
+    else:
+        pass
+    
     return item_config
 
 # The item pool before starting items are processed, in case you want to see the raw item pool at that stage

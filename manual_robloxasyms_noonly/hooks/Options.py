@@ -25,15 +25,36 @@ from typing import Type, Any
 # To add an option, use the before_options_defined hook below and something like this:
 #   options["total_characters_to_win_with"] = TotalCharactersToWinWith
 #
-class TasksPerCharacter(Range):
-    """Instead of having to beat the game with all characters, you can limit locations to a subset of character victory locations."""
-    display_name = "Number of characters to beat the game with before victory"
+class TasksPerCharacter(NamedRange):
+    """Amount of tasks / locations for each character when generated.
+    Random Each = Random amount for each character
+    Only Supports - Forsaken, Outcome Memories, JOMA and Pursuitcore """
+    display_name = "Tasks Per Character"
     range_start = 3
     range_end = 10
     default = 5
+    special_range_names = {"Random Each": 11}
+
+class MoveSanity(Option):
+    """Which Move Sanity option you would like to use.
+    Currently supports - Forsaken, Outcome Memories, JOMA
+    Off - Survivor moves will not be included in generation
+    On - Survivors will be replaced with their individual moves and logic will go by what moves you have
+    Both - Both Survivors and their moves will be included in generation as seperate necessary items"""
+    display_name = "Move Sanity"
+    Off = 1
+    On = 2
+    Both = 3
+
+class PlayingForsaken(Toggle):
+    """Includes Forsaken in Generation, must be on for any following Options in this category."""
+    display_name = "Playing Forsaken"
 
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them
 def before_options_defined(options: dict[str, Type[Option[Any]]]) -> dict[str, Type[Option[Any]]]:
+    options["Tasks_Per_Character"] = TasksPerCharacter
+    options["Move_Sanity"] = MoveSanity
+    options["Playing_Forsaken"] = PlayingForsaken
     return options
 
 # This is called after any manual options are defined, in case you want to see what options are defined or want to modify the defined options
@@ -51,6 +72,8 @@ def after_options_defined(options: Type[PerGameCommonOptions]):
 # Use this Hook if you want to add your Option to an Option group (existing or not)
 def before_option_groups_created(groups: dict[str, list[Type[Option[Any]]]]) -> dict[str, list[Type[Option[Any]]]]:
     # Uses the format groups['GroupName'] = [TotalCharactersToWinWith]
+    ['Global'] = [TasksPerCharacter, MoveSanity]
+    ['Forsaken'] = [PlayingForsaken]
     return groups
 
 def after_option_groups_created(groups: list[OptionGroup]) -> list[OptionGroup]:
