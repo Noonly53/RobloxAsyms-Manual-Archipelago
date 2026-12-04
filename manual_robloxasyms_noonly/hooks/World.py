@@ -103,22 +103,28 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
 #       will create 5 items that are the "useful trap" class
 # {"Item Name": {ItemClassification.useful: 5}} <- You can also use the classification directly
 def before_create_items_all(item_config: dict[str, int|dict], world: World, multiworld: MultiWorld, player: int) -> dict[str, int|dict]:
-
+    
+    removed_items = []
+    
     if not is_option_enabled(multiworld, player, "Playing_Forsaken"):
         for item in item_table:
             if "Forsaken" in item.get("category", []):
-                item_config.pop(item["name"], None)
+                removed_items.append(item_config.pop(item["name"], None))
 
     if is_option_enabled(multiworld, player, "Playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 1:
         for item in item_table:
             if "Forsaken Moves" in item.get("category", []):
-                item_config.pop(item["name"], None)
+                removed_items.append(item_config.pop(item["name"], None))
     elif is_option_enabled(multiworld, player, "Playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 2:
         for item in item_table:
             if not "Forsaken Moves" in item.get("category", []) and "Forsaken Survivors" in item.get("category", []):
-                item_config.pop(item["name"], None)
+                removed_items.append(item_config.pop(item["name"], None))
     else:
         pass
+    
+    for item in item_table:
+        if item["name"] in removed_characters and not item["name"] not in removed_items:
+            removed_items.append(item_config.pop(item["name"], None))
     
     return item_config
 
