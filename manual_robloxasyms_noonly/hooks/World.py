@@ -63,7 +63,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     removed_characters = []
     for character in world.options.Characters_Removed.value:
         removed_characters.append(character.split()[2])
-
+    
     logging.info(removed_characters)
     
     if not is_option_enabled(multiworld, player, "Playing_Forsaken"):
