@@ -47,6 +47,28 @@ class MoveSanity(Choice):
     option_Off = 2
     Both = 3
 
+class RemovedCharacters(Optionset):
+    """Which characters you would like to exlude from the Multiworld, it is recommended to remove a few killers.
+    Format:
+    [Game Name] - [Character Name]"""
+    display_name = "Characters to Exclude"
+    default = frozenset([])
+    valid_keys = frozenset([
+        "Forsaken - Noob",
+        "Forsaken - 007n7",
+        "Forsaken - Veeronica",
+        "Forsaken - Shedletsky",
+        "Forsaken - Two Time",
+        "Forsaken - Guest 1337",
+        "Forsaken - Chance",
+        "Forsaken - Jane Doe",
+        "Forsaken - Elliot",
+        "Forsaken - Builderman",
+        "Forsaken - Dusekkar",
+        "Forsaken - Taph",
+        "Forsaken - Helperbot"
+    ])
+
 class PlayingForsaken(Toggle):
     """Includes Forsaken in Generation, must be on for any following Options in this category."""
     display_name = "Playing Forsaken"
@@ -56,6 +78,7 @@ class PlayingForsaken(Toggle):
 def before_options_defined(options: dict[str, Type[Option[Any]]]) -> dict[str, Type[Option[Any]]]:
     options["Tasks_Per_Character"] = TasksPerCharacter
     options["Move_Sanity"] = MoveSanity
+    options["Removed_Characters"] = RemovedCharacters
     options["Playing_Forsaken"] = PlayingForsaken
     return options
 
@@ -74,7 +97,7 @@ def after_options_defined(options: Type[PerGameCommonOptions]):
 # Use this Hook if you want to add your Option to an Option group (existing or not)
 def before_option_groups_created(groups: dict[str, list[Type[Option[Any]]]]) -> dict[str, list[Type[Option[Any]]]]:
     # Uses the format groups['GroupName'] = [TotalCharactersToWinWith]
-    groups['Global'] = [TasksPerCharacter, MoveSanity]
+    groups['Global'] = [TasksPerCharacter, MoveSanity, RemovedCharacters]
     groups['Forsaken'] = [PlayingForsaken]
     return groups
 
