@@ -60,13 +60,16 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     sacred_categories = [
         "Win Button"
     ]
-
+    removed_characters = []
+    for character in world.options.Characters_Removed.value:
+        removed_characters.append(character.split()[2])
+    
     if not is_option_enabled(multiworld, player, "Playing_Forsaken"):
         for location in location_table:
             if "Forsaken" in location["category"]:
                 locationNamesToRemove.append(location["Name"])
                 sacred_categories.extend("Forsaken")
-
+    
     if not getattr(multiworld, "generation_is_fake", False):
 
         for location in location_table:
@@ -85,9 +88,13 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
                         locations_to_keep.extend(world.random.sample(location_in_category, world.random.randint(1, 10)))
 
         for location in location_table:
-            if location["name"] not in locations_to_keep and not any(location in sacred_categories for location in location["category"]):
+            if location["name"] not in locations_to_keep and not any(location in sacred_categories for location in location["category"]) and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
 
+        for location in location_table
+            if any(removed_characters) in location["name"] and location["name"] not in locationNamesToRemove:
+                locationNamesToRemove.append(location["name"])
+    
     for region in multiworld.regions:
         if region.player == player:
             for location in list(region.locations):
@@ -113,18 +120,20 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
 
     if is_option_enabled(multiworld, player, "Playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 1:
         for item in item_table:
-            if "Forsaken Moves" in item.get("category", []):
+            if "Forsaken Moves" in item.get("category", []) and item["name"] not in removed_items:
                 removed_items.append(item_config.pop(item["name"], None))
     elif is_option_enabled(multiworld, player, "Playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 2:
         for item in item_table:
-            if not "Forsaken Moves" in item.get("category", []) and "Forsaken Survivors" in item.get("category", []):
+            if not "Forsaken Moves" in item.get("category", []) and "Forsaken Survivors" in item.get("category", []) and item["name"] not in removed_items:
                 removed_items.append(item_config.pop(item["name"], None))
     else:
         pass
     
     for item in item_table:
-        if item["name"] in removed_characters and not item["name"] not in removed_items:
+        if item["name"] in world.options.Removed_Characters.value and item["name"] not in removed_items:
             removed_items.append(item_config.pop(item["name"], None))
+
+    logging.info(removed_items)
     
     return item_config
 
