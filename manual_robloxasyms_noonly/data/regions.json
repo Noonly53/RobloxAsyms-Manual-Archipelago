@@ -8,6 +8,6 @@
   "Killer Tasks": {
     "starting": true,
     "connects_to": [],
-    "requires": "|@All Survivors:1|, |@All Killers:1|"
+    "requires": "|@All Survivors:1| AND |@All Killers:1|"
   }
 }

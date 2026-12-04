@@ -33,22 +33,24 @@ class TasksPerCharacter(NamedRange):
     range_start = 3
     range_end = 10
     default = 5
-    special_range_names = {"Random Each": 11}
+    special_range_names = {"random each": 11}
 
-class MoveSanity(Option):
+class MoveSanity(Choice):
     """Which Move Sanity option you would like to use.
     Currently supports - Forsaken, Outcome Memories, JOMA
     Off - Survivor moves will not be included in generation
     On - Survivors will be replaced with their individual moves and logic will go by what moves you have
     Both - Both Survivors and their moves will be included in generation as seperate necessary items"""
     display_name = "Move Sanity"
-    Off = 1
-    On = 2
+    default = 1
+    option_On = 1
+    option_Off = 2
     Both = 3
 
 class PlayingForsaken(Toggle):
     """Includes Forsaken in Generation, must be on for any following Options in this category."""
     display_name = "Playing Forsaken"
+    default = False
 
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them
 def before_options_defined(options: dict[str, Type[Option[Any]]]) -> dict[str, Type[Option[Any]]]:
@@ -72,8 +74,8 @@ def after_options_defined(options: Type[PerGameCommonOptions]):
 # Use this Hook if you want to add your Option to an Option group (existing or not)
 def before_option_groups_created(groups: dict[str, list[Type[Option[Any]]]]) -> dict[str, list[Type[Option[Any]]]]:
     # Uses the format groups['GroupName'] = [TotalCharactersToWinWith]
-    ['Global'] = [TasksPerCharacter, MoveSanity]
-    ['Forsaken'] = [PlayingForsaken]
+    groups['Global'] = [TasksPerCharacter, MoveSanity]
+    groups['Forsaken'] = [PlayingForsaken]
     return groups
 
 def after_option_groups_created(groups: list[OptionGroup]) -> list[OptionGroup]:

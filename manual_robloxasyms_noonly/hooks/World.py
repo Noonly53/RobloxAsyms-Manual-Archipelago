@@ -70,10 +70,8 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     if not getattr(multiworld, "generation_is_fake", False):
 
         for location in location_table:
-            logging.info(location["category"])
             if location["category"] not in category_table and not any(category in sacred_categories for category in location["category"]):
                 category_table.append(location["category"])
-                logging.info(category_table)
 
         locations_to_keep = []
         for category in category_table:
@@ -83,8 +81,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
                     location_in_category.append(location["name"])
                     if len(location_in_category) == 10 and get_option_value(multiworld, player, "Tasks_Per_Character") != 11:
                         locations_to_keep.extend(world.random.sample(location_in_category, get_option_value(multiworld, player, "Tasks_Per_Character")))
-                        logging.info(locations_to_keep)
-                    elif len(location_in_category == 10) and get_option_value(multiworld,player, "Tasks_Per_Character") == 11:
+                    elif len(location_in_category) == 10 and get_option_value(multiworld, player, "Tasks_Per_Character") == 11:
                         locations_to_keep.extend(world.random.sample(location_in_category, world.random.randint(1, 10)))
 
         for location in location_table:
@@ -107,18 +104,19 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
 # {"Item Name": {ItemClassification.useful: 5}} <- You can also use the classification directly
 def before_create_items_all(item_config: dict[str, int|dict], world: World, multiworld: MultiWorld, player: int) -> dict[str, int|dict]:
 
-    if not is_option_enabled(world, player, "Playing_Forsaken"):
+    if not is_option_enabled(multiworld, player, "Playing_Forsaken"):
         for item in item_table:
-            if "Forsaken" in item["category"]:
-                item_config.pop(item, None)
-    if is_option_enabled(world, player, "Playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 1:
+            if "Forsaken" in item.get("category", []):
+                item_config.pop(item["name"], None)
+
+    if is_option_enabled(multiworld, player, "Playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 1:
         for item in item_table:
-            if "Forsaken Moves" in item["category"]:
-                item_config.pop(item, None)
-    elif is_option_enabled(world, player, "Playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 2:
+            if "Forsaken Moves" in item.get("category", []):
+                item_config.pop(item["name"], None)
+    elif is_option_enabled(multiworld, player, "Playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 2:
         for item in item_table:
-            if not "Forsaken Moves" in item["category"] and "Forsaken Survivors" in item["category"]:
-                item_config.pop(item, None)
+            if not "Forsaken Moves" in item.get("category", []) and "Forsaken Survivors" in item.get("category", []):
+                item_config.pop(item["name"], None)
     else:
         pass
     
