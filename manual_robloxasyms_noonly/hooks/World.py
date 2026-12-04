@@ -63,6 +63,8 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     removed_characters = []
     for character in world.options.Characters_Removed.value:
         removed_characters.append(character.split()[2])
+
+    logging.info(removed_characters)
     
     if not is_option_enabled(multiworld, player, "Playing_Forsaken"):
         for location in location_table:
@@ -91,7 +93,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
             if location["name"] not in locations_to_keep and not any(location in sacred_categories for location in location["category"]) and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
 
-        for location in location_table
+        for location in location_table:
             if any(removed_characters) in location["name"] and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
     
