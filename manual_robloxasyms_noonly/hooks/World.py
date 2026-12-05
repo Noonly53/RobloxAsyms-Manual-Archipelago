@@ -61,7 +61,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
         "Win Button"
     ]
     removed_characters = []
-    for character in world.options.Characters_Removed.value:
+    for character in world.options.Removed_Characters.value:
         removed_characters.append(character.split()[2])
     
     logging.info(removed_characters)
