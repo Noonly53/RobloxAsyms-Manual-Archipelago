@@ -43,9 +43,9 @@ class MoveSanity(Choice):
     Both - Both Survivors and their moves will be included in generation as seperate necessary items"""
     display_name = "Move Sanity"
     default = 1
-    option_On = 1
-    option_Off = 2
-    Both = 3
+    option_Off = 1
+    option_On = 2
+    option_Both = 3
 
 class RemovedCharacters(OptionSet):
     """Which characters you would like to exlude from the Multiworld, it is recommended to remove a few killers.
