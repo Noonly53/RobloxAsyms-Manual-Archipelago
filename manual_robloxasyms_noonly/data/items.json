@@ -550,6 +550,15 @@
       "progression": true
     },
     {
+      "name": "Forsaken - Azure",
+      "category": [
+        "All Killers",
+        "Forsaken",
+        "Forsaken Killers"
+      ],
+      "progression": true
+    },
+    {
       "name": "Forsaken - Noob Skin - Milestones",
       "category": [
         "All Skins",
@@ -3269,24 +3278,6 @@
     },
     {
       "name": "Forsaken - Chance Skin - Golden",
-      "category": [
-        "All Skins",
-        "Forsaken",
-        "Forsaken Survivor Skins"
-      ],
-      "filler": true
-    },
-    {
-      "name": "Forsaken - Jane Doe Skin - ",
-      "category": [
-        "All Skins",
-        "Forsaken",
-        "Forsaken Survivor Skins"
-      ],
-      "filler": true
-    },
-    {
-      "name": "Forsaken - Jane Doe Skin - ",
       "category": [
         "All Skins",
         "Forsaken",
