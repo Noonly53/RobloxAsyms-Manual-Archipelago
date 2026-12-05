@@ -1,5 +1,5 @@
 # Object classes from AP that represent different types of options that you can create
-from Options import Option, FreeText, NumericOption, Toggle, DefaultOnToggle, Choice, TextChoice, Range, NamedRange, OptionGroup, PerGameCommonOptions, Optionset
+from Options import Option, FreeText, NumericOption, Toggle, DefaultOnToggle, Choice, TextChoice, Range, NamedRange, OptionGroup, PerGameCommonOptions, OptionSet
 # These helper methods allow you to determine if an option has been set, or what its value is, for any player in the multiworld
 from ..Helpers import is_option_enabled, get_option_value
 from typing import Type, Any
@@ -47,7 +47,7 @@ class MoveSanity(Choice):
     option_Off = 2
     Both = 3
 
-class RemovedCharacters(Optionset):
+class RemovedCharacters(OptionSet):
     """Which characters you would like to exlude from the Multiworld, it is recommended to remove a few killers.
     Format:
     [Game Name] - [Character Name]"""
