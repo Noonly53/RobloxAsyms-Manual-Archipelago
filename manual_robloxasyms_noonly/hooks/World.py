@@ -61,24 +61,32 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
         "Win Button"
     ]
     removed_characters = []
+    # Create a list of characters removed in the format of just their names
     for character in world.options.Removed_Characters.value:
         removed_characters.append(character.split()[2])
     
     logging.info(removed_characters)
-    
+    # Remove any locations if forsaken is turned off
     if not is_option_enabled(multiworld, player, "Playing_Forsaken"):
         for location in location_table:
             if "Forsaken" in location["category"]:
                 locationNamesToRemove.append(location["Name"])
                 sacred_categories.extend("Forsaken")
+
+    for location in location_table:
+        if "Win " in location["name"]:
+            location["requires"] = f"|Wintoken:{get_option_value(multiworld, player, "wintoken_amount")}"
+            break
     
     if not getattr(multiworld, "generation_is_fake", False):
 
+        # Create a category table without any specified categories
         for location in location_table:
             if location["category"] not in category_table and not any(category in sacred_categories for category in location["category"]):
                 category_table.append(location["category"])
 
         locations_to_keep = []
+        # Edit the amount of locations for each character if it reaches 10 locations. (Might change this soon)
         for category in category_table:
             location_in_category = []
             for location in location_table:
@@ -134,6 +142,11 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     for item in item_table:
         if item["name"] in world.options.Removed_Characters.value and item["name"] not in removed_items:
             removed_items.append(item_config.pop(item["name"], None))
+
+    for item in item_table:
+        if item["name"] == "Wintoken":
+            item["count"] = get_option_value(multiworld, player, "wintoken_amount") + 5
+            break
 
     logging.info(removed_items)
     
