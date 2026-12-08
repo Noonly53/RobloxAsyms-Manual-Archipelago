@@ -66,7 +66,15 @@ class RemovedCharacters(OptionSet):
         "Forsaken - Builderman",
         "Forsaken - Dusekkar",
         "Forsaken - Taph",
-        "Forsaken - Helperbot"
+        "Forsaken - Helperbot",
+        "Forsaken - Slasher",
+        "Forsaken - c00lkidd",
+        "Forsaken - John Doe",
+        "Forsaken - 1x1x1x1",
+        "Forsaken - Noli",
+        "Forsaken - Nosferatu",
+        "Forsaken - Guest 666",
+        "Forsaken - Azure"
     ])
 
 class PlayingForsaken(Toggle):

@@ -63,7 +63,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     removed_characters = []
     # Create a list of characters removed in the format of just their names
     for character in world.options.Removed_Characters.value:
-        removed_characters.append(character.split()[2])
+        removed_characters.append(character.split()[2:])
     
     logging.info(removed_characters)
     # Remove any locations if forsaken is turned off
@@ -142,7 +142,9 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     for item in item_table:
         if item["name"] in world.options.Removed_Characters.value and item["name"] not in removed_items:
             removed_items.append(item_config.pop(item["name"], None))
-
+        if any(character in item["name"] for character in world.options.Removed_Characters.value) and item["name"] not in removed_items:
+            removed_items.append(item_config.pop(item["name"], None))
+            
     for item in item_table:
         if item["name"] == "Wintoken":
             item["count"] = get_option_value(multiworld, player, "wintoken_amount") + 5
