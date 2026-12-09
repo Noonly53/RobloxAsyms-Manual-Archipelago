@@ -35,6 +35,12 @@
             "default": 10,
             "range_end": 30,
             "group": "Goal Options"
+        },
+        "auto_balance_starting_amount":{
+            "type": "Toggle",
+            "display_name": "Auto-balance Starting Character Amount",
+            "description": "When on, the player starts with an amount of characters reletive to the amount of games played.",
+            "group": "[Noonly Decides where this goes] Options"
         }
     }
 }

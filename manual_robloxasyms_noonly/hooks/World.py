@@ -157,6 +157,50 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
             location["requires"] = f"|Wintoken:{get_option_value(multiworld, player, "wintoken_amount")}|"
             break
 
+
+    auto_balance = is_option_enabled(multiworld, player, "Auto_Balance_Starting_Amount")
+    #Noonotes - Default values for when auto-balance is off
+    survivorAmount = 2
+    killerAmount = 1
+
+
+    if auto_balance:
+        #Noonotes - this sets the variables if auto_balance is on
+        survivorAmount = 0
+        killerAmount = 0
+        gamesPlayed = 0
+
+        if is_option_enabled(multiworld, player, "Playing_Forsaken"):
+            survivorAmount += 1
+            killerAmount += 1
+            gamesPlayed += 1
+
+        # Noonotes - use this template for other games
+        # if is_option_enabled(multiworld, player, "enter game name")
+        #    however much survivors/killers you want to increment. 
+        #    gamesPlayed += 1    because each option is tied to one game.
+
+    #Noonotes - Force the amount of surv/killers below a certain number, in this case... 3 surv and 2 killer
+    if survivorAmount > 3:
+        survivorAmount = 3
+
+    if killerAmount > 2:
+        killerAmount = 2
+
+    #Noonotes - before create items starting (the function we in rn) runs after the before create items all, meaning we can just search for any character remaining in the item_pool.
+    #Just make sure the item's category contains the All Survivors/Killers.
+    for _ in range(survivorAmount):
+        character = world.random.choice(item_table)
+        if "All Survivors" in character.get("category", []):
+            remove_specific_item(item_table, character)
+            multiworld.push_precollected(character)
+
+    for _ in range(killerAmount):
+            character = world.random.choice(item_table)
+            if "All Killers" in character.get("category", []):
+                remove_specific_item(item_table, character)
+                multiworld.push_precollected(character)
+
     return item_pool
 
 # The item pool after starting items are processed but before filler is added, in case you want to see the raw item pool at that stage
