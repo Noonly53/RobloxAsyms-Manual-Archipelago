@@ -67,10 +67,10 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     
     logging.info(removed_characters)
     # Remove any locations if forsaken is turned off
-    if not is_option_enabled(multiworld, player, "Playing_Forsaken"):
+    if not is_option_enabled(multiworld, player, "playing_forsaken"):
         for location in location_table:
             if "Forsaken" in location["category"]:
-                locationNamesToRemove.append(location["Name"])
+                locationNamesToRemove.append(location["name"])
                 sacred_categories.extend("Forsaken")
     
     if not getattr(multiworld, "generation_is_fake", False):
@@ -122,16 +122,16 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     
     removed_items = []
     
-    if not is_option_enabled(multiworld, player, "Playing_Forsaken"):
+    if not is_option_enabled(multiworld, player, "playing_Forsaken"):
         for item in item_table:
             if "Forsaken" in item.get("category", []):
                 removed_items.append(item_config.pop(item["name"], None))
 
-    if is_option_enabled(multiworld, player, "Playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 1:
+    if is_option_enabled(multiworld, player, "playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 1:
         for item in item_table:
             if "Forsaken Moves" in item.get("category", []) and item["name"] not in removed_items:
                 removed_items.append(item_config.pop(item["name"], None))
-    elif is_option_enabled(multiworld, player, "Playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 2:
+    elif is_option_enabled(multiworld, player, "playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 2:
         for item in item_table:
             if not "Forsaken Moves" in item.get("category", []) and "Forsaken Survivors" in item.get("category", []) and item["name"] not in removed_items:
                 removed_items.append(item_config.pop(item["name"], None))
@@ -159,7 +159,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
             break
 
 
-    auto_balance = is_option_enabled(multiworld, player, "Auto_Balance_Starting_Amount")
+    auto_balance = is_option_enabled(multiworld, player, "auto_balance_starting_amount")
     #Noonotes - Default values for when auto-balance is off
     survivorAmount = 2
     killerAmount = 1
@@ -171,7 +171,12 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
         killerAmount = 0
         gamesPlayed = 0
 
-        if is_option_enabled(multiworld, player, "Playing_Forsaken"):
+        if is_option_enabled(multiworld, player, "playing_forsaken"):
+            survivorAmount += 1
+            killerAmount += 1
+            gamesPlayed += 1
+
+        if is_option_enabled(multiworld, player, "playing_JOMA"):
             survivorAmount += 1
             killerAmount += 1
             gamesPlayed += 1

@@ -36,12 +36,56 @@
             "range_end": 30,
             "group": "Goal Options"
         },
+        "tasks_per_character":{
+            "type": "Range",
+            "display_name": "Tasks Per Character",
+            "description": [ "Amount of tasks / locations for each character when generated.",
+                            "Random Each = Random amount for each character",
+                            "Only Supports - Forsaken, Outcome Memories, JOMA and Pursuitcore" ],
+            "range_start": 3,
+            "default": 5,
+            "range_end": 10,
+            "values": {
+                "random for each character": 11
+            },
+            "group": "Global"
+        },
+        "move_sanity":{
+            "type": "Choice",
+            "display_name": "Move Sanity",
+            "description": [ "Which Move Sanity option you would like to use.",
+                            "Currently supports - Forsaken, Outcome Memories, JOMA",
+                            "Off - Survivor moves will not be included in generation",
+                            "On - Survivors will be replaced with their individual moves and logic will go by what moves you have",
+                            "Both - Both Survivors and their moves will be included in generation as seperate necessary items" ],
+            "values": {
+                "Off":0,
+                "On":1,
+                "Both":2
+            },
+            "default": 0,
+            "group": "Global"
+        },
         "auto_balance_starting_amount":{
             "type": "Toggle",
             "default": true,
             "display_name": "Auto-balance Starting Character Amount",
             "description": "When on, the player starts with an amount of characters reletive to the amount of games played.",
             "group": "[Noonly Decides where this goes] Options"
+        },
+        "playing_forsaken":{
+            "type": "Toggle",
+            "default": false,
+            "display_name": "Playing Forsaken",
+            "description": "Includes Forsaken in Generation, must be on for any following Options in this category.",
+            "group": "Forsaken"
+        },
+        "playing_JOMA":{
+            "type": "Toggle",
+            "default": false,
+            "display_name": "Playing JOMA",
+            "description": "Includes Just One More Asym in Generation, must be on for any following Options in this category.",
+            "group": "JOMA"
         }
     }
 }
