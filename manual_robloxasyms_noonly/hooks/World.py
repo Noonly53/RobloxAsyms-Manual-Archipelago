@@ -87,13 +87,13 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
             for location in location_table:
                 if location["category"] == category:
                     location_in_category.append(location["name"])
-                    if "Final Task" in location["category"] and get_option_value(multiworld, player, "Tasks_Per_Character") != 11:
+                    if "Final Task" in location["category"] and get_option_value(multiworld, player, "tasks_per_character") != 11:
                         if len(location_in_category) < get_option_value(multiworld, player, "tasks_per_character"):
                             random_location_amount = len(location_in_category)
                         else:
-                            random_location_amount = get_option_value(multiworld, player, "Tasks_Per_Character")
+                            random_location_amount = get_option_value(multiworld, player, "tasks_per_character")
                         locations_to_keep.extend(world.random.sample(location_in_category, random_location_amount))
-                    elif "Final Task" in location["category"] and get_option_value(multiworld, player, "Tasks_Per_Character") == 11:
+                    elif "Final Task" in location["category"] and get_option_value(multiworld, player, "tasks_per_character") == 11:
                         locations_to_keep.extend(world.random.sample(location_in_category, world.random.randint(1, len(location_in_category))))
 
         for location in location_table:
