@@ -38,6 +38,7 @@
         },
         "auto_balance_starting_amount":{
             "type": "Toggle",
+            "default": true,
             "display_name": "Auto-balance Starting Character Amount",
             "description": "When on, the player starts with an amount of characters reletive to the amount of games played.",
             "group": "[Noonly Decides where this goes] Options"

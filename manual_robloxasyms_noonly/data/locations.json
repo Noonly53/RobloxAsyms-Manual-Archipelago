@@ -96,7 +96,8 @@
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Noob Tasks"
+        "Forsaken - Noob Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Noob| OR {|Forsaken - Noob - Bloxy Cola| AND |Forsaken - Noob - Slateskin Potion| AND |Forsaken - Noob - Ghostburger|}"
     },
@@ -186,7 +187,8 @@
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - 007n7 Tasks"
+        "Forsaken - 007n7 Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - 007n7| or |Forsaken - 007n7 - Clone|"
     },
@@ -276,7 +278,8 @@
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Veeronica Tasks"
+        "Forsaken - Veeronica Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|}"
     },
@@ -366,7 +369,8 @@
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Shedletsky Tasks"
+        "Forsaken - Shedletsky Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Shedletsky| OR |Forsaken - Shedletsky - Slash|"
     },
@@ -456,7 +460,8 @@
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Two Time Tasks"
+        "Forsaken - Two Time Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Two Time| OR |Forsaken - Two Time - Sacrificial Dagger|"
     },
@@ -546,7 +551,8 @@
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Guest 1337 Tasks"
+        "Forsaken - Guest 1337 Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Guest 1337| OR |Forsaken - Guest 1337 - Block|"
     },
@@ -636,7 +642,8 @@
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Chance Tasks"
+        "Forsaken - Chance Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|}"
     },
@@ -726,7 +733,8 @@
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Jane Doe Tasks"
+        "Forsaken - Jane Doe Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Jane Doe| OR |Forsaken - Jane Doe - Crystal Pitch|"
     },
@@ -816,7 +824,8 @@
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Elliot Tasks"
+        "Forsaken - Elliot Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Elliot| OR |Forsaken - Elliot - Rush Hour|"
     },
@@ -906,7 +915,8 @@
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Builderman Tasks"
+        "Forsaken - Builderman Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Builderman| OR |Forsaken - Builderman - Dispenser|"
     },
@@ -996,7 +1006,8 @@
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Dusekkar Tasks"
+        "Forsaken - Dusekkar Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Dusekkar| OR |Forsaken - Dusekkar - Plasma Beam|"
     },
@@ -1086,7 +1097,8 @@
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Taph Tasks"
+        "Forsaken - Taph Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Taph| OR |Forsaken - Taph - Subspace Tripmine|"
     },
@@ -1176,7 +1188,8 @@
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Helperbot Tasks"
+        "Forsaken - Helperbot Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Helperbot| OR {|Forsaken - Helperbot - Pulse| AND |Forsaken - Helperbot - Inspire|}"
     },
@@ -1266,7 +1279,8 @@
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Slasher Tasks"
+        "Forsaken - Slasher Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Slasher|"
     },
@@ -1356,7 +1370,8 @@
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - c00lkidd Tasks"
+        "Forsaken - c00lkidd Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - c00lkidd|"
     },
@@ -1446,7 +1461,8 @@
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - John Doe Tasks"
+        "Forsaken - John Doe Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - John Doe|"
     },
@@ -1536,7 +1552,8 @@
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - 1x1x1x1 Tasks"
+        "Forsaken - 1x1x1x1 Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - 1x1x1x1|"
     },
@@ -1626,7 +1643,8 @@
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Noli Tasks"
+        "Forsaken - Noli Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Noli|"
     },
@@ -1716,7 +1734,8 @@
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Nosferatu Tasks"
+        "Forsaken - Nosferatu Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Nosferatu|"
     },
@@ -1806,7 +1825,8 @@
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Guest 666 Tasks"
+        "Forsaken - Guest 666 Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Guest 666|"
     },
@@ -1896,7 +1916,8 @@
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
-        "Forsaken - Azure Tasks"
+        "Forsaken - Azure Tasks",
+        "Final Task"
       ],
       "requires": "|Forsaken - Azure|"
     }

@@ -87,10 +87,14 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
             for location in location_table:
                 if location["category"] == category:
                     location_in_category.append(location["name"])
-                    if len(location_in_category) == 10 and get_option_value(multiworld, player, "Tasks_Per_Character") != 11:
-                        locations_to_keep.extend(world.random.sample(location_in_category, get_option_value(multiworld, player, "Tasks_Per_Character")))
-                    elif len(location_in_category) == 10 and get_option_value(multiworld, player, "Tasks_Per_Character") == 11:
-                        locations_to_keep.extend(world.random.sample(location_in_category, world.random.randint(1, 10)))
+                    if "Final Task" in location["category"] and get_option_value(multiworld, player, "Tasks_Per_Character") != 11:
+                        if len(location_in_category) < get_option_value(multiworld, player, "tasks_per_character"):
+                            random_location_amount = len(location_in_category)
+                        else:
+                            random_location_amount = get_option_value(multiworld, player, "Tasks_Per_Character")
+                        locations_to_keep.extend(world.random.sample(location_in_category, random_location_amount))
+                    elif "Final Task" in location["category"] and get_option_value(multiworld, player, "Tasks_Per_Character") == 11:
+                        locations_to_keep.extend(world.random.sample(location_in_category, world.random.randint(1, len(location_in_category))))
 
         for location in location_table:
             if location["name"] not in locations_to_keep and not any(location in sacred_categories for location in location["category"]) and location["name"] not in locationNamesToRemove:
@@ -140,10 +144,7 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
         if any(character in item["name"] for character in world.options.Removed_Characters.value) and item["name"] not in removed_items:
             removed_items.append(item_config.pop(item["name"], None))
             
-    for item in item_table:
-        if item["name"] == "Wintoken":
-            item["count"] = get_option_value(multiworld, player, "wintoken_amount") + 5
-            break
+    item_config["Wintoken"] = world.options.wintoken_amount.value + 5
 
     logging.info(removed_items)
     
