@@ -72,11 +72,6 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
             if "Forsaken" in location["category"]:
                 locationNamesToRemove.append(location["Name"])
                 sacred_categories.extend("Forsaken")
-
-    for location in location_table:
-        if "Win " in location["name"]:
-            location["requires"] = f"|Wintoken:{get_option_value(multiworld, player, "wintoken_amount")}"
-            break
     
     if not getattr(multiworld, "generation_is_fake", False):
 
@@ -156,6 +151,10 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
 
 # The item pool before starting items are processed, in case you want to see the raw item pool at that stage
 def before_create_items_starting(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
+
+    for location in location_table:
+        if "Win " in location["name"]:
+            location["requires"] = f"|Wintoken:{get_option_value(multiworld, player, "wintoken_amount")}"
 
     return item_pool
 
