@@ -63,7 +63,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     removed_characters = []
     # Create a list of characters removed in the format of just their names
     for character in world.options.Removed_Characters.value:
-        removed_characters.append(character.split()[2:])
+        removed_characters.append(character.split('', 2)[2])
     
     logging.info(removed_characters)
     # Remove any locations if forsaken is turned off

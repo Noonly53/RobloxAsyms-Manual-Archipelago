@@ -24,6 +24,7 @@
     "user": {
         "wintoken_amount":{
             "type": "Range",
+            "display_name": "Wintoken Amount",
             "description": [
                 "How many Wintokens will be included in generation",
                 "Only applies if the goal is: Collect all Wintokens",
