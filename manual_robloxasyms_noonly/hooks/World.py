@@ -154,7 +154,8 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
 
     for location in location_table:
         if "Win " in location["name"]:
-            location["requires"] = f"|Wintoken:{get_option_value(multiworld, player, "wintoken_amount")}"
+            location["requires"] = f"|Wintoken:{get_option_value(multiworld, player, "wintoken_amount")}|"
+            break
 
     return item_pool
 
