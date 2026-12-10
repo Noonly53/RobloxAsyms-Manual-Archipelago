@@ -8,6 +8,10 @@
     {
       "item_categories": ["All Skins"],
       "random": 20
+    },
+    {
+      "item_categories": ["All Survivors"],
+      "random": 2
     }
   ]
 }
