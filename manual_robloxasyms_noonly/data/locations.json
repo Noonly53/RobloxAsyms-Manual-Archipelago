@@ -1920,6 +1920,552 @@
         "Final Task"
       ],
       "requires": "|Forsaken - Azure|"
+    },
+    {
+      "name": "As Noob, Push an Adversary off an edge 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Noob Tasks"
+      ],
+      "requires": "|JOMA - Noob|"
+    },
+    {
+      "name": "As Noob, Push an Adversary 10 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Noob Tasks"
+      ],
+      "requires": "|JOMA - Noob|"
+    },
+    {
+      "name": "As Noob, Throw a rock at an Adversary 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Noob Tasks"
+      ],
+      "requires": "|JOMA - Noob|"
+    },
+    {
+      "name": "As Noob, Heal yourself to full with Sandwich",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Noob Tasks"
+      ],
+      "requires": "|JOMA - Noob|"
+    },
+    {
+      "name": "As Noob, Give an Ally a Sandwich 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Noob Tasks"
+      ],
+      "requires": "|JOMA - Noob|"
+    },
+    {
+      "name": "As Noob, Eat 3 Sandwiches in one round... Fatty",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Noob Tasks"
+      ],
+      "requires": "|JOMA - Noob|"
+    },
+    {
+      "name": "As Noob, Push a Guilt or Sin in their landslide windup",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Noob Tasks"
+      ],
+      "requires": "|JOMA - Noob|"
+    },
+    {
+      "name": "As Noob, Throw a rock at a Guilt or Sin throwing a rock",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Noob Tasks"
+      ],
+      "requires": "|JOMA - Noob|"
+    },
+    {
+      "name": "As Noob, Hit an Adversary with a rock from a large distance",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Noob Tasks"
+      ],
+      "requires": "|JOMA - Noob|"
+    },
+    {
+      "name": "As Noob, Interrupt an Adversary's move with Rock Throw",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Noob Tasks",
+        "Last Task"
+      ],
+      "requires": "|JOMA - Noob|"
+    },
+    {
+      "name": "As Jester, Successfully land a double Dodge",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Jester Tasks"
+      ],
+      "requires": "|JOMA - Jester|"
+    },
+    {
+      "name": "As Jester, Give an Adversary the joy of Confetti 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Jester Tasks"
+      ],
+      "requires": "|JOMA - Jester|"
+    },
+    {
+      "name": "As Jester, Give an Ally the joy of Confetti 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Jester Tasks"
+      ],
+      "requires": "|JOMA - Jester|"
+    },
+    {
+      "name": "As Jester, Hit an Adversary with Ball 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Jester Tasks"
+      ],
+      "requires": "|JOMA - Jester|"
+    },
+    {
+      "name": "As Jester, Use Cartwheel 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Jester Tasks"
+      ],
+      "requires": "|JOMA - Jester|"
+    },
+    {
+      "name": "As Jester, Dodge an Adversary 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Jester Tasks"
+      ],
+      "requires": "|JOMA - Jester|"
+    },
+    {
+      "name": "As Jester, Whack an Adversary with a Mallet 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Jester Tasks"
+      ],
+      "requires": "|JOMA - Jester|"
+    },
+    {
+      "name": "As Jester, Throw a Pie at an Adversary 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Jester Tasks"
+      ],
+      "requires": "|JOMA - Jester|"
+    },
+    {
+      "name": "As Jester, Throw a Pie at an Executioner",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Jester Tasks"
+      ],
+      "requires": "|JOMA - Jester|"
+    },
+    {
+      "name": "As Jester, Balance 2 Pies in your inventory at once",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Jester Tasks",
+        "Last Task"
+      ],
+      "requires": "|JOMA - Jester|"
+    },
+    {
+      "name": "As Knight, Slash an Adversary 20 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Knight Tasks"
+      ],
+      "requires": "|JOMA - Knight|"
+    },
+    {
+      "name": "As Knight, Cleave an Adversary 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Knight Tasks"
+      ],
+      "requires": "|JOMA - Knight|"
+    },
+    {
+      "name": "As Knight, Parry an Adversary 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Knight Tasks"
+      ],
+      "requires": "|JOMA - Knight|"
+    },
+    {
+      "name": "As Knight, Parry a Dullahan",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Knight Tasks"
+      ],
+      "requires": "|JOMA - Knight|"
+    },
+    {
+      "name": "As Knight, Have Braveheart active",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Knight Tasks"
+      ],
+      "requires": "|JOMA - Knight|"
+    },
+    {
+      "name": "As Knight, Parry an attack that would have otherwise killed you",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Knight Tasks"
+      ],
+      "requires": "|JOMA - Knight|"
+    },
+    {
+      "name": "As Knight, Hit two Adversary's with one Cleave",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Knight Tasks"
+      ],
+      "requires": "|JOMA - Knight|"
+    },
+    {
+      "name": "As Knight, Cleave an Adversary with Braveheart active",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Knight Tasks"
+      ],
+      "requires": "|JOMA - Knight|"
+    },
+    {
+      "name": "As Knight, Parry an Adversary with Braveheart active",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Knight Tasks"
+      ],
+      "requires": "|JOMA - Knight|"
+    },
+    {
+      "name": "As Knight, Push a Adversary off an edge with Slash",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Knight Tasks",
+        "Last Task"
+      ],
+      "requires": "|JOMA - Knight|"
+    },
+    {
+      "name": "As Brawler, Land a full Punch combo 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Brawler Tasks"
+      ],
+      "requires": "|JOMA - Brawler|"
+    },
+    {
+      "name": "As Brawler, Proc an Adversary's weakpoint 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Brawler Tasks"
+      ],
+      "requires": "|JOMA - Brawler|"
+    },
+    {
+      "name": "As Brawler, Hit an Adversary with Beatdown",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Brawler Tasks"
+      ],
+      "requires": "|JOMA - Brawler|"
+    },
+    {
+      "name": "As Brawler, Dodge an Adversary 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Brawler Tasks"
+      ],
+      "requires": "|JOMA - Brawler|"
+    },
+    {
+      "name": "As Brawler, Fully land a boosted Punch Combo",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Brawler Tasks"
+      ],
+      "requires": "|JOMA - Brawler|"
+    },
+    {
+      "name": "As Brawler, Perform a Boosted Workout",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Brawler Tasks"
+      ],
+      "requires": "|JOMA - Brawler|"
+    },
+    {
+      "name": "As Brawler, Punch an Anarchist 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Brawler Tasks"
+      ],
+      "requires": "|JOMA - Brawler|"
+    },
+    {
+      "name": "As Brawler, Dodge an attack that would have otherwise killed you",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Brawler Tasks"
+      ],
+      "requires": "|JOMA - Brawler|"
+    },
+    {
+      "name": "As Brawler, Land a boosted Punch Combo while fully worked out",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Brawler Tasks"
+      ],
+      "requires": "|JOMA - Brawler|"
+    },
+    {
+      "name": "As Brawler, Heal yourself to full with Workout",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Brawler Tasks",
+        "Last Task"
+      ],
+      "requires": "|JOMA - Brawler|"
+    },
+    {
+      "name": "As Firefighter, Use 100% Fuel in one Flamethrower usage",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firefighter Tasks"
+      ],
+      "requires": "|JOMA - Firefighter|"
+    },
+    {
+      "name": "As Firefighter, Burn an Adversary for roughly 50 seconds",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firefighter Tasks"
+      ],
+      "requires": "|JOMA - Firefighter|"
+    },
+    {
+      "name": "As Firefighter, Hit an Adversary with Molotov 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firefighter Tasks"
+      ],
+      "requires": "|JOMA - Firefighter|"
+    },
+    {
+      "name": "As Firefighter, Land a Fireaxe on an Adversary",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firefighter Tasks"
+      ],
+      "requires": "|JOMA - Firefighter|"
+    },
+    {
+      "name": "As Firefighter, Light an Adversary on fire with Molotov's splash radius",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firefighter Tasks"
+      ],
+      "requires": "|JOMA - Firefighter|"
+    },
+    {
+      "name": "As Firefighter, Whiff a Fireaxe close to an Adversary 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firefighter Tasks"
+      ],
+      "requires": "|JOMA - Firefighter|"
+    },
+    {
+      "name": "As Firefighter, Land two Fireaxes in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firefighter Tasks"
+      ],
+      "requires": "|JOMA - Firefighter|"
+    },
+    {
+      "name": "As Firefighter, Use Flamethrower on a ragdolled or stunned Adversary",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firefighter Tasks"
+      ],
+      "requires": "|JOMA - Firefighter|"
+    },
+    {
+      "name": "As Firefighter, Land a Molotov from a large distance",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firefighter Tasks"
+      ],
+      "requires": "|JOMA - Firefighter|"
+    },
+    {
+      "name": "As Firefighter, Land 5 Molotovs",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firefighter Tasks",
+        "Last Task"
+      ],
+      "requires": "|JOMA - Firefighter|"
+    },
+    {
+      "name": "As Guest, Kick an Adversary 10 Times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Guest Tasks"
+      ],
+      "requires": "|JOMA - Guest|"
+    },
+    {
+      "name": "As Guest, Sweep an Adversary 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Guest Tasks"
+      ],
+      "requires": "|JOMA - Guest|"
+    },
+    {
+      "name": "As Guest, Dropkick an Adversary",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Guest Tasks"
+      ],
+      "requires": "|JOMA - Guest|"
+    },
+    {
+      "name": "As Guest, Save an Ally with Rush",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Guest Tasks"
+      ],
+      "requires": "|JOMA - Guest|"
+    },
+    {
+      "name": "As Guest, Dodgeroll an Adversary's Attack",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Guest Tasks"
+      ],
+      "requires": "|JOMA - Guest|"
+    },
+    {
+      "name": "As Guest, Whiff a Dropkick and die for it",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Guest Tasks"
+      ],
+      "requires": "|JOMA - Guest|"
+    },
+    {
+      "name": "As Guest, Strike an Adversary 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Guest Tasks"
+      ],
+      "requires": "|JOMA - Guest|"
+    },
+    {
+      "name": "As Guest, Push an Adversary off an Edge 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Guest Tasks"
+      ],
+      "requires": "|JOMA - Guest|"
+    },
+    {
+      "name": "As Guest, Land all three variants of Kick in rapid succession",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Guest Tasks"
+      ],
+      "requires": "|JOMA - Guest|"
+    },
+    {
+      "name": "As Guest, Have -150 Stamina",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Guest Tasks",
+        "Last Task"
+      ],
+      "requires": "|JOMA - Guest|"
     }
   ]
 }

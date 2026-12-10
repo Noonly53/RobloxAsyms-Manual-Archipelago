@@ -70,8 +70,13 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     # Remove any locations if forsaken is turned off
     if not is_option_enabled(multiworld, player, "playing_forsaken"):
         for location in location_table:
-            if "Forsaken" in location["category"]:
+            if "Forsaken" in location["category"] and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
+
+    if not is_option_enabled(multiworld, player, "playing_joma"):
+            for location in location_table:
+                if "JOMA" in location["category"] and location["name"] not in locationNamesToRemove:
+                    locationNamesToRemove.append(location["name"])
     
     if not getattr(multiworld, "generation_is_fake", False):
 
