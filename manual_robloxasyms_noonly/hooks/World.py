@@ -59,8 +59,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     category_table = []
     sacred_categories = [
         "Win Button",
-        "Final Task",
-        "Forsaken"
+        "Final Task"
     ]
     removed_characters = []
     # Create a list of characters removed in the format of just their names
@@ -79,7 +78,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
         # Create a category table without any specified categories
         for location in location_table:
             if location["category"] not in category_table and not any(category in sacred_categories for category in location["category"]):
-                category_table.append(location["category"])
+                category_table.extend(location["category"])
 
         logging.info(f"Category Table: {category_table}")
 
