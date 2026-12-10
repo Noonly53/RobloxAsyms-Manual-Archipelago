@@ -84,18 +84,21 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
         locations_to_keep = []
         for category in category_table:
             locations_in_category = []
+            logging.info(locations_in_category)
             for location in location_table:
                 if category in location["category"]:
                     locations_in_category.append(location["name"])
                     if "Final Task" in location["category"] and category in location["category"]and get_option_value(multiworld, player, "tasks_per_character") != 11:
                         if len(locations_in_category) < get_option_value(multiworld, player, "tasks_per_character"):
-                            random_location_amount = len(locations_in_category)
+                            random_location_amount = len(locations_in_category),
+                            logging.info(locations_in_category)
                         else:
                             random_location_amount = get_option_value(multiworld, player, "tasks_per_character")
                         locations_to_keep.extend(world.random.sample(locations_in_category, random_location_amount))
+                        logging.info(random_location_amount)
                     elif "Final Task" in location["category"] and category in location["category"] and get_option_value(multiworld, player, "tasks_per_character") == 11:
                         locations_to_keep.extend(world.random.sample(locations_in_category, world.random.randint(1, len(locations_in_category))))
-
+        logging.info(locations_to_keep)
         for location in location_table:
             if location["name"] not in locations_to_keep and not any(location in sacred_categories for location in location["category"]) and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
