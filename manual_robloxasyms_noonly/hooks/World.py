@@ -77,29 +77,27 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
 
         # Create a category table without any specified categories
         for location in location_table:
-            if location["category"] not in category_table and not any(category in sacred_categories for category in location["category"]):
-                category_table.extend(location["category"])
+            if not any(category in location["category"] for category in category_table):
+                " ".join(category_table[1:])
 
         logging.info(f"Category Table: {category_table}")
 
         locations_to_keep = []
         for category in category_table:
             locations_in_category = []
-            logging.info(f"locations in category:{locations_in_category}")
             for location in location_table:
                 if category in location["category"]:
                     locations_in_category.append(location["name"])
-                    logging.info(f"locations in category after:{locations_in_category}")
-                    if "Final Task" in location["category"] and category in location["category"]and get_option_value(multiworld, player, "tasks_per_character") != 11:
+                    if "Final Task" in location["category"] and get_option_value(multiworld, player, "tasks_per_character") != 11:
                         if len(locations_in_category) < get_option_value(multiworld, player, "tasks_per_character"):
-                            random_location_amount = len(locations_in_category),
-                            logging.info(f"{locations_in_category}")
+                            location_number = len(locations_in_category)
                         else:
-                            random_location_amount = get_option_value(multiworld, player, "tasks_per_character")
-                        locations_to_keep.extend(world.random.sample(locations_in_category, random_location_amount))
-                        logging.info(f"locations to keep: {locations_to_keep}")
-                    elif "Final Task" in location["category"] and category in location["category"] and get_option_value(multiworld, player, "tasks_per_character") == 11:
+                            locations_to_keep = get_option_value(multiworld, player, "tasks_per_character")
+                        locations_to_keep.extend(world.random.sample(locations_in_category, location_number))
+                        pass
+                    elif "Final Task" in location["category"] and get_option_value(multiworld, player, "tasks_per_character") == 11:
                         locations_to_keep.extend(world.random.sample(locations_in_category, world.random.randint(1, len(locations_in_category))))
+                        pass
 
         logging.info(f"locations to keep after:{locations_to_keep}")
 
