@@ -58,7 +58,9 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
 
     category_table = []
     sacred_categories = [
-        "Win Button"
+        "Win Button",
+        "Final Task",
+        "Forsaken"
     ]
     removed_characters = []
     # Create a list of characters removed in the format of just their names
@@ -71,7 +73,6 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
         for location in location_table:
             if "Forsaken" in location["category"]:
                 locationNamesToRemove.append(location["name"])
-                sacred_categories.extend("Forsaken")
     
     if not getattr(multiworld, "generation_is_fake", False):
 
@@ -81,20 +82,19 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
                 category_table.append(location["category"])
 
         locations_to_keep = []
-        # Edit the amount of locations for each character if it reaches 10 locations. (Might change this soon)
         for category in category_table:
-            location_in_category = []
+            locations_in_category = []
             for location in location_table:
-                if location["category"] == category:
-                    location_in_category.append(location["name"])
-                    if "Final Task" in location["category"] and get_option_value(multiworld, player, "tasks_per_character") != 11:
-                        if len(location_in_category) < get_option_value(multiworld, player, "tasks_per_character"):
-                            random_location_amount = len(location_in_category)
+                if category in location["category"]:
+                    locations_in_category.append(location["name"])
+                    if "Final Task" in location["category"] and category in location["category"]and get_option_value(multiworld, player, "tasks_per_character") != 11:
+                        if len(locations_in_category) < get_option_value(multiworld, player, "tasks_per_character"):
+                            random_location_amount = len(locations_in_category)
                         else:
                             random_location_amount = get_option_value(multiworld, player, "tasks_per_character")
-                        locations_to_keep.extend(world.random.sample(location_in_category, random_location_amount))
-                    elif "Final Task" in location["category"] and get_option_value(multiworld, player, "tasks_per_character") == 11:
-                        locations_to_keep.extend(world.random.sample(location_in_category, world.random.randint(1, len(location_in_category))))
+                        locations_to_keep.extend(world.random.sample(locations_in_category, random_location_amount))
+                    elif "Final Task" in location["category"] and category in location["category"] and get_option_value(multiworld, player, "tasks_per_character") == 11:
+                        locations_to_keep.extend(world.random.sample(locations_in_category, world.random.randint(1, len(locations_in_category))))
 
         for location in location_table:
             if location["name"] not in locations_to_keep and not any(location in sacred_categories for location in location["category"]) and location["name"] not in locationNamesToRemove:
@@ -122,16 +122,16 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     
     removed_items = []
     
-    if not is_option_enabled(multiworld, player, "playing_forsaken"):
+    if not is_option_enabled(multiworld, player, "playing_Forsaken"):
         for item in item_table:
             if "Forsaken" in item.get("category", []):
                 removed_items.append(item_config.pop(item["name"], None))
 
-    if is_option_enabled(multiworld, player, "playing_forsaken") and get_option_value(multiworld, player, "move_sanity") == 1:
+    if is_option_enabled(multiworld, player, "playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 1:
         for item in item_table:
             if "Forsaken Moves" in item.get("category", []) and item["name"] not in removed_items:
                 removed_items.append(item_config.pop(item["name"], None))
-    elif is_option_enabled(multiworld, player, "playing_forsaken") and get_option_value(multiworld, player, "move_sanity") == 2:
+    elif is_option_enabled(multiworld, player, "playing_Forsaken") and get_option_value(multiworld, player, "Move_Sanity") == 2:
         for item in item_table:
             if not "Forsaken Moves" in item.get("category", []) and "Forsaken Survivors" in item.get("category", []) and item["name"] not in removed_items:
                 removed_items.append(item_config.pop(item["name"], None))
@@ -176,7 +176,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
             killerAmount += 1
             gamesPlayed += 1
 
-        if is_option_enabled(multiworld, player, "playing_joma"):
+        if is_option_enabled(multiworld, player, "playing_JOMA"):
             survivorAmount += 1
             killerAmount += 1
             gamesPlayed += 1
