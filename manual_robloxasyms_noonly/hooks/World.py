@@ -80,6 +80,8 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
             if location["category"] not in category_table and not any(category in sacred_categories for category in location["category"]):
                 category_table.append(location["category"])
 
+        logging.info(f"Category Table: {category_table}")
+
         locations_to_keep = []
         for category in category_table:
             locations_in_category = []
