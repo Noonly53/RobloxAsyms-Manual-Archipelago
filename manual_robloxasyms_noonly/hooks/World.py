@@ -59,8 +59,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     category_table = []
     sacred_categories = [
         "Win Button",
-        "Final Task",
-        "Forsaken"
+        "Final Task"
     ]
     removed_characters = []
     # Create a list of characters removed in the format of just their names
