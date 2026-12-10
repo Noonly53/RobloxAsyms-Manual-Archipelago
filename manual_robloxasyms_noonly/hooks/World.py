@@ -62,7 +62,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     ]
     removed_characters = []
     # Create a list of characters removed in the format of just their names
-    for character in world.options.Removed_Characters.value:
+    for character in world.options.removed_characters.value:
         removed_characters.append(character.split(' ', 2)[2])
     
     logging.info(removed_characters)
