@@ -48,7 +48,7 @@
             "values": {
                 "random for each character": 11
             },
-            "group": "Global"
+            "group": "Global Options"
         },
         "move_sanity":{
             "type": "Choice",
@@ -64,14 +64,14 @@
                 "Both":2
             },
             "default": 0,
-            "group": "Global"
+            "group": "Global Options"
         },
         "auto_balance_starting_amount":{
             "type": "Toggle",
             "default": true,
             "display_name": "Auto-balance Starting Character Amount",
             "description": "When on, the player starts with an amount of characters reletive to the amount of games played.",
-            "group": "[Noonly Decides where this goes] Options"
+            "group": "Global Options"
         },
         "playing_forsaken":{
             "type": "Toggle",
@@ -80,7 +80,7 @@
             "description": "Includes Forsaken in Generation, must be on for any following Options in this category.",
             "group": "Forsaken"
         },
-        "playing_JOMA":{
+        "playing_joma":{
             "type": "Toggle",
             "default": false,
             "display_name": "Playing JOMA",

@@ -2,6 +2,7 @@ NEW Additions:
 - Random Tasks
 - "Both" mode for Movesanity - Includes both regular Survivors and their moves in the item pool
 Updated / Reworked Additions:
+- APworld Name is no longer Lowercased in Manual Client
 - Character Removing reworked in code to be shorter
 Unchanged Additions:
 - Wintoken Amount
