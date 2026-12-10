@@ -139,9 +139,9 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
         pass
     
     for item in item_table:
-        if item["name"] in world.options.Removed_Characters.value and item["name"] not in removed_items:
+        if item["name"] in world.options.removed_characters.value and item["name"] not in removed_items:
             removed_items.append(item_config.pop(item["name"], None))
-        if any(character in item["name"] for character in world.options.Removed_Characters.value) and item["name"] not in removed_items:
+        if any(character in item["name"] for character in world.options.removed_characters.value) and item["name"] not in removed_items:
             removed_items.append(item_config.pop(item["name"], None))
             
     item_config["Wintoken"] = world.options.wintoken_amount.value + 5
