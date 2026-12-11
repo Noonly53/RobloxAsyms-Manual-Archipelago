@@ -74,9 +74,9 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     logging.info(f"After Forsaken Check: {locationNamesToRemove}")
 
     if not is_option_enabled(multiworld, player, "playing_joma"):
-            for location in location_table:
-                if "JOMA" in location["category"] and location["name"] not in locationNamesToRemove:
-                    locationNamesToRemove.append(location["name"])
+        for location in location_table:
+            if "JOMA" in location["category"] and location["name"] not in locationNamesToRemove:
+                locationNamesToRemove.append(location["name"])
 
     logging.info(f"After JOMA Check: {locationNamesToRemove}")
     

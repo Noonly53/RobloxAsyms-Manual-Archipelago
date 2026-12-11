@@ -2008,7 +2008,7 @@
       "category": [
         "JOMA",
         "JOMA - Noob Tasks",
-        "Last Task"
+        "Final Task"
       ],
       "requires": "|JOMA - Noob|"
     },
@@ -2099,7 +2099,7 @@
       "category": [
         "JOMA",
         "JOMA - Jester Tasks",
-        "Last Task"
+        "Final Task"
       ],
       "requires": "|JOMA - Jester|"
     },
@@ -2190,7 +2190,7 @@
       "category": [
         "JOMA",
         "JOMA - Knight Tasks",
-        "Last Task"
+        "Final Task"
       ],
       "requires": "|JOMA - Knight|"
     },
@@ -2281,7 +2281,7 @@
       "category": [
         "JOMA",
         "JOMA - Brawler Tasks",
-        "Last Task"
+        "Final Task"
       ],
       "requires": "|JOMA - Brawler|"
     },
@@ -2372,7 +2372,7 @@
       "category": [
         "JOMA",
         "JOMA - Firefighter Tasks",
-        "Last Task"
+        "Final Task"
       ],
       "requires": "|JOMA - Firefighter|"
     },
@@ -2463,7 +2463,7 @@
       "category": [
         "JOMA",
         "JOMA - Guest Tasks",
-        "Last Task"
+        "Final Task"
       ],
       "requires": "|JOMA - Guest|"
     }
