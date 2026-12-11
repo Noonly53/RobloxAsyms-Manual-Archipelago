@@ -209,17 +209,15 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
 
     #Noonotes - before create items starting (the function we in rn) runs after the before create items all, meaning we can just search for any character remaining in the item_pool.
     #Just make sure the item's category contains the All Survivors/Killers.
-    for _ in range(survivorAmount):
-        character = world.random.choice(item_table)
-        if "All Survivors" in character.get("category", []):
-            remove_specific_item(item_table, character)
-            multiworld.push_precollected(character)
+    survivors = [i for i in item_pool if "All Survivors" in world.item_name_to_item[i.name].get("category", [])]
+    for character in world.random.sample(survivors, min(survivorAmount, len(survivors))):
+        remove_specific_item(item_pool, character)
+        multiworld.push_precollected(character)
 
-    for _ in range(killerAmount):
-            character = world.random.choice(item_table)
-            if "All Killers" in character.get("category", []):
-                remove_specific_item(item_table, character)
-                multiworld.push_precollected(character)
+    killers = [i for i in item_pool if "All Killers" in world.item_name_to_item[i.name].get("category", [])]
+    for character in world.random.sample(killers, min(killerAmount, len(killers))):
+        remove_specific_item(item_pool, character)
+        multiworld.push_precollected(character)
 
     return item_pool
 
