@@ -613,6 +613,33 @@
       "progression": true
     },
     {
+      "name": "JOMA - Sherrif",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Shielder",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Wrecker",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors"
+      ],
+      "progression": true
+    },
+    {
       "name": "Forsaken - Noob Skin - Milestones",
       "category": [
         "All Skins",

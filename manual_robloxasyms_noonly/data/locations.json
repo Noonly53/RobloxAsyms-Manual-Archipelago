@@ -2466,6 +2466,289 @@
         "Final Task"
       ],
       "requires": "|JOMA - Guest|"
+    },
+    {
+      "name": "As Sherrif, Land 20 Shots",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sherrif Tasks"
+      ],
+      "requires": "|JOMA - Sherrif|"
+    },
+    {
+      "name": "As Sherrif, Land 5 Wondershots",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sherrif Tasks"
+      ],
+      "requires": "|JOMA - Sherrif|"
+    },
+    {
+      "name": "As Sherrif, Don't miss a single shot from a full revolver",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sherrif Tasks"
+      ],
+      "requires": "|JOMA - Sherrif|"
+    },
+    {
+      "name": "As Sherrif, Lasso an Ally out of danger",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sherrif Tasks"
+      ],
+      "requires": "|JOMA - Sherrif|"
+    },
+    {
+      "name": "As Sherrif, Lasso an Adversary 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sherrif Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Sherrif|"
+    },
+    {
+      "name": "As Sherrif, Lasso an Adversary then immediately shoot them",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sherrif Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Sherrif|"
+    },
+    {
+      "name": "As Sherrif, Land a Wondershot from a large distance",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sherrif Tasks"
+      ],
+      "requires": "|JOMA - Sherrif|"
+    },
+    {
+      "name": "As Sherrif, Lasso a teammate or Adversary up a ledge",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sherrif Tasks"
+      ],
+      "requires": "|JOMA - Sherrif|"
+    },
+    {
+      "name": "As Sherrif, Wondershot a Hunter",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sherrif Tasks"
+      ],
+      "requires": "|JOMA - Sherrif|"
+    },
+    {
+      "name": "As Sherrif, Proc an Adversary's weakpoint with Wondershot",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sherrif Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Sherrif|"
+    },
+    {
+      "name": "As Shielder, Have your Guard broken",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Shielder Tasks"
+      ],
+      "requires": "|JOMA - Shielder|"
+    },
+    {
+      "name": "As Shielder, Parry an Adversary with Block 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Shielder Tasks"
+      ],
+      "requires": "|JOMA - Shielder|"
+    },
+    {
+      "name": "As Shielder, Charge into an Adversary 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Shielder Tasks"
+      ],
+      "requires": "|JOMA - Shielder|"
+    },
+    {
+      "name": "As Shielder, Bash an Adversary with Extricate 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Shielder Tasks"
+      ],
+      "requires": "|JOMA - Shielder|"
+    },
+    {
+      "name": "As Shielder, Interchange with an Ally 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Shielder Tasks"
+      ],
+      "requires": "|JOMA - Shielder|"
+    },
+    {
+      "name": "As Shielder, Have a Rallied Ally take damage 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Shielder Tasks"
+      ],
+      "requires": "|JOMA - Shielder|"
+    },
+    {
+      "name": "As Shielder, Block attacks for teammates 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Shielder Tasks"
+      ],
+      "requires": "|JOMA - Shielder|"
+    },
+    {
+      "name": "As Shielder, Land (roughly) a max damage Charge",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Shielder Tasks"
+      ],
+      "requires": "|JOMA - Shielder|"
+    },
+    {
+      "name": "As Shielder, Interchange with an Ally and Bash an Adversary with one Extricate",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Shielder Tasks"
+      ],
+      "requires": "|JOMA - Shielder|"
+    },
+    {
+      "name": "As Shielder, Land a max Damage Bash (Must take 45 Damage while shielding)",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Shielder Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Shielder|"
+    },
+    {
+      "name": "As Wrecker, Land a fully Overcharged Rocket Launcher on an Adversary",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Wrecker Tasks"
+      ],
+      "requires": "|JOMA - Wrecker|"
+    },
+    {
+      "name": "As Wrecker, Explode an Adversary with a Grenade",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Wrecker Tasks"
+      ],
+      "requires": "|JOMA - Wrecker|"
+    },
+    {
+      "name": "As Wrecker, Hit an Adversary with 6 Shotgun Shots",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Wrecker Tasks"
+      ],
+      "requires": "|JOMA - Wrecker|"
+    },
+    {
+      "name": "As Wrecker, Hit an Adversary with both Shotgun shots in one shotgun use",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Wrecker Tasks"
+      ],
+      "requires": "|JOMA - Wrecker|"
+    },
+    {
+      "name": "As Wrecker, Explode yourself and an Adversary with a Grenade",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Wrecker Tasks"
+      ],
+      "requires": "|JOMA - Wrecker|"
+    },
+    {
+      "name": "As Wrecker, Hit an Adversary with a Rocket Launcher 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Wrecker Tasks"
+      ],
+      "requires": "|JOMA - Wrecker|"
+    },
+    {
+      "name": "As Wrecker, Explode yourself with a Rocket Launcher",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Wrecker Tasks"
+      ],
+      "requires": "|JOMA - Wrecker|"
+    },
+    {
+      "name": "As Wrecker, Land a Rocket Launcher from a large distance",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Wrecker Tasks"
+      ],
+      "requires": "|JOMA - Wrecker|"
+    },
+    {
+      "name": "As Wrecker, Explode an Adversary with a Grenade from a large distance",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Wrecker Tasks"
+      ],
+      "requires": "|JOMA - Wrecker|"
+    },
+    {
+      "name": "As Wrecker, Receive the Silenced Debuff",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Wrecker Tasks"
+      ],
+      "requires": "|JOMA - Wrecker|"
+    },
+    {
+      "name": "As Maniac, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Maniac Tasks"
+      ],
+      "requires": "|JOMA - Maniac|"
     }
   ]
 }
