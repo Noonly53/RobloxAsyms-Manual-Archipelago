@@ -83,7 +83,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
         # Create a category table without any specified categories
         for location in location_table:
             if not any(category in location["category"] for category in category_table):
-                " ".join(category_table[1:])
+                category_table.append(location["category"][0])
 
         logging.info(f"Category Table: {category_table}")
 
