@@ -58,34 +58,36 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
 
     category_table = []
     sacred_categories = [
-        "Win Button",
-        "Final Task"
+        "Win Button"
     ]
     removed_characters = []
     # Create a list of characters removed in the format of just their names
     for character in world.options.removed_characters.value:
         removed_characters.append(character.split(' ', 2)[2])
     
-    logging.info(removed_characters)
     # Remove any locations if forsaken is turned off
     if not is_option_enabled(multiworld, player, "playing_forsaken"):
         for location in location_table:
             if "Forsaken" in location["category"] and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
 
+    logging.info(f"After Forsaken Check: {locationNamesToRemove}")
+
     if not is_option_enabled(multiworld, player, "playing_joma"):
             for location in location_table:
                 if "JOMA" in location["category"] and location["name"] not in locationNamesToRemove:
                     locationNamesToRemove.append(location["name"])
+
+    logging.info(f"After JOMA Check: {locationNamesToRemove}")
     
     if not getattr(multiworld, "generation_is_fake", False):
 
         # Create a category table without any specified categories
         for location in location_table:
-            if not any(category in location["category"] for category in category_table):
-                category_table.append(location["category"][0])
+            if not any(category in sacred_categories for category in location["category"]) and not any(category in category_table for category in location["category"]):
+                category_table.append(location["category"][1])
 
-        logging.info(f"Category Table: {category_table}")
+        logging.info(f"{locationNamesToRemove}")
 
         locations_to_keep = []
         for category in category_table:
@@ -97,19 +99,21 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
                         if len(locations_in_category) < get_option_value(multiworld, player, "tasks_per_character"):
                             location_number = len(locations_in_category)
                         else:
-                            locations_to_keep = get_option_value(multiworld, player, "tasks_per_character")
+                            location_number = get_option_value(multiworld, player, "tasks_per_character")
                         locations_to_keep.append(world.random.sample(locations_in_category, location_number))
                         pass
                     elif "Final Task" in location["category"] and get_option_value(multiworld, player, "tasks_per_character") == 11:
                         locations_to_keep.append(world.random.sample(locations_in_category, world.random.randint(1, len(locations_in_category))))
                         pass
 
-        logging.info(f"locations to keep after:{locations_to_keep}")
+        logging.info(f"{locationNamesToRemove}")
 
         for location in location_table:
-            if location["name"] not in locations_to_keep and not any(location in sacred_categories for location in location["category"]) and location["name"] not in locationNamesToRemove:
+            if location["name"] not in locations_to_keep and not any(category in location["category"] for category in sacred_categories) and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
 
+        logging.info(f"{locationNamesToRemove}")
+        
         for location in location_table:
             if any(character in location["name"] for character in removed_characters) and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])

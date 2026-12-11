@@ -27,7 +27,7 @@
             "display_name": "Wintoken Amount",
             "description": [
                 "How many Wintokens will be included in generation",
-                "Only applies if the goal is: Collect all Wintokens",
+                "Only applies if the goal is: Collect all WiDntokens",
                 "Automatically adds 5 extra wintokens",
                 "Larger number = Longer playthrough"
             ],
