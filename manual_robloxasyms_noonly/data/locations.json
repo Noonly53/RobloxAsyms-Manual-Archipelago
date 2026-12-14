@@ -2788,7 +2788,7 @@
       "requires": "|JOMA - Assistant|"
     },
     {
-      "name": "As Assistant, ",
+      "name": "As Assistant, Deal 150 Total damage with Salvo mode",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -2797,7 +2797,7 @@
       "requires": "|JOMA - Assistant|"
     },
     {
-      "name": "As Assistant, ",
+      "name": "As Assistant, Shoot an Adversary from a large distance with Salvo mode",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -2806,7 +2806,7 @@
       "requires": "|JOMA - Assistant|"
     },
     {
-      "name": "As Assistant, ",
+      "name": "As Assistant, Recharge to 100% 3 times",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -2815,7 +2815,7 @@
       "requires": "|JOMA - Assistant|"
     },
     {
-      "name": "As Assistant, ",
+      "name": "As Assistant, Push an Adversary off an Edge with Piston",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -2879,7 +2879,7 @@
       "requires": "|JOMA - Doctor|"
     },
     {
-      "name": "As Doctor, ",
+      "name": "As Doctor, Hit two Adversaries with one Wound use",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -2888,7 +2888,7 @@
       "requires": "|JOMA - Doctor|"
     },
     {
-      "name": "As Doctor, ",
+      "name": "As Doctor, Sustain damage while holding a Medkit",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -2897,7 +2897,7 @@
       "requires": "|JOMA - Doctor|"
     },
     {
-      "name": "As Doctor, ",
+      "name": "As Doctor, Heal yourself to full with Medkit",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -2916,7 +2916,7 @@
       "requires": "|JOMA - Hemomancer|"
     },
     {
-      "name": "As Hemomancer, Hit two different Adversaries with ",
+      "name": "As Hemomancer, Hit two different Adversaries with Piercer",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -2979,7 +2979,7 @@
       "requires": "|JOMA - Hemomancer|"
     },
     {
-      "name": "As Hemomancer, ",
+      "name": "As Hemomancer, Hit Piercer 5 times",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -2988,7 +2988,7 @@
       "requires": "|JOMA - Hemomancer|"
     },
     {
-      "name": "As Hemomancer, ",
+      "name": "As Hemomancer, Land all three Daggers with one Piercer use",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -2998,7 +2998,7 @@
       "requires": "|JOMA - Hemomancer|"
     },
     {
-      "name": "As Poltergeist, Punch an Adversary 10 times",
+      "name": "As Poltergeist, Force Punch an Adversary 10 times",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -3080,14 +3080,193 @@
       "requires": "|JOMA - Poltergeist|"
     },
     {
-      "name": "As Vocalist, ",
+      "name": "As Vocalist, Rupture an Adversary 3 times",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Poltergeist Tasks"
+        "JOMA - Vocalist Tasks"
       ],
       "requires": "|JOMA - Vocalist|"
     },
-    
+    {
+      "name": "As Vocalist, Rupture two Adversaries at once",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Vocalist Tasks"
+      ],
+      "requires": "|JOMA - Vocalist|"
+    },
+    {
+      "name": "As Vocalist, Place down both Speakers",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Vocalist Tasks"
+      ],
+      "requires": "|JOMA - Vocalist|"
+    },
+    {
+      "name": "As Vocalist, Finish the full song (2:23)",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Vocalist Tasks"
+      ],
+      "requires": "|JOMA - Vocalist|"
+    },
+    {
+      "name": "As Vocalist, Have a combo of 50",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Vocalist Tasks"
+      ],
+      "requires": "|JOMA - Vocalist|"
+    },
+    {
+      "name": "As Vocalist, Make it 1 minute into the song without missing",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Vocalist Tasks"
+      ],
+      "requires": "|JOMA - Vocalist|"
+    },
+    {
+      "name": "As Vocalist, Inspire 5 Allies at once",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Vocalist Tasks"
+      ],
+      "requires": "|JOMA - Vocalist|"
+    },
+    {
+      "name": "As Vocalist, Play while in chase for at least 15 seconds",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Vocalist Tasks"
+      ],
+      "requires": "|JOMA - Vocalist|"
+    },
+    {
+      "name": "As Vocalist, Proc an Adversary's Weakpoint with Rupture",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Vocalist Tasks"
+      ],
+      "requires": "|JOMA - Vocalist|"
+    },
+    {
+      "name": "As Vocalist, Survive a Round",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Vocalist Tasks"
+      ],
+      "requires": "|JOMA - Vocalist|"
+    },
+    {
+      "name": "As Spotter, Pull a Survivor 5 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Spotter Tasks"
+      ],
+      "requires": "|JOMA - Spotter|"
+    },
+    {
+      "name": "As Spotter, Push a Survivor 5 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Spotter Tasks"
+      ],
+      "requires": "|JOMA - Spotter|"
+    },
+    {
+      "name": "As Spotter, Deathmark 3+ Survivors with one Deathmark use",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Spotter Tasks"
+      ],
+      "requires": "|JOMA - Spotter|"
+    },
+    {
+      "name": "As Spotter, Kill a Deathmarked Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Spotter Tasks"
+      ],
+      "requires": "|JOMA - Spotter|"
+    },
+    {
+      "name": "As Spotter, Have an Adversary or Abberant kill a Survivor after you pull them",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Spotter Tasks"
+      ],
+      "requires": "|JOMA - Spotter|"
+    },
+    {
+      "name": "As Spotter, Use Finder 5 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Spotter Tasks"
+      ],
+      "requires": "|JOMA - Spotter|"
+    },
+    {
+      "name": "As Spotter, Land Seer from a large distance",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Spotter Tasks"
+      ],
+      "requires": "|JOMA - Spotter|"
+    },
+    {
+      "name": "As Spotter, ",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Spotter Tasks"
+      ],
+      "requires": "|JOMA - Spotter|"
+    },
+    {
+      "name": "As Spotter, ",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Spotter Tasks"
+      ],
+      "requires": "|JOMA - Spotter|"
+    },
+    {
+      "name": "As Spotter, ",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Spotter Tasks"
+      ],
+      "requires": "|JOMA - Spotter|"
+    },
+    {
+      "name": "As Dullahan, ",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Dullahan Tasks"
+      ],
+      "requires": "|JOMA - Dullahan|"
+    }
   ]
 }
