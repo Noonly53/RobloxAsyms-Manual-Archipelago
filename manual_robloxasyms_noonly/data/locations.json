@@ -2737,18 +2737,357 @@
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Wrecker Tasks"
+        "JOMA - Wrecker Tasks",
+        "Final Task"
       ],
       "requires": "|JOMA - Wrecker|"
     },
     {
-      "name": "As Maniac, ",
+      "name": "As Assistant, Land 2 Consecutive Pistons",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Maniac Tasks"
+        "JOMA - Assistant Tasks"
       ],
-      "requires": "|JOMA - Maniac|"
-    }
+      "requires": "|JOMA - Assistant|"
+    },
+    {
+      "name": "As Assistant, Land 20 Shots on Salvo Mode",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Assistant Tasks"
+      ],
+      "requires": "|JOMA - Assistant|"
+    },
+    {
+      "name": "As Assistant, Heal 4 Allies with one Shot",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Assistant Tasks"
+      ],
+      "requires": "|JOMA - Assistant|"
+    },
+    {
+      "name": "As Assistant, Hit an Adversary with Piston 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Assistant Tasks"
+      ],
+      "requires": "|JOMA - Assistant|"
+    },
+    {
+      "name": "As Assistant, Heal a Survivor to full HP",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Assistant Tasks"
+      ],
+      "requires": "|JOMA - Assistant|"
+    },
+    {
+      "name": "As Assistant, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Assistant Tasks"
+      ],
+      "requires": "|JOMA - Assistant|"
+    },
+    {
+      "name": "As Assistant, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Assistant Tasks"
+      ],
+      "requires": "|JOMA - Assistant|"
+    },
+    {
+      "name": "As Assistant, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Assistant Tasks"
+      ],
+      "requires": "|JOMA - Assistant|"
+    },
+    {
+      "name": "As Assistant, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Assistant Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Assistant|"
+    },
+    {
+      "name": "As Doctor, Wound an Adversary 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Doctor Tasks"
+      ],
+      "requires": "|JOMA - Doctor|"
+    },
+    {
+      "name": "As Doctor, Inject an Ally 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Doctor Tasks"
+      ],
+      "requires": "|JOMA - Doctor|"
+    },
+    {
+      "name": "As Doctor, Use a Medkit on an Ally 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Doctor Tasks"
+      ],
+      "requires": "|JOMA - Doctor|"
+    },
+    {
+      "name": "As Doctor, Use a Medkit on yourself 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Doctor Tasks"
+      ],
+      "requires": "|JOMA - Doctor|"
+    },
+    {
+      "name": "As Doctor, Proc an Adversary's Weakpoint with Wound",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Doctor Tasks"
+      ],
+      "requires": "|JOMA - Doctor|"
+    },
+    {
+      "name": "As Doctor, Heal an Ally to full HP",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Doctor Tasks"
+      ],
+      "requires": "|JOMA - Doctor|"
+    },
+    {
+      "name": "As Doctor, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Doctor Tasks"
+      ],
+      "requires": "|JOMA - Doctor|"
+    },
+    {
+      "name": "As Doctor, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Doctor Tasks"
+      ],
+      "requires": "|JOMA - Doctor|"
+    },
+    {
+      "name": "As Doctor, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Doctor Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Doctor|"
+    },
+    {
+      "name": "As Hemomancer, Gain 110 Max HP",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hemomancer Tasks"
+      ],
+      "requires": "|JOMA - Hemomancer|"
+    },
+    {
+      "name": "As Hemomancer, Hit two different Adversaries with ",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hemomancer Tasks"
+      ],
+      "requires": "|JOMA - Hemomancer|"
+    },
+    {
+      "name": "As Hemomancer, Fully upgrade a Golem twice",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hemomancer Tasks"
+      ],
+      "requires": "|JOMA - Hemomancer|"
+    },
+    {
+      "name": "As Hemomancer, Drain an Adversary for 10 seconds",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hemomancer Tasks"
+      ],
+      "requires": "|JOMA - Hemomancer|"
+    },
+    {
+      "name": "As Hemomancer, Heal an Ally to full with Transfusion",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hemomancer Tasks"
+      ],
+      "requires": "|JOMA - Hemomancer|"
+    },
+    {
+      "name": "As Hemomancer, Transfuse an Adversary for 10 seconds",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hemomancer Tasks"
+      ],
+      "requires": "|JOMA - Hemomancer|"
+    },
+    {
+      "name": "As Hemomancer, Hit an Adversary with a Golem's Cast 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hemomancer Tasks"
+      ],
+      "requires": "|JOMA - Hemomancer|"
+    },
+    {
+      "name": "As Hemomancer, Have your Golem killed twice",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hemomancer Tasks"
+      ],
+      "requires": "|JOMA - Hemomancer|"
+    },
+    {
+      "name": "As Hemomancer, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hemomancer Tasks"
+      ],
+      "requires": "|JOMA - Hemomancer|"
+    },
+    {
+      "name": "As Hemomancer, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hemomancer Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Hemomancer|"
+    },
+    {
+      "name": "As Poltergeist, Punch an Adversary 10 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Poltergeist Tasks"
+      ],
+      "requires": "|JOMA - Poltergeist|"
+    },
+    {
+      "name": "As Poltergeist, Defend a Host with Mercy Mantle 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Poltergeist Tasks"
+      ],
+      "requires": "|JOMA - Poltergeist|"
+    },
+    {
+      "name": "As Poltergeist, Defend a Host from an attack that would have killed them with Mercy Mantle",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Poltergeist Tasks"
+      ],
+      "requires": "|JOMA - Poltergeist|"
+    },
+    {
+      "name": "As Poltergeist, Hit 2 or more Adversaries with one Clipthrough",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Poltergeist Tasks"
+      ],
+      "requires": "|JOMA - Poltergeist|"
+    },
+    {
+      "name": "As Poltergeist, Hit an Adversary with the last hit of Soulstorm",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Poltergeist Tasks"
+      ],
+      "requires": "|JOMA - Poltergeist|"
+    },
+    {
+      "name": "As Poltergeist, Heal 30+ HP by switching Hosts",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Poltergeist Tasks"
+      ],
+      "requires": "|JOMA - Poltergeist|"
+    },
+    {
+      "name": "As Poltergeist, Survive on 1 Host for the entire round",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Poltergeist Tasks"
+      ],
+      "requires": "|JOMA - Poltergeist|"
+    },
+    {
+      "name": "As Poltergeist, Die via your host dying",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Poltergeist Tasks"
+      ],
+      "requires": "|JOMA - Poltergeist|"
+    },
+    {
+      "name": "As Poltergeist, Push an Adversary off an Edge with Force Fist",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Poltergeist Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Poltergeist|"
+    },
+    {
+      "name": "As Vocalist, ",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Poltergeist Tasks"
+      ],
+      "requires": "|JOMA - Vocalist|"
+    },
+    
   ]
 }
