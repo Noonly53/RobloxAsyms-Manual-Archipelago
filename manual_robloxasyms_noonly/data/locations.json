@@ -2806,6 +2806,15 @@
       "requires": "|JOMA - Assistant|"
     },
     {
+      "name": "As Assistant, Proc an Adversary's Weakpoint with Piston",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Assistant Tasks"
+      ],
+      "requires": "|JOMA - Assistant|"
+    },
+    {
       "name": "As Assistant, Recharge to 100% 3 times",
       "region": "Survivor Tasks",
       "category": [
@@ -2826,6 +2835,15 @@
     },
     {
       "name": "As Doctor, Wound an Adversary 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Doctor Tasks"
+      ],
+      "requires": "|JOMA - Doctor|"
+    },
+    {
+      "name": "As Doctor, Wound an Adversary 10 times",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -2999,6 +3017,15 @@
     },
     {
       "name": "As Poltergeist, Force Punch an Adversary 10 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Poltergeist Tasks"
+      ],
+      "requires": "|JOMA - Poltergeist|"
+    },
+    {
+      "name": "As Poltergeist, Have an Ally proc your afflicted Weakpoint",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -3233,7 +3260,7 @@
       "requires": "|JOMA - Spotter|"
     },
     {
-      "name": "As Spotter, ",
+      "name": "As Spotter, Kill 5 Survivors",
       "region": "Killer Tasks",
       "category": [
         "JOMA",
@@ -3242,7 +3269,7 @@
       "requires": "|JOMA - Spotter|"
     },
     {
-      "name": "As Spotter, ",
+      "name": "As Spotter, Kill a Survivor with Seer",
       "region": "Killer Tasks",
       "category": [
         "JOMA",
@@ -3251,7 +3278,7 @@
       "requires": "|JOMA - Spotter|"
     },
     {
-      "name": "As Spotter, ",
+      "name": "As Spotter, Pull or Push a Survivor off an Edge",
       "region": "Killer Tasks",
       "category": [
         "JOMA",
@@ -3260,13 +3287,831 @@
       "requires": "|JOMA - Spotter|"
     },
     {
-      "name": "As Dullahan, ",
+      "name": "As Dullahan, Activate Toll 2 times",
       "region": "Killer Tasks",
       "category": [
         "JOMA",
         "JOMA - Dullahan Tasks"
       ],
       "requires": "|JOMA - Dullahan|"
-    }
+    },
+    {
+      "name": "As Dullahan, Kill 2 Survivors while in Toll",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Dullahan Tasks"
+      ],
+      "requires": "|JOMA - Dullahan|"
+    },
+    {
+      "name": "As Dullahan, Kill a Survivor with Lunge",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Dullahan Tasks"
+      ],
+      "requires": "|JOMA - Dullahan|"
+    },
+    {
+      "name": "As Dullahan, Hit 3 or more Survivors with one Lunge",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Dullahan Tasks"
+      ],
+      "requires": "|JOMA - Dullahan|"
+    },
+    {
+      "name": "As Dullahan, Parry an attack 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Dullahan Tasks"
+      ],
+      "requires": "|JOMA - Dullahan|"
+    },
+    {
+      "name": "As Dullahan, Kill a Survivor with Parry",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Dullahan Tasks"
+      ],
+      "requires": "|JOMA - Dullahan|"
+    },
+    {
+      "name": "As Dullahan, Kill a Survivor with Double Slash",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Dullahan Tasks"
+      ],
+      "requires": "|JOMA - Dullahan|"
+    },
+    {
+      "name": "As Dullahan, Get punished while in Lunge endlag",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Dullahan Tasks"
+      ],
+      "requires": "|JOMA - Dullahan|"
+    },
+    {
+      "name": "As Dullahan, Hit a Survivor with Parry's projectile through a wall",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Dullahan Tasks"
+      ],
+      "requires": "|JOMA - Dullahan|"
+    },
+    {
+      "name": "As Dullahan, Hit 2 or more Survivors with Parry",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Dullahan Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Dullahan|"
+    },
+    {
+      "name": "As Anarchist, Land an Empowered Onslaught",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Anarchist Tasks"
+      ],
+      "requires": "|JOMA - Anarchist|"
+    },
+    {
+      "name": "As Anarchist, Land an Empowered Bat Swing",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Anarchist Tasks"
+      ],
+      "requires": "|JOMA - Anarchist|"
+    },
+    {
+      "name": "As Anarchist, Land an Empowered Jawbreaker",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Anarchist Tasks"
+      ],
+      "requires": "|JOMA - Anarchist|"
+    },
+    {
+      "name": "As Anarchist, Dodge 5 attacks",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Anarchist Tasks"
+      ],
+      "requires": "|JOMA - Anarchist|"
+    },
+    {
+      "name": "As Anarchist, Land Jawbreaker 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Anarchist Tasks"
+      ],
+      "requires": "|JOMA - Anarchist|"
+    },
+    {
+      "name": "As Anarchist, Land a 3 chain with Onslaught",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Anarchist Tasks"
+      ],
+      "requires": "|JOMA - Anarchist|"
+    },
+    {
+      "name": "As Anarchist, Hit 2+ Survivors with an Empowered Onslaught",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Anarchist Tasks"
+      ],
+      "requires": "|JOMA - Anarchist|"
+    },
+    {
+      "name": "As Anarchist, Dodge 2 attacks without Dodge going on cooldown",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Anarchist Tasks"
+      ],
+      "requires": "|JOMA - Anarchist|"
+    },
+    {
+      "name": "As Anarchist, Kill a Survivor with Jawbreaker",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Anarchist Tasks"
+      ],
+      "requires": "|JOMA - Anarchist|"
+    },
+    {
+      "name": "As Anarchist, Kill a Survivor with Onslaught",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Anarchist Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Anarchist|"
+    },
+    {
+      "name": "As Executioner, Behead a Jester",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Executioner Tasks"
+      ],
+      "requires": "|JOMA - Executioner|"
+    },
+    {
+      "name": "As Executioner, Kill a Survivor with Fury Slash",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Executioner Tasks"
+      ],
+      "requires": "|JOMA - Executioner|"
+    },
+    {
+      "name": "As Executioner, Hit a Survivor with Axe Throw 5 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Executioner Tasks"
+      ],
+      "requires": "|JOMA - Executioner|"
+    },
+    {
+      "name": "As Executioner, Land Divide 4 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Executioner Tasks"
+      ],
+      "requires": "|JOMA - Executioner|"
+    },
+    {
+      "name": "As Executioner, Land Knockout 2 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Executioner Tasks"
+      ],
+      "requires": "|JOMA - Executioner|"
+    },
+    {
+      "name": "As Executioner, Land Divide then Horizontal on the same Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Executioner Tasks"
+      ],
+      "requires": "|JOMA - Executioner|"
+    },
+    {
+      "name": "As Executioner, Execute a Survivor in front of their Allies to apply Intimidated",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Executioner Tasks"
+      ],
+      "requires": "|JOMA - Executioner|"
+    },
+    {
+      "name": "As Executioner, Pull a Survivor then immediately land Horizontal on them",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Executioner Tasks"
+      ],
+      "requires": "|JOMA - Executioner|"
+    },
+    {
+      "name": "As Executioner, Pull a Survivor into an Adversary or Abberant",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Executioner Tasks"
+      ],
+      "requires": "|JOMA - Executioner|"
+    },
+    {
+      "name": "As Executioner, Hit a Survivor with the Axe returning",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Executioner Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Executioner|"
+    },
+    {
+      "name": "As Firework, 'Trap' a Survivor with Trailblaze",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firework Tasks"
+      ],
+      "requires": "|JOMA - Firework|"
+    },
+    {
+      "name": "As Firework, Kill a Survivor via burn damage",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firework Tasks"
+      ],
+      "requires": "|JOMA - Firework|"
+    },
+    {
+      "name": "As Firework, Land a direct hit with Impact 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firework Tasks"
+      ],
+      "requires": "|JOMA - Firework|"
+    },
+    {
+      "name": "As Firework, Heal yourself 50 HP with Autorepair heals",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firework Tasks"
+      ],
+      "requires": "|JOMA - Firework|"
+    },
+    {
+      "name": "As Firework, Kill 2 Survivors while Detonating",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firework Tasks"
+      ],
+      "requires": "|JOMA - Firework|"
+    },
+    {
+      "name": "As Firework, Kill a Survivor with your final Detonation",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firework Tasks"
+      ],
+      "requires": "|JOMA - Firework|"
+    },
+    {
+      "name": "As Firework, Hit three or more Survivors with Impact",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firework Tasks"
+      ],
+      "requires": "|JOMA - Firework|"
+    },
+    {
+      "name": "As Firework, Deal damage to a Survivor with your death explosion",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firework Tasks"
+      ],
+      "requires": "|JOMA - Firework|"
+    },
+    {
+      "name": "As Firework, Push a Survivor off an edge with Bash",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firework Tasks"
+      ],
+      "requires": "|JOMA - Firework|"
+    },
+    {
+      "name": "As Firework, Hit a Survivor with Impact from a large distance",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Firework Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Firework|"
+    },
+    {
+      "name": "As Chronos, Hit a Survivor with Orb 10 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chronos Tasks"
+      ],
+      "requires": "|JOMA - Chronos|"
+    },
+    {
+      "name": "As Chronos, Damage 5 Surivors with Bulletburst",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chronos Tasks"
+      ],
+      "requires": "|JOMA - Chronos|"
+    },
+    {
+      "name": "As Chronos, Use Bulletburst directly on top of a Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chronos Tasks"
+      ],
+      "requires": "|JOMA - Chronos|"
+    },
+    {
+      "name": "As Chronos, Hit 3 different Survivors with one Silencer use",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chronos Tasks"
+      ],
+      "requires": "|JOMA - Chronos|"
+    },
+    {
+      "name": "As Chronos, Deal a total of 30 damage with one Silencer",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chronos Tasks"
+      ],
+      "requires": "|JOMA - Chronos|"
+    },
+    {
+      "name": "As Chronos, Hit a Survivor with Tempobomb 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chronos Tasks"
+      ],
+      "requires": "|JOMA - Chronos|"
+    },
+    {
+      "name": "As Chronos, Annihilate a Survivor with Hyperbolt",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chronos Tasks"
+      ],
+      "requires": "|JOMA - Chronos|"
+    },
+    {
+      "name": "As Chronos, Rebound 10 times with one Rebounder",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chronos Tasks"
+      ],
+      "requires": "|JOMA - Chronos|"
+    },
+    {
+      "name": "As Chronos, Hit a Survivor with Supression",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chronos Tasks"
+      ],
+      "requires": "|JOMA - Chronos|"
+    },
+    {
+      "name": "As Chronos, Kill a Survivor with Rebounder",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chronos Tasks"
+      ],
+      "requires": "|JOMA - Chronos|"
+    },
+    {
+      "name": "As Hunter, Hit two Survivors with one arrow",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hunter Tasks"
+      ],
+      "requires": "|JOMA - Hunter|"
+    },
+    {
+      "name": "As Hunter, Shoot a Survivor 10 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hunter Tasks"
+      ],
+      "requires": "|JOMA - Hunter|"
+    },
+    {
+      "name": "As Hunter, Shoot a Survivor from a large distance",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hunter Tasks"
+      ],
+      "requires": "|JOMA - Hunter|"
+    },
+    {
+      "name": "As Hunter, Explode a Survivor with C4 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hunter Tasks"
+      ],
+      "requires": "|JOMA - Hunter|"
+    },
+    {
+      "name": "As Hunter, Explode a Survivor that you can't see with C4",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hunter Tasks"
+      ],
+      "requires": "|JOMA - Hunter|"
+    },
+    {
+      "name": "As Hunter, Explode two Survivors with one C4",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hunter Tasks"
+      ],
+      "requires": "|JOMA - Hunter|"
+    },
+    {
+      "name": "As Hunter, Trap a Survivor in a Beartrap 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hunter Tasks"
+      ],
+      "requires": "|JOMA - Hunter|"
+    },
+    {
+      "name": "As Hunter, Kill a Survivor trapped in a Beartrap",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hunter Tasks"
+      ],
+      "requires": "|JOMA - Hunter|"
+    },
+    {
+      "name": "As Hunter, Have a Barbed Wire deal damage 4 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hunter Tasks"
+      ],
+      "requires": "|JOMA - Hunter|"
+    },
+    {
+      "name": "As Hunter, Suffer through a second round of this killer",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Hunter Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Hunter|"
+    },
+    {
+      "name": "As Custodian, Have 40 Armor",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Custodian Tasks"
+      ],
+      "requires": "|JOMA - Custodian|"
+    },
+    {
+      "name": "As Custodian, Negate an Effect with Armor",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Custodian Tasks"
+      ],
+      "requires": "|JOMA - Custodian|"
+    },
+    {
+      "name": "As Custodian, Block 100 Damage with Brace",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Custodian Tasks"
+      ],
+      "requires": "|JOMA - Custodian|"
+    },
+    {
+      "name": "As Custodian, Protect an Adversary from 50 damage",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Custodian Tasks"
+      ],
+      "requires": "|JOMA - Custodian|"
+    },
+    {
+      "name": "As Custodian, Seize a Survivor 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Custodian Tasks"
+      ],
+      "requires": "|JOMA - Custodian|"
+    },
+    {
+      "name": "As Custodian, Slam a Survivor after grabbing them",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Custodian Tasks"
+      ],
+      "requires": "|JOMA - Custodian|"
+    },
+    {
+      "name": "As Custodian, Throw a Survivor into another with Launch",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Custodian Tasks"
+      ],
+      "requires": "|JOMA - Custodian|"
+    },
+    {
+      "name": "As Custodian, Land Tremor 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Custodian Tasks"
+      ],
+      "requires": "|JOMA - Custodian|"
+    },
+    {
+      "name": "As Custodian, Land a Direct Tremor",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Custodian Tasks"
+      ],
+      "requires": "|JOMA - Custodian|"
+    },
+    {
+      "name": "As Custodian, Shed 25 armor",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Custodian Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Custodian|"
+    },
+    {
+      "name": "As Chaser, Have -65 Stamina",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chaser Tasks"
+      ],
+      "requires": "|JOMA - Chaser|"
+    },
+    {
+      "name": "As Chaser, Land Pounce 5 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chaser Tasks"
+      ],
+      "requires": "|JOMA - Chaser|"
+    },
+    {
+      "name": "As Chaser, Hit 2 or more Survivors with one Pounce (Must be in Mania)",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chaser Tasks"
+      ],
+      "requires": "|JOMA - Chaser|"
+    },
+    {
+      "name": "As Chaser, Get hit out of Rend",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chaser Tasks"
+      ],
+      "requires": "|JOMA - Chaser|"
+    },
+    {
+      "name": "As Chaser, Hit 2 or more Survivors with one Rend",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chaser Tasks"
+      ],
+      "requires": "|JOMA - Chaser|"
+    },
+    {
+      "name": "As Chaser, Hit a Survivor with Rend in Mania",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chaser Tasks"
+      ],
+      "requires": "|JOMA - Chaser|"
+    },
+    {
+      "name": "As Chaser, Kill a Survivor while in Mania",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chaser Tasks"
+      ],
+      "requires": "|JOMA - Chaser|"
+    },
+    {
+      "name": "As Chaser, Heal yourself 150 HP with Renew in Mania",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chaser Tasks"
+      ],
+      "requires": "|JOMA - Chaser|"
+    },
+    {
+      "name": "As Chaser, Remove a negative effect with Renew",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chaser Tasks"
+      ],
+      "requires": "|JOMA - Chaser|"
+    },
+    {
+      "name": "As Chaser, Kill a Survivor with Rend",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Chaser Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Chaser|"
+    },
+    {
+      "name": "As Sin, Kill a Survivor with a delayed attack",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sin Tasks"
+      ],
+      "requires": "|JOMA - Sin|"
+    },
+    {
+      "name": "As Sin, Bait a Survivors counter by delaying an attack",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sin Tasks"
+      ],
+      "requires": "|JOMA - Sin|"
+    },
+    {
+      "name": "As Sin, Hit 2 or more Survivors with one Landslide",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sin Tasks"
+      ],
+      "requires": "|JOMA - Sin|"
+    },
+    {
+      "name": "As Sin, Land Landslide 5 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sin Tasks"
+      ],
+      "requires": "|JOMA - Sin|"
+    },
+    {
+      "name": "As Sin, Hit 3+ Surivors with one Boulder",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sin Tasks"
+      ],
+      "requires": "|JOMA - Sin|"
+    },
+    {
+      "name": "As Sin, Hit a Direct Boulder",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sin Tasks"
+      ],
+      "requires": "|JOMA - Sin|"
+    },
+    {
+      "name": "As Sin, Hit a Survivor with a Boulder from a large distance",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sin Tasks"
+      ],
+      "requires": "|JOMA - Sin|"
+    },
+    {
+      "name": "As Sin, Hit 10 Survivors with Charge",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sin Tasks"
+      ],
+      "requires": "|JOMA - Sin|"
+    },
+    {
+      "name": "As Sin, Hit the same Survivor twice with one Charge use",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sin Tasks"
+      ],
+      "requires": "|JOMA - Sin|"
+    },
+    {
+      "name": "As Sin, Kill a Survivor with Charge",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sin Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Sin|"
+    },
+    {
+      "name": "As Apprentice, ",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Apprentice Tasks"
+      ],
+      "requires": "|JOMA - Apprentice|"
+    },
   ]
 }
