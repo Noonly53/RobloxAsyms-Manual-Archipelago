@@ -17,7 +17,7 @@
         "Forsaken",
         "Forsaken - Noob Tasks"
       ],
-      "requires": "{moveReq(Forsaken - Noob, Forsaken - Noob - Bloxy Cola)}"
+      "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Bloxy Cola|"
     },
     {
       "name": "As Noob, Tank a hit for a teammate while in Slateskin",
@@ -190,7 +190,7 @@
         "Forsaken - 007n7 Tasks",
         "Final Task"
       ],
-      "requires": "|Forsaken - 007n7| or |Forsaken - 007n7 - Clone|"
+      "requires": "|Forsaken - 007n7| OR |Forsaken - 007n7 - Clone|"
     },
     {
       "name": "As Veeronica, Bump the Killer 5 times",
@@ -1928,7 +1928,7 @@
         "JOMA",
         "JOMA - Noob Tasks"
       ],
-      "requires": "|JOMA - Noob|"
+      "requires": "|JOMA - Noob| OR |JOMA - Noob - Push|"
     },
     {
       "name": "As Noob, Push an Adversary 10 times",
@@ -1937,7 +1937,7 @@
         "JOMA",
         "JOMA - Noob Tasks"
       ],
-      "requires": "|JOMA - Noob|"
+      "requires": "|JOMA - Noob| OR |JOMA - Noob - Push|"
     },
     {
       "name": "As Noob, Throw a rock at an Adversary 5 times",
@@ -1946,7 +1946,7 @@
         "JOMA",
         "JOMA - Noob Tasks"
       ],
-      "requires": "|JOMA - Noob|"
+      "requires": "|JOMA - Noob| OR |JOMA - Noob - Rock Throw|"
     },
     {
       "name": "As Noob, Heal yourself to full with Sandwich",
@@ -1955,7 +1955,7 @@
         "JOMA",
         "JOMA - Noob Tasks"
       ],
-      "requires": "|JOMA - Noob|"
+      "requires": "|JOMA - Noob| OR |JOMA - Noob - Sandwich - Consume|"
     },
     {
       "name": "As Noob, Give an Ally a Sandwich 3 times",
@@ -1964,7 +1964,7 @@
         "JOMA",
         "JOMA - Noob Tasks"
       ],
-      "requires": "|JOMA - Noob|"
+      "requires": "|JOMA - Noob| OR |JOMA - Noob - Sandwich - Throw|"
     },
     {
       "name": "As Noob, Eat 3 Sandwiches in one round... Fatty",
@@ -1973,7 +1973,7 @@
         "JOMA",
         "JOMA - Noob Tasks"
       ],
-      "requires": "|JOMA - Noob|"
+      "requires": "|JOMA - Noob| OR |JOMA - Noob - Sandwich - Consume|"
     },
     {
       "name": "As Noob, Push a Guilt or Sin in their landslide windup",
@@ -1982,7 +1982,7 @@
         "JOMA",
         "JOMA - Noob Tasks"
       ],
-      "requires": "|JOMA - Noob|"
+      "requires": "|JOMA - Noob| OR |JOMA - Noob - Push|"
     },
     {
       "name": "As Noob, Throw a rock at a Guilt or Sin throwing a rock",
@@ -1991,7 +1991,7 @@
         "JOMA",
         "JOMA - Noob Tasks"
       ],
-      "requires": "|JOMA - Noob|"
+      "requires": "|JOMA - Noob| OR |JOMA - Noob - Rock Throw|"
     },
     {
       "name": "As Noob, Hit an Adversary with a rock from a large distance",
@@ -2000,7 +2000,7 @@
         "JOMA",
         "JOMA - Noob Tasks"
       ],
-      "requires": "|JOMA - Noob|"
+      "requires": "|JOMA - Noob| OR |JOMA - Noob - Rock Throw|"
     },
     {
       "name": "As Noob, Interrupt an Adversary's move with Rock Throw",
@@ -2010,16 +2010,16 @@
         "JOMA - Noob Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Noob|"
+      "requires": "|JOMA - Noob| OR |JOMA - Noob - Rock Throw|"
     },
     {
-      "name": "As Jester, Successfully land a double Dodge",
+      "name": "As Jester, Successfully land a double Taunt",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Jester Tasks"
       ],
-      "requires": "|JOMA - Jester|"
+      "requires": "|JOMA - Jester| OR |JOMA - Jester - Taunt|"
     },
     {
       "name": "As Jester, Give an Adversary the joy of Confetti 3 times",
@@ -2028,16 +2028,16 @@
         "JOMA",
         "JOMA - Jester Tasks"
       ],
-      "requires": "|JOMA - Jester|"
+      "requires": "|JOMA - Jester| OR |JOMA - Jester - Confetti|"
     },
     {
-      "name": "As Jester, Give an Ally the joy of Confetti 3 times",
+      "name": "As Jester, Confetti an Ally 5 times",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Jester Tasks"
       ],
-      "requires": "|JOMA - Jester|"
+      "requires": "|JOMA - Jester| OR |JOMA - Jester - Confetti|"
     },
     {
       "name": "As Jester, Hit an Adversary with Ball 5 times",
@@ -2046,7 +2046,7 @@
         "JOMA",
         "JOMA - Jester Tasks"
       ],
-      "requires": "|JOMA - Jester|"
+      "requires": "|JOMA - Jester| OR |JOMA - Jester - Ball|"
     },
     {
       "name": "As Jester, Use Cartwheel 3 times",
@@ -2055,7 +2055,7 @@
         "JOMA",
         "JOMA - Jester Tasks"
       ],
-      "requires": "|JOMA - Jester|"
+      "requires": "|JOMA - Jester| OR |JOMA - Jester - "
     },
     {
       "name": "As Jester, Dodge an Adversary 5 times",
@@ -2110,7 +2110,7 @@
         "JOMA",
         "JOMA - Knight Tasks"
       ],
-      "requires": "|JOMA - Knight|"
+      "requires": "|JOMA - Knight| OR |JOMA - Knight - Slash|"
     },
     {
       "name": "As Knight, Cleave an Adversary 5 times",
@@ -2119,7 +2119,7 @@
         "JOMA",
         "JOMA - Knight Tasks"
       ],
-      "requires": "|JOMA - Knight|"
+      "requires": "|JOMA - Knight| OR |JOMA - Knight - Cleave|"
     },
     {
       "name": "As Knight, Parry an Adversary 3 times",
@@ -2128,7 +2128,7 @@
         "JOMA",
         "JOMA - Knight Tasks"
       ],
-      "requires": "|JOMA - Knight|"
+      "requires": "|JOMA - Knight| OR |JOMA - Knight - Parry|"
     },
     {
       "name": "As Knight, Parry a Dullahan",
@@ -2137,7 +2137,7 @@
         "JOMA",
         "JOMA - Knight Tasks"
       ],
-      "requires": "|JOMA - Knight|"
+      "requires": "|JOMA - Knight| OR |JOMA - Knight - Parry|"
     },
     {
       "name": "As Knight, Have Braveheart active",
@@ -2146,7 +2146,7 @@
         "JOMA",
         "JOMA - Knight Tasks"
       ],
-      "requires": "|JOMA - Knight|"
+      "requires": "|JOMA - Knight| OR (|JOMA - Knight - Slash| AND |JOMA - Knight - Cleave|)"
     },
     {
       "name": "As Knight, Parry an attack that would have otherwise killed you",
@@ -2155,7 +2155,7 @@
         "JOMA",
         "JOMA - Knight Tasks"
       ],
-      "requires": "|JOMA - Knight|"
+      "requires": "|JOMA - Knight| OR |JOMA - Knight - Parry|"
     },
     {
       "name": "As Knight, Hit two Adversary's with one Cleave",
@@ -2164,7 +2164,7 @@
         "JOMA",
         "JOMA - Knight Tasks"
       ],
-      "requires": "|JOMA - Knight|"
+      "requires": "|JOMA - Knight| OR |JOMA - Knight - Cleave|"
     },
     {
       "name": "As Knight, Cleave an Adversary with Braveheart active",
@@ -2173,7 +2173,7 @@
         "JOMA",
         "JOMA - Knight Tasks"
       ],
-      "requires": "|JOMA - Knight|"
+      "requires": "|JOMA - Knight| OR (|JOMA - Knight - Slash| AND |JOMA - Knight - Cleave|)"
     },
     {
       "name": "As Knight, Parry an Adversary with Braveheart active",
@@ -2182,17 +2182,17 @@
         "JOMA",
         "JOMA - Knight Tasks"
       ],
-      "requires": "|JOMA - Knight|"
+      "requires": "|JOMA - Knight| OR (|JOMA - Knight - Slash| AND |JOMA - Knight - Cleave| AND |JOMA - Knight - Parry|)"
     },
     {
-      "name": "As Knight, Push a Adversary off an edge with Slash",
+      "name": "As Knight, Push an Adversary off an edge with Slash",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Knight Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Knight|"
+      "requires": "|JOMA - Knight| OR |JOMA - Knight - Slash|"
     },
     {
       "name": "As Brawler, Land a full Punch combo 3 times",
@@ -2201,7 +2201,7 @@
         "JOMA",
         "JOMA - Brawler Tasks"
       ],
-      "requires": "|JOMA - Brawler|"
+      "requires": "|JOMA - Brawler| OR |JOMA - Brawler - Punch|"
     },
     {
       "name": "As Brawler, Proc an Adversary's weakpoint 3 times",
@@ -2210,7 +2210,7 @@
         "JOMA",
         "JOMA - Brawler Tasks"
       ],
-      "requires": "|JOMA - Brawler|"
+      "requires": "|JOMA - Brawler| OR |JOMA - Brawler - Punch|"
     },
     {
       "name": "As Brawler, Hit an Adversary with Beatdown",
@@ -2219,7 +2219,7 @@
         "JOMA",
         "JOMA - Brawler Tasks"
       ],
-      "requires": "|JOMA - Brawler|"
+      "requires": "|JOMA - Brawler| OR (|JOMA - Brawler - Beatdown| AND |JOMA - Brawler - Workout| AND |JOMA - Brawler - Punch| AND |JOMA - Brawler - Dodge|)"
     },
     {
       "name": "As Brawler, Dodge an Adversary 5 times",
@@ -2228,7 +2228,7 @@
         "JOMA",
         "JOMA - Brawler Tasks"
       ],
-      "requires": "|JOMA - Brawler|"
+      "requires": "|JOMA - Brawler| OR |JOMA - Brawler - Dodge|"
     },
     {
       "name": "As Brawler, Fully land a boosted Punch Combo",
@@ -2237,7 +2237,7 @@
         "JOMA",
         "JOMA - Brawler Tasks"
       ],
-      "requires": "|JOMA - Brawler|"
+      "requires": "|JOMA - Brawler| OR (|JOMA - Brawler - Dodge| AND |JOMA - Brawler - Punch|)"
     },
     {
       "name": "As Brawler, Perform a Boosted Workout",
@@ -2246,7 +2246,7 @@
         "JOMA",
         "JOMA - Brawler Tasks"
       ],
-      "requires": "|JOMA - Brawler|"
+      "requires": "|JOMA - Brawler| OR (|JOMA - Brawler - Punch| AND |JOMA - Brawler - Workout|) OR (|JOMA - Brawler - Dodge| AND |JOMA - Brawler - Workout|)"
     },
     {
       "name": "As Brawler, Punch an Anarchist 3 times",
@@ -2255,7 +2255,7 @@
         "JOMA",
         "JOMA - Brawler Tasks"
       ],
-      "requires": "|JOMA - Brawler|"
+      "requires": "|JOMA - Brawler| OR |JOMA - Brawler - Punch|"
     },
     {
       "name": "As Brawler, Dodge an attack that would have otherwise killed you",
@@ -2264,7 +2264,7 @@
         "JOMA",
         "JOMA - Brawler Tasks"
       ],
-      "requires": "|JOMA - Brawler|"
+      "requires": "|JOMA - Brawler| OR |JOMA - Brawler - Dodge|"
     },
     {
       "name": "As Brawler, Land a boosted Punch Combo while fully worked out",
@@ -2273,7 +2273,7 @@
         "JOMA",
         "JOMA - Brawler Tasks"
       ],
-      "requires": "|JOMA - Brawler|"
+      "requires": "|JOMA - Brawler| OR (|JOMA - Brawler - Punch| AND |JOMA - Brawler - Dodge| AND |JOMA - Brawler - Workout|)"
     },
     {
       "name": "As Brawler, Heal yourself to full with Workout",
@@ -2283,7 +2283,7 @@
         "JOMA - Brawler Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Brawler|"
+      "requires": "|JOMA - Brawler| OR |JOMA - Brawler - Workout|"
     },
     {
       "name": "As Firefighter, Use 100% Fuel in one Flamethrower usage",
@@ -2292,16 +2292,16 @@
         "JOMA",
         "JOMA - Firefighter Tasks"
       ],
-      "requires": "|JOMA - Firefighter|"
+      "requires": "|JOMA - Firefighter| OR |JOMA - Firefighter - Flamethrower|"
     },
     {
-      "name": "As Firefighter, Burn an Adversary for roughly 50 seconds",
+      "name": "As Firefighter, Burn an Adversary for a total of roughly 50 seconds",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Firefighter Tasks"
       ],
-      "requires": "|JOMA - Firefighter|"
+      "requires": "|JOMA - Firefighter| OR |JOMA - Firefighter - Flamethrower|"
     },
     {
       "name": "As Firefighter, Hit an Adversary with Molotov 2 times",
@@ -2310,7 +2310,7 @@
         "JOMA",
         "JOMA - Firefighter Tasks"
       ],
-      "requires": "|JOMA - Firefighter|"
+      "requires": "|JOMA - Firefighter| OR |JOMA - Firefighter - Flamethrower|"
     },
     {
       "name": "As Firefighter, Land a Fireaxe on an Adversary",
@@ -2319,7 +2319,7 @@
         "JOMA",
         "JOMA - Firefighter Tasks"
       ],
-      "requires": "|JOMA - Firefighter|"
+      "requires": "|JOMA - Firefighter| OR |JOMA - Firefighter - Fireaxe|"
     },
     {
       "name": "As Firefighter, Light an Adversary on fire with Molotov's splash radius",
@@ -2328,7 +2328,7 @@
         "JOMA",
         "JOMA - Firefighter Tasks"
       ],
-      "requires": "|JOMA - Firefighter|"
+      "requires": "|JOMA - Firefighter| OR |JOMA - Firefighter - Molotov|"
     },
     {
       "name": "As Firefighter, Whiff a Fireaxe close to an Adversary 5 times",
@@ -2337,7 +2337,7 @@
         "JOMA",
         "JOMA - Firefighter Tasks"
       ],
-      "requires": "|JOMA - Firefighter|"
+      "requires": "|JOMA - Firefighter| OR |JOMA - Firefighter - Fireaxe|"
     },
     {
       "name": "As Firefighter, Land two Fireaxes in one round",
@@ -2346,7 +2346,7 @@
         "JOMA",
         "JOMA - Firefighter Tasks"
       ],
-      "requires": "|JOMA - Firefighter|"
+      "requires": "|JOMA - Firefighter| OR |JOMA - Firefighter - Fireaxe|"
     },
     {
       "name": "As Firefighter, Use Flamethrower on a ragdolled or stunned Adversary",
@@ -2355,7 +2355,7 @@
         "JOMA",
         "JOMA - Firefighter Tasks"
       ],
-      "requires": "|JOMA - Firefighter|"
+      "requires": "|JOMA - Firefighter| OR |JOMA - Firefighter - Flamethrower|"
     },
     {
       "name": "As Firefighter, Land a Molotov from a large distance",
@@ -2364,7 +2364,7 @@
         "JOMA",
         "JOMA - Firefighter Tasks"
       ],
-      "requires": "|JOMA - Firefighter|"
+      "requires": "|JOMA - Firefighter| OR |JOMA - Firefighter - Molotov|"
     },
     {
       "name": "As Firefighter, Land 5 Molotovs",
@@ -2374,7 +2374,7 @@
         "JOMA - Firefighter Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Firefighter|"
+      "requires": "|JOMA - Firefighter| OR |JOMA - Firefighter - Molotov|"
     },
     {
       "name": "As Guest, Kick an Adversary 10 Times",

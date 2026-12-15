@@ -132,16 +132,22 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
             if "Forsaken" in item.get("category", []):
                 removed_items.append(item_config.pop(item["name"], None))
 
-    if is_option_enabled(multiworld, player, "playing_forsaken") and get_option_value(multiworld, player, "move_sanity") == 0:
+    if not is_option_enabled(multiworld, player, "playing_joma"):
+            for item in item_table:
+                if "JOMA" in item.get("category", []):
+                    removed_items.append(item_config.pop(item["name"], None))
+
+    if get_option_value(multiworld, player, "move_sanity") == 0:
         for item in item_table:
-            if "Forsaken Moves" in item.get("category", []) and item["name"] not in removed_items:
+            if "Moves" in item.get("category", []) and item["name"] not in removed_items:
                 removed_items.append(item_config.pop(item["name"], None))
-    elif is_option_enabled(multiworld, player, "playing_forsaken") and get_option_value(multiworld, player, "move_sanity") == 1:
+    elif get_option_value(multiworld, player, "move_sanity") == 1:
         for item in item_table:
-            if not "Forsaken Moves" in item.get("category", []) and "Forsaken Survivors" in item.get("category", []) and item["name"] not in removed_items:
+            if "Survivors" in item.get("category", []) and item["name"] not in removed_items:
                 removed_items.append(item_config.pop(item["name"], None))
     else:
         pass
+                
     
     for item in item_table:
         if item["name"] in world.options.removed_characters.value and item["name"] not in removed_items:
