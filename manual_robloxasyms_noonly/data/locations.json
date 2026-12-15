@@ -2508,8 +2508,7 @@
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Sheriff Tasks",
-        "Final Task"
+        "JOMA - Sheriff Tasks"
       ],
       "requires": "|JOMA - Sheriff|"
     },
@@ -2518,8 +2517,7 @@
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Sheriff Tasks",
-        "Final Task"
+        "JOMA - Sheriff Tasks"
       ],
       "requires": "|JOMA - Sheriff|"
     },

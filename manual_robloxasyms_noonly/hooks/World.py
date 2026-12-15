@@ -210,6 +210,13 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
         remove_specific_item(item_pool, character)
         multiworld.push_precollected(character)
 
+    if get_option_value(multiworld, player, "move_sanity") == 3:
+                for location in location_table:
+                    location["requires"] = location["requires"].replace("OR", "AND")
+                    location["requires"] = location["requires"].replace("(", "")
+                    location["requires"] = location["requires"].replace(")", "")
+                    logging.info(location["requires"])
+
     return item_pool
 
 # The item pool after starting items are processed but before filler is added, in case you want to see the raw item pool at that stage
