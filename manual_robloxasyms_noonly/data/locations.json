@@ -2468,97 +2468,97 @@
       "requires": "|JOMA - Guest|"
     },
     {
-      "name": "As Sherrif, Land 20 Shots",
+      "name": "As Sheriff, Land 20 Shots",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Sherrif Tasks"
+        "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sherrif|"
+      "requires": "|JOMA - Sheriff|"
     },
     {
-      "name": "As Sherrif, Land 5 Wondershots",
+      "name": "As Sheriff, Land 5 Wondershots",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Sherrif Tasks"
+        "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sherrif|"
+      "requires": "|JOMA - Sheriff|"
     },
     {
-      "name": "As Sherrif, Don't miss a single shot from a full revolver",
+      "name": "As Sheriff, Don't miss a single shot from a full revolver",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Sherrif Tasks"
+        "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sherrif|"
+      "requires": "|JOMA - Sheriff|"
     },
     {
-      "name": "As Sherrif, Lasso an Ally out of danger",
+      "name": "As Sheriff, Lasso an Ally out of danger",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Sherrif Tasks"
+        "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sherrif|"
+      "requires": "|JOMA - Sheriff|"
     },
     {
-      "name": "As Sherrif, Lasso an Adversary 5 times",
+      "name": "As Sheriff, Lasso an Adversary 5 times",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Sherrif Tasks",
+        "JOMA - Sheriff Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Sherrif|"
+      "requires": "|JOMA - Sheriff|"
     },
     {
-      "name": "As Sherrif, Lasso an Adversary then immediately shoot them",
+      "name": "As Sheriff, Lasso an Adversary then immediately shoot them",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Sherrif Tasks",
+        "JOMA - Sheriff Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Sherrif|"
+      "requires": "|JOMA - Sheriff|"
     },
     {
-      "name": "As Sherrif, Land a Wondershot from a large distance",
+      "name": "As Sheriff, Land a Wondershot from a large distance",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Sherrif Tasks"
+        "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sherrif|"
+      "requires": "|JOMA - Sheriff|"
     },
     {
-      "name": "As Sherrif, Lasso a teammate or Adversary up a ledge",
+      "name": "As Sheriff, Lasso a teammate or Adversary up a ledge",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Sherrif Tasks"
+        "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sherrif|"
+      "requires": "|JOMA - Sheriff|"
     },
     {
-      "name": "As Sherrif, Wondershot a Hunter",
+      "name": "As Sheriff, Wondershot a Hunter",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Sherrif Tasks"
+        "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sherrif|"
+      "requires": "|JOMA - Sheriff|"
     },
     {
-      "name": "As Sherrif, Proc an Adversary's weakpoint with Wondershot",
+      "name": "As Sheriff, Proc an Adversary's weakpoint with Wondershot",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Sherrif Tasks",
+        "JOMA - Sheriff Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Sherrif|"
+      "requires": "|JOMA - Sheriff|"
     },
     {
       "name": "As Shielder, Have your Guard broken",
