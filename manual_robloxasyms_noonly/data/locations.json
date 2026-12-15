@@ -2743,13 +2743,184 @@
       "requires": "|JOMA - Wrecker|"
     },
     {
-      "name": "As Assistant, Land 2 Consecutive Pistons",
+      "name": "As Maniac, Have Exhaustion Proc",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Assistant Tasks"
+        "JOMA - Maniac Tasks"
       ],
-      "requires": "|JOMA - Assistant|"
+      "requires": "|JOMA - Maniac|"
+    },
+    {
+      "name": "As Maniac, Land a Slam while in Outrage",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Maniac Tasks"
+      ],
+      "requires": "|JOMA - Maniac|"
+    },
+    {
+      "name": "As Maniac, Land Slam 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Maniac Tasks"
+      ],
+      "requires": "|JOMA - Maniac|"
+    },
+    {
+      "name": "As Maniac, Land Swing 10 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Maniac Tasks"
+      ],
+      "requires": "|JOMA - Maniac|"
+    },
+    {
+      "name": "As Maniac, Have Outrage Proc",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Maniac Tasks"
+      ],
+      "requires": "|JOMA - Maniac|"
+    },
+    {
+      "name": "As Maniac, Land both hits of Shoulder Bash 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Maniac Tasks"
+      ],
+      "requires": "|JOMA - Maniac|"
+    },
+    {
+      "name": "As Maniac, Give 2 Survivors Strength with Outrage proccing",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Maniac Tasks"
+      ],
+      "requires": "|JOMA - Maniac|"
+    },
+    {
+      "name": "As Maniac, Whiff Slam while in Outrage",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Maniac Tasks"
+      ],
+      "requires": "|JOMA - Maniac|"
+    },
+    {
+      "name": "As Maniac, Parry an attack",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Maniac Tasks"
+      ],
+      "requires": "|JOMA - Maniac|"
+    },
+    {
+      "name": "As Maniac, Parry an attack while in outrage",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Maniac Tasks"
+      ],
+      "requires": "|JOMA - Maniac|"
+    },
+    {
+      "name": "As Sniper, Land both parts of Retreat 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sniper Tasks"
+      ],
+      "requires": "|JOMA - Sniper|"
+    },
+    {
+      "name": "As Sniper, Land 10 long range shots",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sniper Tasks"
+      ],
+      "requires": "|JOMA - Sniper|"
+    },
+    {
+      "name": "As Sniper, Land 3 Headshots",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sniper Tasks"
+      ],
+      "requires": "|JOMA - Sniper|"
+    },
+    {
+      "name": "As Sniper, Slow 5 Adversaries with a Smoke Bomb",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sniper Tasks"
+      ],
+      "requires": "|JOMA - Sniper|"
+    },
+    {
+      "name": "As Sniper, Hit two different Adversaries with one Retreat usage",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sniper Tasks"
+      ],
+      "requires": "|JOMA - Sniper|"
+    },
+    {
+      "name": "As Sniper, Share the Adversary's position to 5 Allies",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sniper Tasks"
+      ],
+      "requires": "|JOMA - Sniper|"
+    },
+    {
+      "name": "As Sniper, Quickscope an Adversary",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sniper Tasks"
+      ],
+      "requires": "|JOMA - Sniper|"
+    },
+    {
+      "name": "As Sniper, Headshot an Adversary without steadying your aim or zooming in",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sniper Tasks"
+      ],
+      "requires": "|JOMA - Sniper|"
+    },
+    {
+      "name": "As Sniper, Snipe an Adversary from across the map",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sniper Tasks"
+      ],
+      "requires": "|JOMA - Sniper|"
+    },
+    {
+      "name": "As Sniper, Shoot an Adversary in Teargas",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Sniper Tasks"
+      ],
+      "requires": "|JOMA - Sniper|"
     },
     {
       "name": "As Assistant, Land 20 Shots on Salvo Mode",
@@ -4105,13 +4276,185 @@
       "requires": "|JOMA - Sin|"
     },
     {
-      "name": "As Apprentice, ",
+      "name": "As Apprentice, Push a Survivor off an Edge",
       "region": "Killer Tasks",
       "category": [
         "JOMA",
         "JOMA - Apprentice Tasks"
       ],
       "requires": "|JOMA - Apprentice|"
+    },
+    {
+      "name": "As Apprentice, Hit two different Survivors with one Shadowcast",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Apprentice Tasks"
+      ],
+      "requires": "|JOMA - Apprentice|"
+    },
+    {
+      "name": "As Apprentice, Have 8 Skeletons out at once",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Apprentice Tasks"
+      ],
+      "requires": "|JOMA - Apprentice|"
+    },
+    {
+      "name": "As Apprentice, Hit every beam of a Shadowcast",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Apprentice Tasks"
+      ],
+      "requires": "|JOMA - Apprentice|"
+    },
+    {
+      "name": "As Apprentice, Hit two or more Survivors with one Banebeam",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Apprentice Tasks"
+      ],
+      "requires": "|JOMA - Apprentice|"
+    },
+    {
+      "name": "As Apprentice, Land Banebeam 5 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Apprentice Tasks"
+      ],
+      "requires": "|JOMA - Apprentice|"
+    },
+    {
+      "name": "As Apprentice, Activate Servitude",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Apprentice Tasks"
+      ],
+      "requires": "|JOMA - Apprentice|"
+    },
+    {
+      "name": "As Apprentice, Have your skeleton or miniexec kill a Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Apprentice Tasks"
+      ],
+      "requires": "|JOMA - Apprentice|"
+    },
+    {
+      "name": "As Apprentice, Win a match",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Apprentice Tasks"
+      ],
+      "requires": "|JOMA - Apprentice|"
+    },
+    {
+      "name": "As Apprentice, Kill 3 Survivors",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Apprentice Tasks"
+      ],
+      "requires": "|JOMA - Apprentice|"
+    },
+    {
+      "name": "As Flarereaver, Kill a Survivor with an m1",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Flarereaver Tasks"
+      ],
+      "requires": "|JOMA - Flarereaver|"
+    },
+    {
+      "name": "As Flarereaver, Kill a Survivor with Pursue",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Flarereaver Tasks"
+      ],
+      "requires": "|JOMA - Flarereaver|"
+    },
+    {
+      "name": "As Flarereaver, Uncloak on a Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Flarereaver Tasks"
+      ],
+      "requires": "|JOMA - Flarereaver|"
+    },
+    {
+      "name": "As Flarereaver, Cloak on a Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Flarereaver Tasks"
+      ],
+      "requires": "|JOMA - Flarereaver|"
+    },
+    {
+      "name": "As Flarereaver, Hit 2 or more Survivors with one Prominence",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Flarereaver Tasks"
+      ],
+      "requires": "|JOMA - Flarereaver|"
+    },
+    {
+      "name": "As Flarereaver, Land Prominence 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Flarereaver Tasks"
+      ],
+      "requires": "|JOMA - Flarereaver|"
+    },
+    {
+      "name": "As Flarereaver, Land Prominence in LMS",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Flarereaver Tasks"
+      ],
+      "requires": "|JOMA - Flarereaver|"
+    },
+    {
+      "name": "As Flarereaver, Get stunned out of Cloak",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Flarereaver Tasks"
+      ],
+      "requires": "|JOMA - Flarereaver|"
+    },
+    {
+      "name": "As Flarereaver, Kill a Survivor with Prominence",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Flarereaver Tasks"
+      ],
+      "requires": "|JOMA - Flarereaver|"
+    },
+    {
+      "name": "As Flarereaver, Kill 2 Survivors without having to Lurk again",
+      "region": "Killer Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Flarereaver Tasks",
+        "Final Task"
+      ],
+      "requires": "|JOMA - Flarereaver|"
     }
   ]
 }
