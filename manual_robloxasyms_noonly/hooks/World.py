@@ -181,7 +181,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
             killerAmount += 1
             gamesPlayed += 1
 
-        if is_option_enabled(multiworld, player, "playing_JOMA"):
+        if is_option_enabled(multiworld, player, "playing_joma"):
             survivorAmount += 1
             killerAmount += 1
             gamesPlayed += 1
