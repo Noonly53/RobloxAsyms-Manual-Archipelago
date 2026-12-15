@@ -1,6 +1,6 @@
 from typing import Optional
 from worlds.AutoWorld import World
-from ..Helpers import clamp, get_items_with_value
+from ..Helpers import clamp, get_items_with_value, get_option_value
 from BaseClasses import MultiWorld, CollectionState
 
 import re
@@ -27,3 +27,11 @@ def anyClassLevel(state: CollectionState, player: int, level: str):
 def requiresMelee():
     """Returns a requires string that checks if the player has unlocked the tank."""
     return "|Figher Level:15| or |Black Belt Level:15| or |Thief Level:15|"
+
+def moveReq(world: World, multiworld: MultiWorld, state: CollectionState, player: int, char: str, move1: str = "", move2: str = "",
+            move3: str = "", move4: str = "", move5: str = "", move6: str = ""):
+    char = char.strip()
+    moves = [m.strip() for m in (move1, move2, move3, move4, move5, move6)]
+    if get_option_value(multiworld, player, "move_sanity") == 3:
+        return state.has(char, player) and all(state.has(m, player) for m in moves)
+    return state.has(char, player) or any(state.has(m, player) for m in moves)

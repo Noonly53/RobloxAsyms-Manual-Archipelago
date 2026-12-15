@@ -17,7 +17,7 @@
         "Forsaken",
         "Forsaken - Noob Tasks"
       ],
-      "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Bloxy Cola|"
+      "requires": "{moveReq(Forsaken - Noob, Forsaken - Noob - Bloxy Cola)}"
     },
     {
       "name": "As Noob, Tank a hit for a teammate while in Slateskin",
@@ -99,7 +99,7 @@
         "Forsaken - Noob Tasks",
         "Final Task"
       ],
-      "requires": "|Forsaken - Noob| OR {|Forsaken - Noob - Bloxy Cola| AND |Forsaken - Noob - Slateskin Potion| AND |Forsaken - Noob - Ghostburger|}"
+      "requires": "|Forsaken - Noob| OR (|Forsaken - Noob - Bloxy Cola| AND |Forsaken - Noob - Slateskin Potion| AND |Forsaken - Noob - Ghostburger|)"
     },
     {
       "name": "As 007n7, Have the Killer kill your clone",
@@ -117,7 +117,7 @@
         "Forsaken",
         "Forsaken - 007n7 Tasks"
       ],
-      "requires": "|Forsaken - 007n7| OR {|Forsaken - 007n7 - Clone| AND |Forsaken - 007n7 - Inject|}"
+      "requires": "|Forsaken - 007n7| OR (|Forsaken - 007n7 - Clone| AND |Forsaken - 007n7 - Inject|)"
     },
     {
       "name": "As 007n7, Use c00lgui 10 times",
@@ -144,7 +144,7 @@
         "Forsaken",
         "Forsaken - 007n7 Tasks"
       ],
-      "requires": "|Forsaken - 007n7| OR {|Forsaken - 007n7 - Clone| AND |Forsaken - 007n7 - Inject|}"
+      "requires": "|Forsaken - 007n7| OR (|Forsaken - 007n7 - Clone| AND |Forsaken - 007n7 - Inject|)"
     },
     {
       "name": "As 007n7, Have your clone sustain a brutal attack, such as Gashing Wound",
@@ -153,7 +153,7 @@
         "Forsaken",
         "Forsaken - 007n7 Tasks"
       ],
-      "requires": "|Forsaken - 007n7| OR {|Forsaken - 007n7 - Clone| AND |Forsaken - 007n7 - Inject|}"
+      "requires": "|Forsaken - 007n7| OR (|Forsaken - 007n7 - Clone| AND |Forsaken - 007n7 - Inject|)"
     },
     {
       "name": "As 007n7, Parry a Killer's attack with your clone",
@@ -162,7 +162,7 @@
         "Forsaken",
         "Forsaken - 007n7 Tasks"
       ],
-      "requires": "|Forsaken - 007n7| OR {|Forsaken - 007n7 - Clone| AND |Forsaken - 007n7 - Inject|}"
+      "requires": "|Forsaken - 007n7| OR (|Forsaken - 007n7 - Clone| AND |Forsaken - 007n7 - Inject|)"
     },
     {
       "name": "As 007n7, Use Inject 50 times",
@@ -199,7 +199,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8| AND |Forsaken - Veeronica - Broadcast|}"
+      "requires": "|Forsaken - Veeronica| OR (|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8| AND |Forsaken - Veeronica - Broadcast|)"
     },
     {
       "name": "As Veeronica, Phase the Killer 5 times",
@@ -208,7 +208,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|}"
+      "requires": "|Forsaken - Veeronica| OR (|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|)"
     },
     {
       "name": "As Veeronica, Perform 10 or more tricks in one Sk8",
@@ -217,7 +217,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|}"
+      "requires": "|Forsaken - Veeronica| OR (|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|)"
     },
     {
       "name": "As Veeronica, Have all three spray paints down",
@@ -244,7 +244,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|}"
+      "requires": "|Forsaken - Veeronica| OR (|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|)"
     },
     {
       "name": "As Veeronica, Jump over a Killer's head while Sk8ing",
@@ -253,7 +253,7 @@
         "Forsaken",
         "Forsaken - Veeronica Tasks"
       ],
-      "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|}"
+      "requires": "|Forsaken - Veeronica| OR (|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|)"
     },
     {
       "name": "As Veeronica, Reach 100 Battery",
@@ -281,7 +281,7 @@
         "Forsaken - Veeronica Tasks",
         "Final Task"
       ],
-      "requires": "|Forsaken - Veeronica| OR {|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|}"
+      "requires": "|Forsaken - Veeronica| OR (|Forsaken - Veeronica - Vandalism| AND |Forsaken - Veeronica - Sk8|)"
     },
     {
       "name": "As Shedletsky, Stun the Killer 5 times",
@@ -362,7 +362,7 @@
         "Forsaken",
         "Forsaken - Shedletsky Tasks"
       ],
-      "requires": "|Forsaken - Shedletsky| OR {|Forsaken - Shedletsky - Slash| AND |Forsaken - Shedletsky - Fried Chicken|}"
+      "requires": "|Forsaken - Shedletsky| OR (|Forsaken - Shedletsky - Slash| AND |Forsaken - Shedletsky - Fried Chicken|)"
     },
     {
       "name": "As Shedletsky, Hit a Killer while they're invincible",
@@ -408,7 +408,7 @@
         "Forsaken",
         "Forsaken - Two Time Tasks"
       ],
-      "requires": "|Forsaken - Two Time| OR {|Forsaken - Two Time - Sacrificial Dagger| AND |Forsaken - Two Time - Pray| AND |Forsaken - Two Time - Ritual|}"
+      "requires": "|Forsaken - Two Time| OR (|Forsaken - Two Time - Sacrificial Dagger| AND |Forsaken - Two Time - Pray| AND |Forsaken - Two Time - Ritual|)"
     },
     {
       "name": "As Two Time, Reach full oblation two times",
@@ -426,7 +426,7 @@
         "Forsaken",
         "Forsaken - Two Time Tasks"
       ],
-      "requires": "|Forsaken - Two Time| OR {|Forsaken - Two Time - Sacrificial Dagger| AND |Forsaken - Two Time - Ritual|}"
+      "requires": "|Forsaken - Two Time| OR (|Forsaken - Two Time - Sacrificial Dagger| AND |Forsaken - Two Time - Ritual|)"
     },
     {
       "name": "As Two Time, Stab the Killer by lunging",
@@ -435,7 +435,7 @@
         "Forsaken",
         "Forsaken - Two Time Tasks"
       ],
-      "requires": "|Forsaken - Two Time| OR {|Forsaken - Two Time - Sacrificial Dagger| AND |Forsaken - Two Time - Crouch|}"
+      "requires": "|Forsaken - Two Time| OR (|Forsaken - Two Time - Sacrificial Dagger| AND |Forsaken - Two Time - Crouch|)"
     },
     {
       "name": "As Two Time, Backstab the Killer 10 times",
@@ -481,7 +481,7 @@
         "Forsaken",
         "Forsaken - Guest 1337 Tasks"
       ],
-      "requires": "|Forsaken - Guest 1337| OR {|Forsaken - Guest 1337 - Block| AND |Forsaken - Guest 1337 - Punch|}"
+      "requires": "|Forsaken - Guest 1337| OR (|Forsaken - Guest 1337 - Block| AND |Forsaken - Guest 1337 - Punch|)"
     },
     {
       "name": "As Guest 1337, Punch the Killer 3 times",
@@ -544,7 +544,7 @@
         "Forsaken",
         "Forsaken - Guest 1337 Tasks"
       ],
-      "requires": "|Forsaken - Guest 1337| OR {|Forsaken - Guest 1337 - Block| AND |Forsaken - Guest 1337 - Charge| AND |Forsaken - Guest 1337 - Punch|}"
+      "requires": "|Forsaken - Guest 1337| OR (|Forsaken - Guest 1337 - Block| AND |Forsaken - Guest 1337 - Charge| AND |Forsaken - Guest 1337 - Punch|)"
     },
     {
       "name": "As Guest 1337, Block a quick m1 such as Slasher or c00lkidd",
@@ -563,7 +563,7 @@
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|}"
+      "requires": "|Forsaken - Chance| OR (|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|)"
     },
     {
       "name": "As Chance, Reroll 110+ HP",
@@ -572,7 +572,7 @@
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - Reroll|}"
+      "requires": "|Forsaken - Chance| OR (|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - Reroll|)"
     },
     {
       "name": "As Chance, Reroll less than 80 HP",
@@ -581,7 +581,7 @@
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - Reroll|}"
+      "requires": "|Forsaken - Chance| OR (|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - Reroll|)"
     },
     {
       "name": "As Chance, Stun the Killer via your gun exploding",
@@ -590,7 +590,7 @@
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|}"
+      "requires": "|Forsaken - Chance| OR (|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|)"
     },
     {
       "name": "As Chance, Fix an exploded gun with Hat Fix",
@@ -599,7 +599,7 @@
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot| AND |Forsaken - Chance - Hat Fix|}"
+      "requires": "|Forsaken - Chance| OR (|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot| AND |Forsaken - Chance - Hat Fix|)"
     },
     {
       "name": "As Chance, Land 5 tails in a row",
@@ -617,7 +617,7 @@
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|}"
+      "requires": "|Forsaken - Chance| OR (|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|)"
     },
     {
       "name": "As Chance, Gain 30+ Vulnurability",
@@ -635,7 +635,7 @@
         "Forsaken",
         "Forsaken - Chance Tasks"
       ],
-      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|}"
+      "requires": "|Forsaken - Chance| OR (|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|)"
     },
     {
       "name": "As Chance, Shoot 2 or more targets with one shot",
@@ -645,7 +645,7 @@
         "Forsaken - Chance Tasks",
         "Final Task"
       ],
-      "requires": "|Forsaken - Chance| OR {|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|}"
+      "requires": "|Forsaken - Chance| OR (|Forsaken - Chance - Coin Flip| AND |Forsaken - Chance - One Shot|)"
     },
     {
       "name": "As Jane Doe, Stun the Killer 5 times",
@@ -654,7 +654,7 @@
         "Forsaken",
         "Forsaken - Jane Doe Tasks"
       ],
-      "requires": "|Forsaken - Jane Doe| OR {|Forsaken - Jane Doe - Crystal Pitch| AND |Forsaken - Jane Doe - Hatchet|}"
+      "requires": "|Forsaken - Jane Doe| OR (|Forsaken - Jane Doe - Crystal Pitch| AND |Forsaken - Jane Doe - Hatchet|)"
     },
     {
       "name": "As Jane Doe, Stun the Killer with level 3 Resonance",
@@ -663,7 +663,7 @@
         "Forsaken",
         "Forsaken - Jane Doe Tasks"
       ],
-      "requires": "|Forsaken - Jane Doe| OR {|Forsaken - Jane Doe - Crystal Pitch| AND |Forsaken - Jane Doe - Hatchet|}"
+      "requires": "|Forsaken - Jane Doe| OR (|Forsaken - Jane Doe - Crystal Pitch| AND |Forsaken - Jane Doe - Hatchet|)"
     },
     {
       "name": "As Jane Doe, Land a Crystal Pitch from far away",
@@ -699,7 +699,7 @@
         "Forsaken",
         "Forsaken - Jane Doe Tasks"
       ],
-      "requires": "|Forsaken - Jane Doe| OR {|Forsaken - Jane Doe - Crystal Pitch| AND |Forsaken - Jane Doe - Hatchet|}"
+      "requires": "|Forsaken - Jane Doe| OR (|Forsaken - Jane Doe - Crystal Pitch| AND |Forsaken - Jane Doe - Hatchet|)"
     },
     {
       "name": "As Jane Doe, Hit the Killer with Hatchet 10 times",
@@ -717,7 +717,7 @@
         "Forsaken",
         "Forsaken - Jane Doe Tasks"
       ],
-      "requires": "|Forsaken - Jane Doe| OR {|Forsaken - Jane Doe - Crystal Pitch| AND |Forsaken - Jane Doe - Hatchet|}"
+      "requires": "|Forsaken - Jane Doe| OR (|Forsaken - Jane Doe - Crystal Pitch| AND |Forsaken - Jane Doe - Hatchet|)"
     },
     {
       "name": "As Jane Doe, Have a teammate sustain damage after being Purified",
@@ -772,7 +772,7 @@
         "Forsaken",
         "Forsaken - Elliot Tasks"
       ],
-      "requires": "|Forsaken - Elliot| OR {|Forsaken - Elliot - Pizza Toss| AND |Forsaken - Elliot - Rush Hour|}"
+      "requires": "|Forsaken - Elliot| OR (|Forsaken - Elliot - Pizza Toss| AND |Forsaken - Elliot - Rush Hour|)"
     },
     {
       "name": "As Elliot, Use Rush Hour 5 times",
@@ -781,7 +781,7 @@
         "Forsaken",
         "Forsaken - Elliot Tasks"
       ],
-      "requires": "|Forsaken - Elliot| OR {|Forsaken - Elliot - Pizza Toss| AND |Forsaken - Elliot - Rush Hour|}"
+      "requires": "|Forsaken - Elliot| OR (|Forsaken - Elliot - Pizza Toss| AND |Forsaken - Elliot - Rush Hour|)"
     },
     {
       "name": "As Elliot, Heal a Survivor with a +20 Pizza Throw",
@@ -799,7 +799,7 @@
         "Forsaken",
         "Forsaken - Elliot Tasks"
       ],
-      "requires": "|Forsaken - Elliot| OR {|Forsaken - Elliot - Pizza Toss| AND |Forsaken - Elliot - Rush Hour|}"
+      "requires": "|Forsaken - Elliot| OR (|Forsaken - Elliot - Pizza Toss| AND |Forsaken - Elliot - Rush Hour|)"
     },
     {
       "name": "As Elliot, Escape from chase 3 time with Rush Hour",
@@ -808,7 +808,7 @@
         "Forsaken",
         "Forsaken - Elliot Tasks"
       ],
-      "requires": "|Forsaken - Elliot| OR {|Forsaken - Elliot - Pizza Toss| AND |Forsaken - Elliot - Rush Hour|}"
+      "requires": "|Forsaken - Elliot| OR (|Forsaken - Elliot - Pizza Toss| AND |Forsaken - Elliot - Rush Hour|)"
     },
     {
       "name": "As Elliot, Heal a teammate in chase without getting hit",
@@ -872,7 +872,7 @@
         "Forsaken",
         "Forsaken - Builderman Tasks"
       ],
-      "requires": "|Forsaken - Builderman| OR {|Forsaken - Builderman - Sentry| AND |Forsaken - Builderman - Carry|}"
+      "requires": "|Forsaken - Builderman| OR (|Forsaken - Builderman - Sentry| AND |Forsaken - Builderman - Carry|)"
     },
     {
       "name": "As Builderman, Drop a Dispenser on a teammate with Carry",
@@ -881,7 +881,7 @@
         "Forsaken",
         "Forsaken - Builderman Tasks"
       ],
-      "requires": "|Forsaken - Builderman| OR {|Forsaken - Builderman - Dispenser| AND |Forsaken - Builderman - Carry|}"
+      "requires": "|Forsaken - Builderman| OR (|Forsaken - Builderman - Dispenser| AND |Forsaken - Builderman - Carry|)"
     },
     {
       "name": "As Builderman, Have your sentry protected by your teammates in any way",
@@ -1054,7 +1054,7 @@
         "Forsaken",
         "Forsaken - Taph Tasks"
       ],
-      "requires": "|Forsaken - Taph| OR {|Forsaken - Taph - Tripwire| AND |Forsaken - Taph - Subspace Tripmine|}"
+      "requires": "|Forsaken - Taph| OR (|Forsaken - Taph - Tripwire| AND |Forsaken - Taph - Subspace Tripmine|)"
     },
     {
       "name": "As Taph, Have a Killer break or walk through 3 tripwires in quick succession",
@@ -1118,7 +1118,7 @@
         "Forsaken",
         "Forsaken - Helperbot Tasks"
       ],
-      "requires": "|Forsaken - Helperbot| OR {|Forsaken - Helperbot - Inspire| AND |Forsaken - Helperbot - Pulse|}"
+      "requires": "|Forsaken - Helperbot| OR (|Forsaken - Helperbot - Inspire| AND |Forsaken - Helperbot - Pulse|)"
     },
     {
       "name": "As Helperbot, Heal 3+ Survivors with a level 3 Pulse",
@@ -1127,7 +1127,7 @@
         "Forsaken",
         "Forsaken - Helperbot Tasks"
       ],
-      "requires": "|Forsaken - Helperbot| OR {|Forsaken - Helperbot - Inspire| AND |Forsaken - Helperbot - Pulse|}"
+      "requires": "|Forsaken - Helperbot| OR (|Forsaken - Helperbot - Inspire| AND |Forsaken - Helperbot - Pulse|)"
     },
     {
       "name": "As Helperbot, Inspire 3 Survivors fully with one Inspire usage",
@@ -1163,7 +1163,7 @@
         "Forsaken",
         "Forsaken - Helperbot Tasks"
       ],
-      "requires": "|Forsaken - Helperbot| OR {|Forsaken - Helperbot - Inspire| AND |Forsaken - Helperbot - Pulse|}"
+      "requires": "|Forsaken - Helperbot| OR (|Forsaken - Helperbot - Inspire| AND |Forsaken - Helperbot - Pulse|)"
     },
     {
       "name": "As Helperbot, Heal 0 people with a level 0 Pulse",
@@ -1181,7 +1181,7 @@
         "Forsaken",
         "Forsaken - Helperbot Tasks"
       ],
-      "requires": "|Forsaken - Helperbot| OR {|Forsaken - Helperbot - Inspire| AND |Forsaken - Helperbot - Pulse|}"
+      "requires": "|Forsaken - Helperbot| OR (|Forsaken - Helperbot - Inspire| AND |Forsaken - Helperbot - Pulse|)"
     },
     {
       "name": "As Helperbot, Win a match",
@@ -1191,7 +1191,7 @@
         "Forsaken - Helperbot Tasks",
         "Final Task"
       ],
-      "requires": "|Forsaken - Helperbot| OR {|Forsaken - Helperbot - Pulse| AND |Forsaken - Helperbot - Inspire|}"
+      "requires": "|Forsaken - Helperbot| OR (|Forsaken - Helperbot - Pulse| AND |Forsaken - Helperbot - Inspire|)"
     },
     {
       "name": "As Slasher, Kill a Survivor with Behead",
