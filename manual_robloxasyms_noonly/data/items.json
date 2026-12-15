@@ -803,11 +803,121 @@
       "progression": true
     },
     {
+      "name": "JOMA - Guest - Kick",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Guest - Sweep",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Guest - Dodgeroll",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Guest - Strike",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Guest - Rush - Supportive",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Guest - Rush - Offensive",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
       "name": "JOMA - Sheriff",
       "category": [
         "All Survivors",
         "JOMA",
         "JOMA Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Sheriff - Fire",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Sheriff - Lasso - Ally",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Sheriff - Lasso - Enemy",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Sheriff - Wondershot",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Sheriff - Reload",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
       ],
       "progression": true
     },
@@ -821,11 +931,81 @@
       "progression": true
     },
     {
+      "name": "JOMA - Shielder - Shield",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Shielder - Charge",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Shielder - Extricate",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Shielder - Rally",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
       "name": "JOMA - Wrecker",
       "category": [
         "All Survivors",
         "JOMA",
         "JOMA Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Wrecker - Shotgun",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Wrecker - Grenade",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Wrecker - Launcher",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
       ],
       "progression": true
     },
@@ -839,11 +1019,91 @@
       "progression": true
     },
     {
+      "name": "JOMA - Maniac - Swing",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Maniac - Shoulder Bash",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Maniac - Crash",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
       "name": "JOMA - Sniper",
       "category": [
         "All Survivors",
         "JOMA",
         "JOMA Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Sniper - ",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Sniper - Fire",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Sniper - Retreat",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Sniper - Teargas",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Sniper - Overwatch",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
       ],
       "progression": true
     },
@@ -857,6 +1117,46 @@
       "progression": true
     },
     {
+      "name": "JOMA - Assistant - Salvo",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Assistant - Restore",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Assistant - Piston",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Assistant - Recharge",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
       "name": "JOMA - Doctor",
       "category": [
         "All Survivors",
@@ -866,11 +1166,91 @@
       "progression": true
     },
     {
+      "name": "JOMA - Doctor - Inject",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Doctor - Medkit",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Doctor - Wound",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
       "name": "JOMA - Hemomancer",
       "category": [
         "All Survivors",
         "JOMA",
         "JOMA Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Hemomancer - Drain",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Hemomancer - Transfusion",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Hemomancer - Piercer",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Hemomancer - Construct",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Hemomancer - Cast",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
       ],
       "progression": true
     },

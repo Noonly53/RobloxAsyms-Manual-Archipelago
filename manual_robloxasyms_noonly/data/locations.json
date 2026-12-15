@@ -2055,16 +2055,16 @@
         "JOMA",
         "JOMA - Jester Tasks"
       ],
-      "requires": "|JOMA - Jester| OR |JOMA - Jester - "
+      "requires": "|JOMA - Jester| OR (|JOMA - Jester - Taunt| AND |JOMA - Jester - Carwheel|)"
     },
     {
-      "name": "As Jester, Dodge an Adversary 5 times",
+      "name": "As Jester, Taunt an Adversary 5 times",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Jester Tasks"
       ],
-      "requires": "|JOMA - Jester|"
+      "requires": "|JOMA - Jester| OR |JOMA - Jester - Taunt"
     },
     {
       "name": "As Jester, Whack an Adversary with a Mallet 3 times",
@@ -2073,7 +2073,7 @@
         "JOMA",
         "JOMA - Jester Tasks"
       ],
-      "requires": "|JOMA - Jester|"
+      "requires": "|JOMA - Jester| OR (|JOMA - Jester - Taunt| AND |JOMA - Jester - Mallet|) OR (|JOMA - Jester - Ball| AND |JOMA - Jester - Mallet|)"
     },
     {
       "name": "As Jester, Throw a Pie at an Adversary 3 times",
@@ -2082,7 +2082,7 @@
         "JOMA",
         "JOMA - Jester Tasks"
       ],
-      "requires": "|JOMA - Jester|"
+      "requires": "|JOMA - Jester| OR |JOMA - Jester - Pie|"
     },
     {
       "name": "As Jester, Throw a Pie at an Executioner",
@@ -2091,7 +2091,7 @@
         "JOMA",
         "JOMA - Jester Tasks"
       ],
-      "requires": "|JOMA - Jester|"
+      "requires": "|JOMA - Jester| OR |JOMA - Jester - Pie|"
     },
     {
       "name": "As Jester, Balance 2 Pies in your inventory at once",
@@ -2101,7 +2101,7 @@
         "JOMA - Jester Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Jester|"
+      "requires": "|JOMA - Jester| OR |JOMA - Jester - Taunt|"
     },
     {
       "name": "As Knight, Slash an Adversary 20 times",
@@ -2383,7 +2383,7 @@
         "JOMA",
         "JOMA - Guest Tasks"
       ],
-      "requires": "|JOMA - Guest|"
+      "requires": "|JOMA - Guest| OR |JOMA - Guest - Kick|"
     },
     {
       "name": "As Guest, Sweep an Adversary 5 times",
@@ -2392,7 +2392,7 @@
         "JOMA",
         "JOMA - Guest Tasks"
       ],
-      "requires": "|JOMA - Guest|"
+      "requires": "|JOMA - Guest| OR (|JOMA - Guest - Kick| AND |JOMA - Guest - Sweep|) OR (|JOMA - Guest - Dodgeroll| AND |JOMA - Guest - Strike| AND |JOMA - Guest - Sweep|)"
     },
     {
       "name": "As Guest, Dropkick an Adversary",
@@ -2401,7 +2401,7 @@
         "JOMA",
         "JOMA - Guest Tasks"
       ],
-      "requires": "|JOMA - Guest|"
+      "requires": "|JOMA - Guest| OR (|JOMA - Guest - Kick| AND |JOMA - Guest - Rush - Offensive|) OR (|JOMA - Guest - Dodgeroll| AND |JOMA - Guest - Strike| AND |JOMA - Guest - Rush - Offensive|)"
     },
     {
       "name": "As Guest, Save an Ally with Rush",
@@ -2410,7 +2410,7 @@
         "JOMA",
         "JOMA - Guest Tasks"
       ],
-      "requires": "|JOMA - Guest|"
+      "requires": "|JOMA - Guest| OR |JOMA - Guest - Rush - Supportive|"
     },
     {
       "name": "As Guest, Dodgeroll an Adversary's Attack",
@@ -2419,16 +2419,16 @@
         "JOMA",
         "JOMA - Guest Tasks"
       ],
-      "requires": "|JOMA - Guest|"
+      "requires": "|JOMA - Guest| OR |JOMA - Guest - Dodgeroll|"
     },
     {
-      "name": "As Guest, Whiff a Dropkick and die for it",
+      "name": "As Guest, Dodgeroll an attack that would have killed you",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Guest Tasks"
       ],
-      "requires": "|JOMA - Guest|"
+      "requires": "|JOMA - Guest| OR |JOMA - Guest - Dodgeroll|"
     },
     {
       "name": "As Guest, Strike an Adversary 3 times",
@@ -2437,16 +2437,16 @@
         "JOMA",
         "JOMA - Guest Tasks"
       ],
-      "requires": "|JOMA - Guest|"
+      "requires": "|JOMA - Guest| OR (|JOMA - Guest - Dodgeroll| AND |JOMA - Guest - Strike|)"
     },
     {
-      "name": "As Guest, Push an Adversary off an Edge 3 times",
+      "name": "As Guest, Strike an Adversary off an Edge 3 times",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Guest Tasks"
       ],
-      "requires": "|JOMA - Guest|"
+      "requires": "|JOMA - Guest| OR (|JOMA - Guest - Dodgeroll| AND |JOMA - Guest - Strike|)"
     },
     {
       "name": "As Guest, Land all three variants of Kick in rapid succession",
@@ -2455,7 +2455,7 @@
         "JOMA",
         "JOMA - Guest Tasks"
       ],
-      "requires": "|JOMA - Guest|"
+      "requires": "|JOMA - Guest| OR (|JOMA - Guest - Kick| AND |JOMA - Guest - Sweep| AND |JOMA - Guest - Dodgeroll| AND |JOMA - Guest - Strike|)"
     },
     {
       "name": "As Guest, Have -150 Stamina",
@@ -2465,7 +2465,7 @@
         "JOMA - Guest Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Guest|"
+      "requires": "|JOMA - Guest| OR (|JOMA - Guest - Dodgeroll| AND |JOMA - Guest - Strike| AND |JOMA - Guest - Rush - Offensive|)"
     },
     {
       "name": "As Sheriff, Land 20 Shots",
@@ -2474,7 +2474,7 @@
         "JOMA",
         "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sheriff|"
+      "requires": "|JOMA - Sheriff| OR (|JOMA - Sheriff - Fire| AND |JOMA - Sheriff - Reload|)"
     },
     {
       "name": "As Sheriff, Land 5 Wondershots",
@@ -2483,7 +2483,7 @@
         "JOMA",
         "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sheriff|"
+      "requires": "|JOMA - Sheriff| OR (|JOMA - Sheriff - Fire| AND |JOMA - Sheriff - Reload| AND |JOMA - Sheriff - Wondershot|)"
     },
     {
       "name": "As Sheriff, Don't miss a single shot from a full revolver",
@@ -2492,7 +2492,7 @@
         "JOMA",
         "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sheriff|"
+      "requires": "|JOMA - Sheriff| OR (|JOMA - Sheriff - Fire| AND |JOMA - Sheriff - Reload|)"
     },
     {
       "name": "As Sheriff, Lasso an Ally out of danger",
@@ -2501,7 +2501,7 @@
         "JOMA",
         "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sheriff|"
+      "requires": "|JOMA - Sheriff| OR |JOMA - Sheriff - Lasso - Ally|"
     },
     {
       "name": "As Sheriff, Lasso an Adversary 5 times",
@@ -2510,7 +2510,7 @@
         "JOMA",
         "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sheriff|"
+      "requires": "|JOMA - Sheriff| OR |JOMA - Sheriff - Lasso - Enemy|"
     },
     {
       "name": "As Sheriff, Lasso an Adversary then immediately shoot them",
@@ -2519,7 +2519,7 @@
         "JOMA",
         "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sheriff|"
+      "requires": "|JOMA - Sheriff| OR (|JOMA - Sheriff - Lasso - Enemy| AND |JOMA - Sheriff - Fire|)"
     },
     {
       "name": "As Sheriff, Land a Wondershot from a large distance",
@@ -2528,7 +2528,7 @@
         "JOMA",
         "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sheriff|"
+      "requires": "|JOMA - Sheriff| OR (|JOMA - Sheriff - Fire| AND |JOMA - Sheriff - Reload| AND |JOMA - Sheriff - Wondershot|)"
     },
     {
       "name": "As Sheriff, Lasso a teammate or Adversary up a ledge",
@@ -2537,16 +2537,16 @@
         "JOMA",
         "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sheriff|"
+      "requires": "|JOMA - Sheriff| OR |JOMA - Sheriff - Lasso - Enemy| OR |JOMA - Sheriff - Lasso - Ally|"
     },
     {
-      "name": "As Sheriff, Wondershot a Hunter",
+      "name": "As Sheriff, Have your Wondershot Revoked",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Sheriff Tasks"
       ],
-      "requires": "|JOMA - Sheriff|"
+      "requires": "|JOMA - Sheriff| OR |JOMA - Sheriff - Fire|"
     },
     {
       "name": "As Sheriff, Proc an Adversary's weakpoint with Wondershot",
@@ -2556,7 +2556,7 @@
         "JOMA - Sheriff Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Sheriff|"
+      "requires": "|JOMA - Sheriff| OR (|JOMA - Sheriff - Fire| AND |JOMA - Sheriff - Reload| AND |JOMA - Sheriff - Wondershot|)"
     },
     {
       "name": "As Shielder, Have your Guard broken",
@@ -2565,7 +2565,7 @@
         "JOMA",
         "JOMA - Shielder Tasks"
       ],
-      "requires": "|JOMA - Shielder|"
+      "requires": "|JOMA - Shielder| OR |JOMA - Shielder - Shield|"
     },
     {
       "name": "As Shielder, Parry an Adversary with Block 3 times",
@@ -2574,7 +2574,7 @@
         "JOMA",
         "JOMA - Shielder Tasks"
       ],
-      "requires": "|JOMA - Shielder|"
+      "requires": "|JOMA - Shielder| OR |JOMA - Shielder - Shield|"
     },
     {
       "name": "As Shielder, Charge into an Adversary 5 times",
@@ -2583,7 +2583,7 @@
         "JOMA",
         "JOMA - Shielder Tasks"
       ],
-      "requires": "|JOMA - Shielder|"
+      "requires": "|JOMA - Shielder| OR |JOMA - Shielder - Charge|"
     },
     {
       "name": "As Shielder, Bash an Adversary with Extricate 3 times",
@@ -2592,7 +2592,7 @@
         "JOMA",
         "JOMA - Shielder Tasks"
       ],
-      "requires": "|JOMA - Shielder|"
+      "requires": "|JOMA - Shielder| OR |JOMA - Shielder - Extricate|"
     },
     {
       "name": "As Shielder, Interchange with an Ally 5 times",
@@ -2601,7 +2601,7 @@
         "JOMA",
         "JOMA - Shielder Tasks"
       ],
-      "requires": "|JOMA - Shielder|"
+      "requires": "|JOMA - Shielder| OR |JOMA - Shielder - Extricate|"
     },
     {
       "name": "As Shielder, Have a Rallied Ally take damage 5 times",
@@ -2610,7 +2610,7 @@
         "JOMA",
         "JOMA - Shielder Tasks"
       ],
-      "requires": "|JOMA - Shielder|"
+      "requires": "|JOMA - Shielder| OR |JOMA - Shielder - Rally|"
     },
     {
       "name": "As Shielder, Block attacks for teammates 3 times",
@@ -2619,7 +2619,7 @@
         "JOMA",
         "JOMA - Shielder Tasks"
       ],
-      "requires": "|JOMA - Shielder|"
+      "requires": "|JOMA - Shielder| OR |JOMA - Shielder - Shield|"
     },
     {
       "name": "As Shielder, Land (roughly) a max damage Charge",
@@ -2628,7 +2628,7 @@
         "JOMA",
         "JOMA - Shielder Tasks"
       ],
-      "requires": "|JOMA - Shielder|"
+      "requires": "|JOMA - Shielder| OR |JOMA - Shielder - Charge|"
     },
     {
       "name": "As Shielder, Interchange with an Ally and Bash an Adversary with one Extricate",
@@ -2637,7 +2637,7 @@
         "JOMA",
         "JOMA - Shielder Tasks"
       ],
-      "requires": "|JOMA - Shielder|"
+      "requires": "|JOMA - Shielder| OR |JOMA - Shielder - Extricate|"
     },
     {
       "name": "As Shielder, Land a max Damage Bash (Must take 45 Damage while shielding)",
@@ -2647,7 +2647,7 @@
         "JOMA - Shielder Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Shielder|"
+      "requires": "|JOMA - Shielder| OR |JOMA - Shielder - Shield|"
     },
     {
       "name": "As Wrecker, Land a fully Overcharged Rocket Launcher on an Adversary",
@@ -2656,7 +2656,7 @@
         "JOMA",
         "JOMA - Wrecker Tasks"
       ],
-      "requires": "|JOMA - Wrecker|"
+      "requires": "|JOMA - Wrecker| OR |JOMA - Wrecker - Launcher|"
     },
     {
       "name": "As Wrecker, Explode an Adversary with a Grenade",
@@ -2665,7 +2665,7 @@
         "JOMA",
         "JOMA - Wrecker Tasks"
       ],
-      "requires": "|JOMA - Wrecker|"
+      "requires": "|JOMA - Wrecker| OR |JOMA - Wrecker - Grenade|"
     },
     {
       "name": "As Wrecker, Hit an Adversary with 6 Shotgun Shots",
@@ -2674,7 +2674,7 @@
         "JOMA",
         "JOMA - Wrecker Tasks"
       ],
-      "requires": "|JOMA - Wrecker|"
+      "requires": "|JOMA - Wrecker| OR |JOMA - Wrecker - Shotgun|"
     },
     {
       "name": "As Wrecker, Hit an Adversary with both Shotgun shots in one shotgun use",
@@ -2683,7 +2683,7 @@
         "JOMA",
         "JOMA - Wrecker Tasks"
       ],
-      "requires": "|JOMA - Wrecker|"
+      "requires": "|JOMA - Wrecker| OR |JOMA - Wrecker - Shotgun|"
     },
     {
       "name": "As Wrecker, Explode yourself and an Adversary with a Grenade",
@@ -2692,7 +2692,7 @@
         "JOMA",
         "JOMA - Wrecker Tasks"
       ],
-      "requires": "|JOMA - Wrecker|"
+      "requires": "|JOMA - Wrecker| OR |JOMA - Wrecker - Grenade|"
     },
     {
       "name": "As Wrecker, Hit an Adversary with a Rocket Launcher 3 times",
@@ -2701,7 +2701,7 @@
         "JOMA",
         "JOMA - Wrecker Tasks"
       ],
-      "requires": "|JOMA - Wrecker|"
+      "requires": "|JOMA - Wrecker| OR |JOMA - Wrecker - Launcher|"
     },
     {
       "name": "As Wrecker, Explode yourself with a Rocket Launcher",
@@ -2710,7 +2710,7 @@
         "JOMA",
         "JOMA - Wrecker Tasks"
       ],
-      "requires": "|JOMA - Wrecker|"
+      "requires": "|JOMA - Wrecker| OR |JOMA - Wrecker - Launcher|"
     },
     {
       "name": "As Wrecker, Land a Rocket Launcher from a large distance",
@@ -2719,7 +2719,7 @@
         "JOMA",
         "JOMA - Wrecker Tasks"
       ],
-      "requires": "|JOMA - Wrecker|"
+      "requires": "|JOMA - Wrecker| OR |JOMA - Wrecker - Launcher|"
     },
     {
       "name": "As Wrecker, Explode an Adversary with a Grenade from a large distance",
@@ -2728,17 +2728,17 @@
         "JOMA",
         "JOMA - Wrecker Tasks"
       ],
-      "requires": "|JOMA - Wrecker|"
+      "requires": "|JOMA - Wrecker| OR |JOMA - Wrecker - Grenade|"
     },
     {
-      "name": "As Wrecker, Receive the Silenced Debuff",
+      "name": "As Wrecker, Receive the Silenced Debuff while holding a Shotgun",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Wrecker Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Wrecker|"
+      "requires": "|JOMA - Wrecker| OR |JOMA - Wrecker - Shotgun|"
     },
     {
       "name": "As Maniac, Have Exhaustion Proc",
@@ -2747,7 +2747,7 @@
         "JOMA",
         "JOMA - Maniac Tasks"
       ],
-      "requires": "|JOMA - Maniac|"
+      "requires": "|JOMA - Maniac| OR |JOMA - Maniac - Swing|"
     },
     {
       "name": "As Maniac, Land a Slam while in Outrage",
@@ -2756,7 +2756,7 @@
         "JOMA",
         "JOMA - Maniac Tasks"
       ],
-      "requires": "|JOMA - Maniac|"
+      "requires": "|JOMA - Maniac| OR (|JOMA - Maniac - Swing| AND |JOMA - Maniac - Crash|"
     },
     {
       "name": "As Maniac, Land Slam 5 times",
@@ -2765,7 +2765,7 @@
         "JOMA",
         "JOMA - Maniac Tasks"
       ],
-      "requires": "|JOMA - Maniac|"
+      "requires": "|JOMA - Maniac| OR |JOMA - Maniac - Crash|"
     },
     {
       "name": "As Maniac, Land Swing 10 times",
@@ -2774,7 +2774,7 @@
         "JOMA",
         "JOMA - Maniac Tasks"
       ],
-      "requires": "|JOMA - Maniac|"
+      "requires": "|JOMA - Maniac| OR |JOMA - Maniac - Swing|"
     },
     {
       "name": "As Maniac, Have Outrage Proc",
@@ -2783,7 +2783,7 @@
         "JOMA",
         "JOMA - Maniac Tasks"
       ],
-      "requires": "|JOMA - Maniac|"
+      "requires": "|JOMA - Maniac| OR |JOMA - Maniac - Swing|"
     },
     {
       "name": "As Maniac, Land both hits of Shoulder Bash 5 times",
@@ -2792,7 +2792,7 @@
         "JOMA",
         "JOMA - Maniac Tasks"
       ],
-      "requires": "|JOMA - Maniac|"
+      "requires": "|JOMA - Maniac| OR |JOMA - Maniac - Shoulder Bash|"
     },
     {
       "name": "As Maniac, Give 2 Survivors Strength with Outrage proccing",
@@ -2801,7 +2801,7 @@
         "JOMA",
         "JOMA - Maniac Tasks"
       ],
-      "requires": "|JOMA - Maniac|"
+      "requires": "|JOMA - Maniac| OR |JOMA - Maniac - Swing|"
     },
     {
       "name": "As Maniac, Whiff Slam while in Outrage",
@@ -2810,7 +2810,7 @@
         "JOMA",
         "JOMA - Maniac Tasks"
       ],
-      "requires": "|JOMA - Maniac|"
+      "requires": "|JOMA - Maniac| OR (|JOMA - Maniac - Swing| AND |JOMA - Maniac - Crash|)"
     },
     {
       "name": "As Maniac, Parry an attack",
@@ -2819,7 +2819,7 @@
         "JOMA",
         "JOMA - Maniac Tasks"
       ],
-      "requires": "|JOMA - Maniac|"
+      "requires": "|JOMA - Maniac| OR |JOMA - Maniac - Swing|"
     },
     {
       "name": "As Maniac, Parry an attack while in outrage",
@@ -2828,7 +2828,7 @@
         "JOMA",
         "JOMA - Maniac Tasks"
       ],
-      "requires": "|JOMA - Maniac|"
+      "requires": "|JOMA - Maniac| OR |JOMA - Maniac - Swing|"
     },
     {
       "name": "As Sniper, Land both parts of Retreat 5 times",
@@ -2837,7 +2837,7 @@
         "JOMA",
         "JOMA - Sniper Tasks"
       ],
-      "requires": "|JOMA - Sniper|"
+      "requires": "|JOMA - Sniper| OR |JOMA - Sniper - Retreat|"
     },
     {
       "name": "As Sniper, Land 10 long range shots",
@@ -2846,7 +2846,7 @@
         "JOMA",
         "JOMA - Sniper Tasks"
       ],
-      "requires": "|JOMA - Sniper|"
+      "requires": "|JOMA - Sniper| OR |JOMA - Sniper - Fire|"
     },
     {
       "name": "As Sniper, Land 3 Headshots",
@@ -2855,16 +2855,16 @@
         "JOMA",
         "JOMA - Sniper Tasks"
       ],
-      "requires": "|JOMA - Sniper|"
+      "requires": "|JOMA - Sniper| OR |JOMA - Sniper - Fire|"
     },
     {
-      "name": "As Sniper, Slow 5 Adversaries with a Smoke Bomb",
+      "name": "As Sniper, Slow 5 Adversaries with Teargas",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Sniper Tasks"
       ],
-      "requires": "|JOMA - Sniper|"
+      "requires": "|JOMA - Sniper| OR |JOMA - Sniper - Teargas|"
     },
     {
       "name": "As Sniper, Hit two different Adversaries with one Retreat usage",
@@ -2873,7 +2873,7 @@
         "JOMA",
         "JOMA - Sniper Tasks"
       ],
-      "requires": "|JOMA - Sniper|"
+      "requires": "|JOMA - Sniper| OR |JOMA - Sniper - Teargas|"
     },
     {
       "name": "As Sniper, Share the Adversary's position to 5 Allies",
@@ -2882,7 +2882,7 @@
         "JOMA",
         "JOMA - Sniper Tasks"
       ],
-      "requires": "|JOMA - Sniper|"
+      "requires": "|JOMA - Sniper| OR |JOMA - Sniper - Overwatch|"
     },
     {
       "name": "As Sniper, Quickscope an Adversary",
@@ -2891,7 +2891,7 @@
         "JOMA",
         "JOMA - Sniper Tasks"
       ],
-      "requires": "|JOMA - Sniper|"
+      "requires": "|JOMA - Sniper| OR |JOMA - Sniper - Fire|"
     },
     {
       "name": "As Sniper, Headshot an Adversary without steadying your aim or zooming in",
@@ -2900,7 +2900,7 @@
         "JOMA",
         "JOMA - Sniper Tasks"
       ],
-      "requires": "|JOMA - Sniper|"
+      "requires": "|JOMA - Sniper| OR |JOMA - Sniper - Fire|"
     },
     {
       "name": "As Sniper, Snipe an Adversary from across the map",
@@ -2909,7 +2909,7 @@
         "JOMA",
         "JOMA - Sniper Tasks"
       ],
-      "requires": "|JOMA - Sniper|"
+      "requires": "|JOMA - Sniper| OR |JOMA - Sniper - Fire|"
     },
     {
       "name": "As Sniper, Shoot an Adversary in Teargas",
@@ -2918,7 +2918,7 @@
         "JOMA",
         "JOMA - Sniper Tasks"
       ],
-      "requires": "|JOMA - Sniper|"
+      "requires": "|JOMA - Sniper| OR (|JOMA - Sniper - Teargas| AND |JOMA - Sniper - Teargas|)"
     },
     {
       "name": "As Assistant, Land 20 Shots on Salvo Mode",
@@ -2927,7 +2927,7 @@
         "JOMA",
         "JOMA - Assistant Tasks"
       ],
-      "requires": "|JOMA - Assistant|"
+      "requires": "|JOMA - Assistant| OR (|JOMA - Assistant - Salvo| AND |JOMA - Assistant - Recharge|)"
     },
     {
       "name": "As Assistant, Heal 4 Allies with one Shot",
@@ -2936,7 +2936,7 @@
         "JOMA",
         "JOMA - Assistant Tasks"
       ],
-      "requires": "|JOMA - Assistant|"
+      "requires": "|JOMA - Assistant| OR |JOMA - Assistant - Recover|"
     },
     {
       "name": "As Assistant, Hit an Adversary with Piston 5 times",
@@ -2945,7 +2945,7 @@
         "JOMA",
         "JOMA - Assistant Tasks"
       ],
-      "requires": "|JOMA - Assistant|"
+      "requires": "|JOMA - Assistant| OR (|JOMA - Assistant - Piston| AND |JOMA - Assistant - Recharge|)"
     },
     {
       "name": "As Assistant, Heal a Survivor to full HP",
@@ -2954,7 +2954,7 @@
         "JOMA",
         "JOMA - Assistant Tasks"
       ],
-      "requires": "|JOMA - Assistant|"
+      "requires": "|JOMA - Assistant| OR (|JOMA - Assistant - Recover| AND |JOMA - Assistant - Recharge|)"
     },
     {
       "name": "As Assistant, Deal 150 Total damage with Salvo mode",
@@ -2963,16 +2963,16 @@
         "JOMA",
         "JOMA - Assistant Tasks"
       ],
-      "requires": "|JOMA - Assistant|"
+      "requires": "|JOMA - Assistant| OR (|JOMA - Assistant - Salvo| AND |JOMA - Assistant - Recharge|)"
     },
     {
-      "name": "As Assistant, Shoot an Adversary from a large distance with Salvo mode",
+      "name": "As Assistant, Land 2 Consecutive Pistons",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Assistant Tasks"
       ],
-      "requires": "|JOMA - Assistant|"
+      "requires": "|JOMA - Assistant| OR |JOMA - Assistant - Piston|"
     },
     {
       "name": "As Assistant, Proc an Adversary's Weakpoint with Piston",
@@ -2981,16 +2981,16 @@
         "JOMA",
         "JOMA - Assistant Tasks"
       ],
-      "requires": "|JOMA - Assistant|"
+      "requires": "|JOMA - Assistant| OR |JOMA - Assistant - Piston|"
     },
     {
-      "name": "As Assistant, Recharge to 100% 3 times",
+      "name": "As Assistant, Interrupt an Adversary's move with Piston",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Assistant Tasks"
       ],
-      "requires": "|JOMA - Assistant|"
+      "requires": "|JOMA - Assistant| OR |JOMA - Assistant - Piston|"
     },
     {
       "name": "As Assistant, Push an Adversary off an Edge with Piston",
@@ -3000,7 +3000,7 @@
         "JOMA - Assistant Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Assistant|"
+      "requires": "|JOMA - Assistant| OR |JOMA - Assistant - Piston|"
     },
     {
       "name": "As Doctor, Wound an Adversary 5 times",
@@ -3009,7 +3009,7 @@
         "JOMA",
         "JOMA - Doctor Tasks"
       ],
-      "requires": "|JOMA - Doctor|"
+      "requires": "|JOMA - Doctor| OR |JOMA - Doctor - Wound|"
     },
     {
       "name": "As Doctor, Wound an Adversary 10 times",
@@ -3018,7 +3018,7 @@
         "JOMA",
         "JOMA - Doctor Tasks"
       ],
-      "requires": "|JOMA - Doctor|"
+      "requires": "|JOMA - Doctor| OR |JOMA - Doctor - Wound|"
     },
     {
       "name": "As Doctor, Inject an Ally 5 times",
@@ -3027,7 +3027,7 @@
         "JOMA",
         "JOMA - Doctor Tasks"
       ],
-      "requires": "|JOMA - Doctor|"
+      "requires": "|JOMA - Doctor| OR |JOMA - Doctor - Inject|"
     },
     {
       "name": "As Doctor, Use a Medkit on an Ally 3 times",
@@ -3036,7 +3036,7 @@
         "JOMA",
         "JOMA - Doctor Tasks"
       ],
-      "requires": "|JOMA - Doctor|"
+      "requires": "|JOMA - Doctor| OR |JOMA - Doctor - Medkit|"
     },
     {
       "name": "As Doctor, Use a Medkit on yourself 3 times",
@@ -3045,7 +3045,7 @@
         "JOMA",
         "JOMA - Doctor Tasks"
       ],
-      "requires": "|JOMA - Doctor|"
+      "requires": "|JOMA - Doctor| OR |JOMA - Doctor - Medkit|"
     },
     {
       "name": "As Doctor, Proc an Adversary's Weakpoint with Wound",
@@ -3054,7 +3054,7 @@
         "JOMA",
         "JOMA - Doctor Tasks"
       ],
-      "requires": "|JOMA - Doctor|"
+      "requires": "|JOMA - Doctor| OR |JOMA - Doctor - Wound|"
     },
     {
       "name": "As Doctor, Heal an Ally to full HP",
@@ -3063,7 +3063,7 @@
         "JOMA",
         "JOMA - Doctor Tasks"
       ],
-      "requires": "|JOMA - Doctor|"
+      "requires": "|JOMA - Doctor| OR |JOMA - Doctor - Inject| OR |JOMA - Doctor - Medkit|"
     },
     {
       "name": "As Doctor, Hit two Adversaries with one Wound use",
@@ -3072,16 +3072,16 @@
         "JOMA",
         "JOMA - Doctor Tasks"
       ],
-      "requires": "|JOMA - Doctor|"
+      "requires": "|JOMA - Doctor| OR |JOMA - Doctor - Wound|"
     },
     {
-      "name": "As Doctor, Sustain damage while holding a Medkit",
+      "name": "As Doctor, Inject an Ally you just Medkitted",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Doctor Tasks"
       ],
-      "requires": "|JOMA - Doctor|"
+      "requires": "|JOMA - Doctor| OR (|JOMA - Doctor - Inject| AND |JOMA - Doctor - Medkit|)"
     },
     {
       "name": "As Doctor, Heal yourself to full with Medkit",
@@ -3091,7 +3091,7 @@
         "JOMA - Doctor Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Doctor|"
+      "requires": "|JOMA - Doctor| OR |JOMA - Doctor - Medkit|"
     },
     {
       "name": "As Hemomancer, Gain 110 Max HP",
@@ -3100,7 +3100,7 @@
         "JOMA",
         "JOMA - Hemomancer Tasks"
       ],
-      "requires": "|JOMA - Hemomancer|"
+      "requires": "|JOMA - Hemomancer| OR |JOMA - Hemomancer - Drain|"
     },
     {
       "name": "As Hemomancer, Hit two different Adversaries with Piercer",
@@ -3109,7 +3109,7 @@
         "JOMA",
         "JOMA - Hemomancer Tasks"
       ],
-      "requires": "|JOMA - Hemomancer|"
+      "requires": "|JOMA - Hemomancer| OR |JOMA - Hemomancer - Piercer|"
     },
     {
       "name": "As Hemomancer, Fully upgrade a Golem twice",
@@ -3118,7 +3118,7 @@
         "JOMA",
         "JOMA - Hemomancer Tasks"
       ],
-      "requires": "|JOMA - Hemomancer|"
+      "requires": "|JOMA - Hemomancer| OR |JOMA - Hemomancer - Construct|"
     },
     {
       "name": "As Hemomancer, Drain an Adversary for 10 seconds",
@@ -3127,7 +3127,7 @@
         "JOMA",
         "JOMA - Hemomancer Tasks"
       ],
-      "requires": "|JOMA - Hemomancer|"
+      "requires": "|JOMA - Hemomancer| OR |JOMA - Hemomancer - Drain|"
     },
     {
       "name": "As Hemomancer, Heal an Ally to full with Transfusion",
@@ -3136,7 +3136,7 @@
         "JOMA",
         "JOMA - Hemomancer Tasks"
       ],
-      "requires": "|JOMA - Hemomancer|"
+      "requires": "|JOMA - Hemomancer| OR |JOMA - Hemomancer - Transfusion|"
     },
     {
       "name": "As Hemomancer, Transfuse an Adversary for 10 seconds",
@@ -3145,7 +3145,7 @@
         "JOMA",
         "JOMA - Hemomancer Tasks"
       ],
-      "requires": "|JOMA - Hemomancer|"
+      "requires": "|JOMA - Hemomancer| OR |JOMA - Hemomancer - Transfusion|"
     },
     {
       "name": "As Hemomancer, Hit an Adversary with a Golem's Cast 3 times",
@@ -3154,7 +3154,7 @@
         "JOMA",
         "JOMA - Hemomancer Tasks"
       ],
-      "requires": "|JOMA - Hemomancer|"
+      "requires": "|JOMA - Hemomancer| OR (|JOMA - Hemomancer - Construct| AND |JOMA - Hemomancer - Cast|)"
     },
     {
       "name": "As Hemomancer, Have your Golem killed twice",
@@ -3163,7 +3163,7 @@
         "JOMA",
         "JOMA - Hemomancer Tasks"
       ],
-      "requires": "|JOMA - Hemomancer|"
+      "requires": "|JOMA - Hemomancer| OR |JOMA - Hemomancer - Construct|"
     },
     {
       "name": "As Hemomancer, Hit Piercer 5 times",
@@ -3172,7 +3172,7 @@
         "JOMA",
         "JOMA - Hemomancer Tasks"
       ],
-      "requires": "|JOMA - Hemomancer|"
+      "requires": "|JOMA - Hemomancer| OR |JOMA - Hemomancer - Piercer|"
     },
     {
       "name": "As Hemomancer, Land all three Daggers with one Piercer use",
@@ -3182,7 +3182,7 @@
         "JOMA - Hemomancer Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Hemomancer|"
+      "requires": "|JOMA - Hemomancer| OR |JOMA - Hemomancer - Piercer|"
     },
     {
       "name": "As Poltergeist, Force Punch an Adversary 10 times",
