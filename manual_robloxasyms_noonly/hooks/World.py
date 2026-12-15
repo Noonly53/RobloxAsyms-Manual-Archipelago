@@ -107,6 +107,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
         for location in location_table:
             if any(character in location["name"] for character in removed_characters) and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
+
     
     for region in multiworld.regions:
         if region.player == player:

@@ -57,11 +57,13 @@
                             "Currently supports - Forsaken, Outcome Memories, JOMA",
                             "Off - Survivor moves will not be included in generation",
                             "On - Survivors will be replaced with their individual moves and logic will go by what moves you have",
-                            "Both - Both Survivors and their moves will be included in generation as seperate necessary items" ],
+                            "Both - Both Survivors and their moves will be included in generation as seperate necessary items for each check",
+                            "Both, Connected - Both Survivors and their moves will be included; must have the survivor to use the moves" ],
             "values": {
                 "Off":0,
                 "On":1,
-                "Both":2
+                "Both":2,
+                "Both, Connected":3
             },
             "default": 0,
             "group": "Global Options"

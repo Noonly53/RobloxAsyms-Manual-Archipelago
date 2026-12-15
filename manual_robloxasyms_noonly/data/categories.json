@@ -5,7 +5,10 @@
     "Forsaken": {
         "hidden": true
     },
-    "Last Task": {
+    "Final Task": {
+        "hidden": true
+    },
+    "JOMA": {
         "hidden": true
     }
 }
