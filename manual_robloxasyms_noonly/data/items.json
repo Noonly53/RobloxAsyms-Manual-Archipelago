@@ -1461,6 +1461,27 @@
       "progression": true
     },
     {
+      "name": "Trap - Use a Move or Item Immediately",
+      "category": [
+        "Traps"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trap - Reset Trap",
+      "category": [
+        "Traps"
+      ],
+      "trap": true
+    },
+    {
+      "name": "Trap - No Sprinting for 5 seconds",
+      "category": [
+        "Traps"
+      ],
+      "trap": true
+    },
+    {
       "name": "Forsaken - Noob Skin - Milestones",
       "category": [
         "All Skins",
