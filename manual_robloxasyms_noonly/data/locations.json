@@ -1922,6 +1922,15 @@
       "requires": "|Forsaken - Azure|"
     },
     {
+      "name": "Glasshouses Gen - 1",
+      "region": "Killer Tasks",
+      "category": [
+        "Forsaken",
+        "Forsaken - Glass Houses"
+      ],
+      "requires": "|Forsaken - Azure|"
+    },
+    {
       "name": "As Noob, Push an Adversary off an edge 5 times",
       "region": "Survivor Tasks",
       "category": [

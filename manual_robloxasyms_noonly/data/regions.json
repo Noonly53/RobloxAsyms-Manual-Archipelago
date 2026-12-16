@@ -2,12 +2,11 @@
   "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
   "Survivor Tasks": {
     "starting": true,
-    "connects_to": [],
+    "connects_to": ["Killer Tasks"],
     "requires": "|@All Survivors:1|"
   },
   "Killer Tasks": {
-    "starting": true,
     "connects_to": [],
-    "requires": "|@All Survivors:1| AND |@All Killers:1|"
+    "requires": "|@All Killers:1|"
   }
 }
