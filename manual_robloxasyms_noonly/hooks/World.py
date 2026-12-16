@@ -102,6 +102,17 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
             if any(character in location["requires"] for character in get_option_value(multiworld, player, "removed_characters")) and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
 
+        # Gensanity Amount Editing
+        if get_option_value(multiworld, player, "gensanity"):
+            genAmount = get_option_value(multiworld, player, "gensanity_amount")
+        
+        for location in location_table:
+            if "Forsaken Gens" not in location.get("category", []):
+                continue
+            match = re.search(r"Gen (\d+)$", location["name"])
+            if match and int(match.group(1)) > genAmount:
+                locationNamesToRemove.append(location["name"])
+
     logging.info(f"Locations Removed: {locationNamesToRemove}")
     
     for region in multiworld.regions:
