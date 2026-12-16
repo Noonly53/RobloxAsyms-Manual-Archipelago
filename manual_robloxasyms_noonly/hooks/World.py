@@ -122,12 +122,13 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
             genAmount = get_option_value(multiworld, player, "gensanity_amount")
 
         # Remove any Gensanity locatiosn that are above the option value
-        for location in location_table:
-            if "Forsaken Gens" not in location.get("category", []):
-                continue
-            match = re.search(r"Gen (\d+)$", location["name"])
-            if match and int(match.group(1)) > genAmount:
-                locationNamesToRemove.append(location["name"])
+        if get_option_value(multiworld, player, "gensanity"):
+            for location in location_table:
+                if "Forsaken Gens" not in location.get("category", []):
+                    continue
+                match = re.search(r"Gen (\d+)$", location["name"])
+                if match and int(match.group(1)) > genAmount:
+                    locationNamesToRemove.append(location["name"])
 
     logging.info(f"Locations Removed: {locationNamesToRemove}")
     

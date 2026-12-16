@@ -7,7 +7,10 @@
     },
     "Forsaken Gens": {
         "hidden": true,
-        "yaml_option": ["gensanity"]
+        "yaml_option": ["gensanity"],
+        "show_if_option": [
+            "gensanity"
+        ]
     },
     "Final Task": {
         "hidden": true
@@ -16,6 +19,9 @@
         "hidden": true
     },
     "Survivors": {
+        "hidden": true
+    },
+    "99STS": {
         "hidden": true
     },
     "Forsaken Survivors": {
@@ -56,6 +62,26 @@
     "JOMA Adversary Skins": {
         "show_if_option": [
             "playing_joma"
+        ]
+    },
+    "99STS Survivors": {
+        "show_if_option": [
+            "playing_99sts"
+        ]
+    },
+    "99STS Killers": {
+        "show_if_option": [
+            "playing_99sts"
+        ]
+    },
+    "99STS Animations": {
+        "show_if_option": [
+            "playing 99sts"
+        ]
+    },
+    "99STS Killer Skins": {
+        "show_if_option": [
+            "playing_99sts"
         ]
     }
 }

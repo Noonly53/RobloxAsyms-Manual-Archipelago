@@ -98,7 +98,8 @@
             "range_start": 1,
             "default": 3,
             "range_end": 10,
-            "description": "How many Generators per map should count as Checks"
+            "description": "How many Generators per map should count as Checks",
+            "group": "Forsaken"
         },
         "playing_joma":{
             "type": "Toggle",
@@ -112,7 +113,7 @@
             "default": false,
             "display_name": "Playing 99 Seconds to Survive",
             "description": "Includes 99 Seconds to Survive in Generation, must be on for any following Options in this category.",
-            "group": "Forsaken"
+            "group": "99STS"
         }
     }
 }
