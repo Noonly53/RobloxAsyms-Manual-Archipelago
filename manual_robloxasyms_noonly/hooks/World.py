@@ -156,8 +156,6 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
             removed_items.append(item_config.pop(item["name"], None))
             
     item_config["Wintoken"] = world.options.wintoken_amount.value + 5
-
-    logging.info(removed_items)
     
     return item_config
 
@@ -221,7 +219,6 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
                     location["requires"] = location["requires"].replace("OR", "AND")
                     location["requires"] = location["requires"].replace("(", "")
                     location["requires"] = location["requires"].replace(")", "")
-                    logging.info(location["requires"])
 
     return item_pool
 
