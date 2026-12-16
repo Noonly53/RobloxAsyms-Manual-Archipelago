@@ -13,5 +13,45 @@
     },
     "Survivors": {
         "hidden": true
+    },
+    "Forsaken Survivors": {
+        "show_if_option": [
+            "playing_forsaken"
+        ]
+    },
+    "Forsaken Killers": {
+        "show_if_option": [
+            "playing_forsaken"
+        ]
+    },
+    "Forsaken Survivor Skins": {
+        "show_if_option": [
+            "playing_forsaken"
+        ]
+    },
+    "Forsaken Killer Skins": {
+        "show_if_option": [
+            "playing_forsaken"
+        ]
+    },
+    "JOMA Survivors": {
+        "show_if_option": [
+            "playing_joma"
+        ]
+    },
+    "JOMA Adversaries": {
+        "show_if_option": [
+            "playing_joma"
+        ]
+    },
+    "JOMA Survivor Skins": {
+        "show_if_option": [
+            "playing_joma"
+        ]
+    },
+    "JOMA Adversary Skins": {
+        "show_if_option": [
+            "playing_joma"
+        ]
     }
 }

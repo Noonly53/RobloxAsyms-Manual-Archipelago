@@ -587,3 +587,27 @@ def add_client_to_launcher() -> None:
         components.append(Component("Manual Discord Server", "ManualDiscord", func=lambda: webbrowser.open("https://discord.gg/hm4rQnTzQ5"), icon="discord", component_type=Type.ADJUSTER))
 
 add_client_to_launcher()
+
+def launch_robloxasym_client(*args):
+    import CommonClient
+    from .ManualClient import launch_dedicated
+
+    if CommonClient.gui_enabled:
+        launch_subprocess(launch_dedicated, name="Roblox Asym Client")
+    else:
+        launch_dedicated()
+
+def add_robloxasym_client_to_launcher() -> None:
+    if any(c.display_name == "Roblox Asym Client" for c in components):
+        return
+    icon_paths["robloxasym"] = f"ap:{__name__}/icons/robloxasym.png"
+    try:
+        component = Component("Roblox Asym Client", func=launch_robloxasym_client, icon="robloxasym",
+                              component_type=Type.CLIENT, game_name=game_name,
+                              description="Manual client for Roblox Asyms. Exists for Slight QOL Improvments")
+    except TypeError:  # older Archipelago without description/game_name
+        component = Component("Roblox Asym Client", func=launch_robloxasym_client, icon="robloxasym",
+                              component_type=Type.CLIENT)
+    components.append(component)
+
+add_robloxasym_client_to_launcher()

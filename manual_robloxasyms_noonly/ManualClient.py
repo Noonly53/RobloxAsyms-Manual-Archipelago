@@ -12,6 +12,11 @@ from enum import IntEnum
 import requests
 from worlds import AutoWorldRegister, network_data_package
 from worlds.LauncherComponents import icon_paths
+
+# Set by launch_dedicated() when opened from the "Roblox Asym Client" launcher entry
+CLIENT_TITLE = "Archipelago Manual Client"
+CLIENT_ICON: Optional[str] = None
+DEFAULT_GAME: Optional[str] = None
 import json
 import traceback
 
@@ -120,6 +125,7 @@ class ManualContext(SuperContext):
     item_table = {}
     region_table = {}
     category_table = {}
+    slot_data: dict = {}
 
     tracker_reachable_locations = []
     tracker_reachable_events = []
@@ -251,6 +257,7 @@ class ManualContext(SuperContext):
         if cmd in {"Connected", "DataPackage"}:
             if cmd == "Connected":
                 Utils.persistent_store("client", "last_manual_game", self.game)
+                self.slot_data = args.get("slot_data") or {}
                 if args.get("slot_data"):
                     goal = args["slot_data"].get("goal")
                     if goal and goal < len(self.victory_names):
@@ -282,6 +289,26 @@ class ManualContext(SuperContext):
         self.tracker_reachable_events = events
         if events:
             self.ui.request_update_tracker_and_locations_table(update_highlights=True)
+
+    def is_category_shown(self, category_name: str) -> bool:
+        """False if the category is hidden, or if the options listed in its
+        "yaml_option" / "show_if_option" are not set that way in this slot."""
+        category = self.category_table.get(category_name) or getattr(AutoWorldRegister.world_types[self.game], "category_table", {}).get(category_name, {})
+        if category.get("hidden", False):
+            return False
+        if not self.slot_data:
+            return True  # not connected yet, can't tell
+        from .Helpers import format_to_valid_identifier
+        for option_name in category.get("yaml_option", []) + category.get("show_if_option", []):
+            required = not option_name.startswith("!")
+            option_name = format_to_valid_identifier(option_name.lstrip("!"))
+            if option_name not in self.slot_data:
+                continue  # option not in slot data, leave the category visible
+            value = self.slot_data[option_name]
+            enabled = value > 0 if isinstance(value, (int, float)) else bool(value)
+            if enabled != required:
+                return False
+        return True
 
     def is_event_visible(self, event_name, category_name):
         if event_name not in self.visible_events:
@@ -392,7 +419,13 @@ class ManualContext(SuperContext):
             background_color = ColorProperty()
 
         class ManualManager(ui):
-            base_title = "Archipelago Manual Client"
+            base_title = CLIENT_TITLE
+
+            def build(self):
+                if CLIENT_ICON:
+                    self.icon = CLIENT_ICON
+                return super().build()
+
             listed_items = {"(No Category)": []}
             item_categories = ["(No Category)"]
             listed_locations = {"(No Category)": []}
@@ -650,8 +683,7 @@ class ManualContext(SuperContext):
                 for item in self.ctx.item_table.values() or AutoWorldRegister.world_types[self.ctx.game].item_name_to_item.values():
                     if "category" in item and len(item["category"]) > 0:
                         for category in item["category"]:
-                            category_settings = self.ctx.category_table.get(category) or getattr(AutoWorldRegister.world_types[self.ctx.game], "category_table", {}).get(category, {})
-                            if "hidden" in category_settings and category_settings["hidden"]:
+                            if not self.ctx.is_category_shown(category):
                                 continue
                             if category not in self.item_categories:
                                 self.item_categories.append(category)
@@ -661,8 +693,7 @@ class ManualContext(SuperContext):
 
                 for event, categories in self.ctx.visible_events.items():
                     for category in categories:
-                        category_settings = self.ctx.category_table.get(category) or getattr(AutoWorldRegister.world_types[self.ctx.game], "category_table", {}).get(category, {})
-                        if "hidden" in category_settings and category_settings["hidden"]:
+                        if not self.ctx.is_category_shown(category):
                             continue
                         if category not in self.item_categories:
                             self.item_categories.append(category)
@@ -1179,7 +1210,7 @@ async def main(args):
     config_file = {}
     if args.apmanual_file:
         config_file = read_apmanual_file(args.apmanual_file)
-    ctx = ManualContext(args.connect, args.password, config_file.get("game"), config_file.get("player_name"))
+    ctx = ManualContext(args.connect, args.password, config_file.get("game") or DEFAULT_GAME, config_file.get("player_name"))
     ctx.server_task = asyncio.create_task(server_loop(ctx), name="server loop")
 
     ctx.item_table = config_file.get("items", {})
@@ -1210,8 +1241,9 @@ def launch() -> None:
                         help='Path to an APMANUAL file')
 
     args = sys.argv[1:]
-    if "Manual Client" in args:
-        args.remove("Manual Client")
+    for component_name in ("Manual Client", "Roblox Asym Client"):
+        if component_name in args:
+            args.remove(component_name)
     args, rest = parser.parse_known_args(args=args)
     colorama.init()
     asyncio.run(main(args))
@@ -1222,6 +1254,26 @@ def launch() -> None:
         icon_url = "https://manualforarchipelago.github.io/ManualBuilder/images/ap-manual-discord-logo-square-96x96.png"
         with open(icon_paths["manual"], 'wb') as f:
             f.write(requests.get(icon_url).content)
+
+def launch_dedicated() -> None:
+    """Same client, but titled, iconed and pre-set for this game."""
+    global CLIENT_TITLE, CLIENT_ICON, DEFAULT_GAME
+    import pkgutil
+    from .Game import game_name
+    CLIENT_TITLE = "Roblox Asym Client"
+    DEFAULT_GAME = game_name
+    try:
+        # The window icon needs a real file, so copy it out of the apworld once
+        icon_file = Utils.user_path("data", "robloxasym.png")
+        if not os.path.exists(icon_file):
+            data = pkgutil.get_data(__package__, "icons/robloxasym.png")
+            if data:
+                with open(icon_file, "wb") as f:
+                    f.write(data)
+        CLIENT_ICON = icon_file
+    except Exception:
+        CLIENT_ICON = None
+    launch()
 
 if __name__ == '__main__':
     launch()
