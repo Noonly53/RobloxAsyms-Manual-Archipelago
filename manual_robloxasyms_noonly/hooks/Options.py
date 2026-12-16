@@ -53,7 +53,8 @@ class RemovedCharacters(OptionSet):
         "Forsaken - Noli",
         "Forsaken - Nosferatu",
         "Forsaken - Guest 666",
-        "Forsaken - Azure"
+        "Forsaken - Azure",
+        "JOMA - Flarereaver"
     ])
 
 # This is called before any manual options are defined, in case you want to define your own with a clean slate or let Manual define over them

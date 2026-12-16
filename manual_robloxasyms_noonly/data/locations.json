@@ -2826,7 +2826,8 @@
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Maniac Tasks"
+        "JOMA - Maniac Tasks",
+        "Final Task"
       ],
       "requires": "|JOMA - Maniac| OR |JOMA - Maniac - Swing|"
     },
@@ -2916,7 +2917,8 @@
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Sniper Tasks"
+        "JOMA - Sniper Tasks",
+        "Final Task"
       ],
       "requires": "|JOMA - Sniper| OR (|JOMA - Sniper - Teargas| AND |JOMA - Sniper - Teargas|)"
     },
@@ -3361,7 +3363,8 @@
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
-        "JOMA - Vocalist Tasks"
+        "JOMA - Vocalist Tasks",
+        "Final Task"
       ],
       "requires": "|JOMA - Vocalist| OR (|JOMA - Vocalist - Play| AND |JOMA - Vocalist - Speaker|)"
     },
@@ -3451,7 +3454,8 @@
       "region": "Killer Tasks",
       "category": [
         "JOMA",
-        "JOMA - Spotter Tasks"
+        "JOMA - Spotter Tasks",
+        "Final Task"
       ],
       "requires": "|JOMA - Spotter|"
     },
@@ -3905,7 +3909,8 @@
       "region": "Killer Tasks",
       "category": [
         "JOMA",
-        "JOMA - Chronos Tasks"
+        "JOMA - Chronos Tasks",
+        "Final Task"
       ],
       "requires": "|JOMA - Chronos|"
     },
@@ -4359,7 +4364,8 @@
       "region": "Killer Tasks",
       "category": [
         "JOMA",
-        "JOMA - Apprentice Tasks"
+        "JOMA - Apprentice Tasks",
+        "Final Task"
       ],
       "requires": "|JOMA - Apprentice|"
     },
