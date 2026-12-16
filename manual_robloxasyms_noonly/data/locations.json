@@ -1922,13 +1922,1904 @@
       "requires": "|Forsaken - Azure|"
     },
     {
-      "name": "Glasshouses Gen - 1",
-      "region": "Killer Tasks",
+      "name": "Brandonworks - Gen 1",
+      "region": "Gensanity",
       "category": [
         "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Brandonworks"
+      ],
+      "requires": "|Forsaken - Brandonworks|"
+    },
+    {
+      "name": "Brandonworks - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Brandonworks"
+      ],
+      "requires": "|Forsaken - Brandonworks|"
+    },
+    {
+      "name": "Brandonworks - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Brandonworks"
+      ],
+      "requires": "|Forsaken - Brandonworks|"
+    },
+    {
+      "name": "Brandonworks - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Brandonworks"
+      ],
+      "requires": "|Forsaken - Brandonworks|"
+    },
+    {
+      "name": "Brandonworks - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Brandonworks"
+      ],
+      "requires": "|Forsaken - Brandonworks|"
+    },
+    {
+      "name": "Brandonworks - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Brandonworks"
+      ],
+      "requires": "|Forsaken - Brandonworks|"
+    },
+    {
+      "name": "Brandonworks - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Brandonworks"
+      ],
+      "requires": "|Forsaken - Brandonworks|"
+    },
+    {
+      "name": "Brandonworks - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Brandonworks"
+      ],
+      "requires": "|Forsaken - Brandonworks|"
+    },
+    {
+      "name": "Brandonworks - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Brandonworks"
+      ],
+      "requires": "|Forsaken - Brandonworks|"
+    },
+    {
+      "name": "Brandonworks - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Brandonworks"
+      ],
+      "requires": "|Forsaken - Brandonworks|"
+    },
+    {
+      "name": "Glass Houses - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
         "Forsaken - Glass Houses"
       ],
-      "requires": "|Forsaken - Azure|"
+      "requires": "|Forsaken - Glass Houses|"
+    },
+    {
+      "name": "Glass Houses - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Glass Houses"
+      ],
+      "requires": "|Forsaken - Glass Houses|"
+    },
+    {
+      "name": "Glass Houses - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Glass Houses"
+      ],
+      "requires": "|Forsaken - Glass Houses|"
+    },
+    {
+      "name": "Glass Houses - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Glass Houses"
+      ],
+      "requires": "|Forsaken - Glass Houses|"
+    },
+    {
+      "name": "Glass Houses - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Glass Houses"
+      ],
+      "requires": "|Forsaken - Glass Houses|"
+    },
+    {
+      "name": "Glass Houses - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Glass Houses"
+      ],
+      "requires": "|Forsaken - Glass Houses|"
+    },
+    {
+      "name": "Glass Houses - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Glass Houses"
+      ],
+      "requires": "|Forsaken - Glass Houses|"
+    },
+    {
+      "name": "Glass Houses - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Glass Houses"
+      ],
+      "requires": "|Forsaken - Glass Houses|"
+    },
+    {
+      "name": "Glass Houses - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Glass Houses"
+      ],
+      "requires": "|Forsaken - Glass Houses|"
+    },
+    {
+      "name": "Glass Houses - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Glass Houses"
+      ],
+      "requires": "|Forsaken - Glass Houses|"
+    },
+    {
+      "name": "Yorick's Resting Place - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Yorick's Resting Place"
+      ],
+      "requires": "|Forsaken - Yorick's Resting Place|"
+    },
+    {
+      "name": "Yorick's Resting Place - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Yorick's Resting Place"
+      ],
+      "requires": "|Forsaken - Yorick's Resting Place|"
+    },
+    {
+      "name": "Yorick's Resting Place - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Yorick's Resting Place"
+      ],
+      "requires": "|Forsaken - Yorick's Resting Place|"
+    },
+    {
+      "name": "Yorick's Resting Place - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Yorick's Resting Place"
+      ],
+      "requires": "|Forsaken - Yorick's Resting Place|"
+    },
+    {
+      "name": "Yorick's Resting Place - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Yorick's Resting Place"
+      ],
+      "requires": "|Forsaken - Yorick's Resting Place|"
+    },
+    {
+      "name": "Yorick's Resting Place - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Yorick's Resting Place"
+      ],
+      "requires": "|Forsaken - Yorick's Resting Place|"
+    },
+    {
+      "name": "Yorick's Resting Place - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Yorick's Resting Place"
+      ],
+      "requires": "|Forsaken - Yorick's Resting Place|"
+    },
+    {
+      "name": "Yorick's Resting Place - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Yorick's Resting Place"
+      ],
+      "requires": "|Forsaken - Yorick's Resting Place|"
+    },
+    {
+      "name": "Yorick's Resting Place - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Yorick's Resting Place"
+      ],
+      "requires": "|Forsaken - Yorick's Resting Place|"
+    },
+    {
+      "name": "Yorick's Resting Place - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Yorick's Resting Place"
+      ],
+      "requires": "|Forsaken - Yorick's Resting Place|"
+    },
+    {
+      "name": "Planet Voss - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Planet Voss"
+      ],
+      "requires": "|Forsaken - Planet Voss|"
+    },
+    {
+      "name": "Planet Voss - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Planet Voss"
+      ],
+      "requires": "|Forsaken - Planet Voss|"
+    },
+    {
+      "name": "Planet Voss - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Planet Voss"
+      ],
+      "requires": "|Forsaken - Planet Voss|"
+    },
+    {
+      "name": "Planet Voss - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Planet Voss"
+      ],
+      "requires": "|Forsaken - Planet Voss|"
+    },
+    {
+      "name": "Planet Voss - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Planet Voss"
+      ],
+      "requires": "|Forsaken - Planet Voss|"
+    },
+    {
+      "name": "Planet Voss - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Planet Voss"
+      ],
+      "requires": "|Forsaken - Planet Voss|"
+    },
+    {
+      "name": "Planet Voss - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Planet Voss"
+      ],
+      "requires": "|Forsaken - Planet Voss|"
+    },
+    {
+      "name": "Planet Voss - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Planet Voss"
+      ],
+      "requires": "|Forsaken - Planet Voss|"
+    },
+    {
+      "name": "Planet Voss - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Planet Voss"
+      ],
+      "requires": "|Forsaken - Planet Voss|"
+    },
+    {
+      "name": "Planet Voss - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Planet Voss"
+      ],
+      "requires": "|Forsaken - Planet Voss|"
+    },
+    {
+      "name": "Horror Hotel - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Horror Hotel"
+      ],
+      "requires": "|Forsaken - Horror Hotel|"
+    },
+    {
+      "name": "Horror Hotel - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Horror Hotel"
+      ],
+      "requires": "|Forsaken - Horror Hotel|"
+    },
+    {
+      "name": "Horror Hotel - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Horror Hotel"
+      ],
+      "requires": "|Forsaken - Horror Hotel|"
+    },
+    {
+      "name": "Horror Hotel - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Horror Hotel"
+      ],
+      "requires": "|Forsaken - Horror Hotel|"
+    },
+    {
+      "name": "Horror Hotel - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Horror Hotel"
+      ],
+      "requires": "|Forsaken - Horror Hotel|"
+    },
+    {
+      "name": "Horror Hotel - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Horror Hotel"
+      ],
+      "requires": "|Forsaken - Horror Hotel|"
+    },
+    {
+      "name": "Horror Hotel - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Horror Hotel"
+      ],
+      "requires": "|Forsaken - Horror Hotel|"
+    },
+    {
+      "name": "Horror Hotel - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Horror Hotel"
+      ],
+      "requires": "|Forsaken - Horror Hotel|"
+    },
+    {
+      "name": "Horror Hotel - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Horror Hotel"
+      ],
+      "requires": "|Forsaken - Horror Hotel|"
+    },
+    {
+      "name": "Horror Hotel - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Horror Hotel"
+      ],
+      "requires": "|Forsaken - Horror Hotel|"
+    },
+    {
+      "name": "Ultimate Assassin Grounds - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Ultimate Assassin Grounds"
+      ],
+      "requires": "|Forsaken - Ultimate Assassin Grounds|"
+    },
+    {
+      "name": "Ultimate Assassin Grounds - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Ultimate Assassin Grounds"
+      ],
+      "requires": "|Forsaken - Ultimate Assassin Grounds|"
+    },
+    {
+      "name": "Ultimate Assassin Grounds - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Ultimate Assassin Grounds"
+      ],
+      "requires": "|Forsaken - Ultimate Assassin Grounds|"
+    },
+    {
+      "name": "Ultimate Assassin Grounds - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Ultimate Assassin Grounds"
+      ],
+      "requires": "|Forsaken - Ultimate Assassin Grounds|"
+    },
+    {
+      "name": "Ultimate Assassin Grounds - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Ultimate Assassin Grounds"
+      ],
+      "requires": "|Forsaken - Ultimate Assassin Grounds|"
+    },
+    {
+      "name": "Ultimate Assassin Grounds - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Ultimate Assassin Grounds"
+      ],
+      "requires": "|Forsaken - Ultimate Assassin Grounds|"
+    },
+    {
+      "name": "Ultimate Assassin Grounds - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Ultimate Assassin Grounds"
+      ],
+      "requires": "|Forsaken - Ultimate Assassin Grounds|"
+    },
+    {
+      "name": "Ultimate Assassin Grounds - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Ultimate Assassin Grounds"
+      ],
+      "requires": "|Forsaken - Ultimate Assassin Grounds|"
+    },
+    {
+      "name": "Ultimate Assassin Grounds - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Ultimate Assassin Grounds"
+      ],
+      "requires": "|Forsaken - Ultimate Assassin Grounds|"
+    },
+    {
+      "name": "Ultimate Assassin Grounds - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Ultimate Assassin Grounds"
+      ],
+      "requires": "|Forsaken - Ultimate Assassin Grounds|"
+    },
+    {
+      "name": "C00l Carnival - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - C00l Carnival"
+      ],
+      "requires": "|Forsaken - C00l Carnival|"
+    },
+    {
+      "name": "C00l Carnival - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - C00l Carnival"
+      ],
+      "requires": "|Forsaken - C00l Carnival|"
+    },
+    {
+      "name": "C00l Carnival - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - C00l Carnival"
+      ],
+      "requires": "|Forsaken - C00l Carnival|"
+    },
+    {
+      "name": "C00l Carnival - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - C00l Carnival"
+      ],
+      "requires": "|Forsaken - C00l Carnival|"
+    },
+    {
+      "name": "C00l Carnival - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - C00l Carnival"
+      ],
+      "requires": "|Forsaken - C00l Carnival|"
+    },
+    {
+      "name": "C00l Carnival - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - C00l Carnival"
+      ],
+      "requires": "|Forsaken - C00l Carnival|"
+    },
+    {
+      "name": "C00l Carnival - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - C00l Carnival"
+      ],
+      "requires": "|Forsaken - C00l Carnival|"
+    },
+    {
+      "name": "C00l Carnival - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - C00l Carnival"
+      ],
+      "requires": "|Forsaken - C00l Carnival|"
+    },
+    {
+      "name": "C00l Carnival - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - C00l Carnival"
+      ],
+      "requires": "|Forsaken - C00l Carnival|"
+    },
+    {
+      "name": "C00l Carnival - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - C00l Carnival"
+      ],
+      "requires": "|Forsaken - C00l Carnival|"
+    },
+    {
+      "name": "Underground War - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Underground War"
+      ],
+      "requires": "|Forsaken - Underground War|"
+    },
+    {
+      "name": "Underground War - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Underground War"
+      ],
+      "requires": "|Forsaken - Underground War|"
+    },
+    {
+      "name": "Underground War - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Underground War"
+      ],
+      "requires": "|Forsaken - Underground War|"
+    },
+    {
+      "name": "Underground War - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Underground War"
+      ],
+      "requires": "|Forsaken - Underground War|"
+    },
+    {
+      "name": "Underground War - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Underground War"
+      ],
+      "requires": "|Forsaken - Underground War|"
+    },
+    {
+      "name": "Underground War - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Underground War"
+      ],
+      "requires": "|Forsaken - Underground War|"
+    },
+    {
+      "name": "Underground War - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Underground War"
+      ],
+      "requires": "|Forsaken - Underground War|"
+    },
+    {
+      "name": "Underground War - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Underground War"
+      ],
+      "requires": "|Forsaken - Underground War|"
+    },
+    {
+      "name": "Underground War - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Underground War"
+      ],
+      "requires": "|Forsaken - Underground War|"
+    },
+    {
+      "name": "Underground War - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Underground War"
+      ],
+      "requires": "|Forsaken - Underground War|"
+    },
+    {
+      "name": "Pirate Bay - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Pirate Bay"
+      ],
+      "requires": "|Forsaken - Pirate Bay|"
+    },
+    {
+      "name": "Pirate Bay - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Pirate Bay"
+      ],
+      "requires": "|Forsaken - Pirate Bay|"
+    },
+    {
+      "name": "Pirate Bay - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Pirate Bay"
+      ],
+      "requires": "|Forsaken - Pirate Bay|"
+    },
+    {
+      "name": "Pirate Bay - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Pirate Bay"
+      ],
+      "requires": "|Forsaken - Pirate Bay|"
+    },
+    {
+      "name": "Pirate Bay - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Pirate Bay"
+      ],
+      "requires": "|Forsaken - Pirate Bay|"
+    },
+    {
+      "name": "Pirate Bay - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Pirate Bay"
+      ],
+      "requires": "|Forsaken - Pirate Bay|"
+    },
+    {
+      "name": "Pirate Bay - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Pirate Bay"
+      ],
+      "requires": "|Forsaken - Pirate Bay|"
+    },
+    {
+      "name": "Pirate Bay - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Pirate Bay"
+      ],
+      "requires": "|Forsaken - Pirate Bay|"
+    },
+    {
+      "name": "Pirate Bay - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Pirate Bay"
+      ],
+      "requires": "|Forsaken - Pirate Bay|"
+    },
+    {
+      "name": "Pirate Bay - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Pirate Bay"
+      ],
+      "requires": "|Forsaken - Pirate Bay|"
+    },
+    {
+      "name": "Builder Brothers Pizza - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Builder Brothers Pizza"
+      ],
+      "requires": "|Forsaken - Builder Brothers Pizza|"
+    },
+    {
+      "name": "Builder Brothers Pizza - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Builder Brothers Pizza"
+      ],
+      "requires": "|Forsaken - Builder Brothers Pizza|"
+    },
+    {
+      "name": "Builder Brothers Pizza - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Builder Brothers Pizza"
+      ],
+      "requires": "|Forsaken - Builder Brothers Pizza|"
+    },
+    {
+      "name": "Builder Brothers Pizza - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Builder Brothers Pizza"
+      ],
+      "requires": "|Forsaken - Builder Brothers Pizza|"
+    },
+    {
+      "name": "Builder Brothers Pizza - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Builder Brothers Pizza"
+      ],
+      "requires": "|Forsaken - Builder Brothers Pizza|"
+    },
+    {
+      "name": "Builder Brothers Pizza - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Builder Brothers Pizza"
+      ],
+      "requires": "|Forsaken - Builder Brothers Pizza|"
+    },
+    {
+      "name": "Builder Brothers Pizza - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Builder Brothers Pizza"
+      ],
+      "requires": "|Forsaken - Builder Brothers Pizza|"
+    },
+    {
+      "name": "Builder Brothers Pizza - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Builder Brothers Pizza"
+      ],
+      "requires": "|Forsaken - Builder Brothers Pizza|"
+    },
+    {
+      "name": "Builder Brothers Pizza - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Builder Brothers Pizza"
+      ],
+      "requires": "|Forsaken - Builder Brothers Pizza|"
+    },
+    {
+      "name": "Builder Brothers Pizza - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Builder Brothers Pizza"
+      ],
+      "requires": "|Forsaken - Builder Brothers Pizza|"
+    },
+    {
+      "name": "The Tempest - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - The Tempest"
+      ],
+      "requires": "|Forsaken - The Tempest|"
+    },
+    {
+      "name": "The Tempest - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - The Tempest"
+      ],
+      "requires": "|Forsaken - The Tempest|"
+    },
+    {
+      "name": "The Tempest - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - The Tempest"
+      ],
+      "requires": "|Forsaken - The Tempest|"
+    },
+    {
+      "name": "The Tempest - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - The Tempest"
+      ],
+      "requires": "|Forsaken - The Tempest|"
+    },
+    {
+      "name": "The Tempest - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - The Tempest"
+      ],
+      "requires": "|Forsaken - The Tempest|"
+    },
+    {
+      "name": "The Tempest - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - The Tempest"
+      ],
+      "requires": "|Forsaken - The Tempest|"
+    },
+    {
+      "name": "The Tempest - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - The Tempest"
+      ],
+      "requires": "|Forsaken - The Tempest|"
+    },
+    {
+      "name": "The Tempest - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - The Tempest"
+      ],
+      "requires": "|Forsaken - The Tempest|"
+    },
+    {
+      "name": "The Tempest - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - The Tempest"
+      ],
+      "requires": "|Forsaken - The Tempest|"
+    },
+    {
+      "name": "The Tempest - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - The Tempest"
+      ],
+      "requires": "|Forsaken - The Tempest|"
+    },
+    {
+      "name": "Cake Factory - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Cake Factory"
+      ],
+      "requires": "|Forsaken - Cake Factory|"
+    },
+    {
+      "name": "Cake Factory - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Cake Factory"
+      ],
+      "requires": "|Forsaken - Cake Factory|"
+    },
+    {
+      "name": "Cake Factory - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Cake Factory"
+      ],
+      "requires": "|Forsaken - Cake Factory|"
+    },
+    {
+      "name": "Cake Factory - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Cake Factory"
+      ],
+      "requires": "|Forsaken - Cake Factory|"
+    },
+    {
+      "name": "Cake Factory - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Cake Factory"
+      ],
+      "requires": "|Forsaken - Cake Factory|"
+    },
+    {
+      "name": "Cake Factory - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Cake Factory"
+      ],
+      "requires": "|Forsaken - Cake Factory|"
+    },
+    {
+      "name": "Cake Factory - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Cake Factory"
+      ],
+      "requires": "|Forsaken - Cake Factory|"
+    },
+    {
+      "name": "Cake Factory - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Cake Factory"
+      ],
+      "requires": "|Forsaken - Cake Factory|"
+    },
+    {
+      "name": "Cake Factory - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Cake Factory"
+      ],
+      "requires": "|Forsaken - Cake Factory|"
+    },
+    {
+      "name": "Cake Factory - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Cake Factory"
+      ],
+      "requires": "|Forsaken - Cake Factory|"
+    },
+    {
+      "name": "Beach House Paradise - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Beach House Paradise"
+      ],
+      "requires": "|Forsaken - Beach House Paradise|"
+    },
+    {
+      "name": "Beach House Paradise - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Beach House Paradise"
+      ],
+      "requires": "|Forsaken - Beach House Paradise|"
+    },
+    {
+      "name": "Beach House Paradise - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Beach House Paradise"
+      ],
+      "requires": "|Forsaken - Beach House Paradise|"
+    },
+    {
+      "name": "Beach House Paradise - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Beach House Paradise"
+      ],
+      "requires": "|Forsaken - Beach House Paradise|"
+    },
+    {
+      "name": "Beach House Paradise - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Beach House Paradise"
+      ],
+      "requires": "|Forsaken - Beach House Paradise|"
+    },
+    {
+      "name": "Beach House Paradise - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Beach House Paradise"
+      ],
+      "requires": "|Forsaken - Beach House Paradise|"
+    },
+    {
+      "name": "Beach House Paradise - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Beach House Paradise"
+      ],
+      "requires": "|Forsaken - Beach House Paradise|"
+    },
+    {
+      "name": "Beach House Paradise - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Beach House Paradise"
+      ],
+      "requires": "|Forsaken - Beach House Paradise|"
+    },
+    {
+      "name": "Beach House Paradise - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Beach House Paradise"
+      ],
+      "requires": "|Forsaken - Beach House Paradise|"
+    },
+    {
+      "name": "Beach House Paradise - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Beach House Paradise"
+      ],
+      "requires": "|Forsaken - Beach House Paradise|"
+    },
+    {
+      "name": "Classic Battlegrounds - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Classic Battlegrounds"
+      ],
+      "requires": "|Forsaken - Classic Battlegrounds|"
+    },
+    {
+      "name": "Classic Battlegrounds - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Classic Battlegrounds"
+      ],
+      "requires": "|Forsaken - Classic Battlegrounds|"
+    },
+    {
+      "name": "Classic Battlegrounds - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Classic Battlegrounds"
+      ],
+      "requires": "|Forsaken - Classic Battlegrounds|"
+    },
+    {
+      "name": "Classic Battlegrounds - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Classic Battlegrounds"
+      ],
+      "requires": "|Forsaken - Classic Battlegrounds|"
+    },
+    {
+      "name": "Classic Battlegrounds - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Classic Battlegrounds"
+      ],
+      "requires": "|Forsaken - Classic Battlegrounds|"
+    },
+    {
+      "name": "Classic Battlegrounds - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Classic Battlegrounds"
+      ],
+      "requires": "|Forsaken - Classic Battlegrounds|"
+    },
+    {
+      "name": "Classic Battlegrounds - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Classic Battlegrounds"
+      ],
+      "requires": "|Forsaken - Classic Battlegrounds|"
+    },
+    {
+      "name": "Classic Battlegrounds - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Classic Battlegrounds"
+      ],
+      "requires": "|Forsaken - Classic Battlegrounds|"
+    },
+    {
+      "name": "Classic Battlegrounds - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Classic Battlegrounds"
+      ],
+      "requires": "|Forsaken - Classic Battlegrounds|"
+    },
+    {
+      "name": "Classic Battlegrounds - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Classic Battlegrounds"
+      ],
+      "requires": "|Forsaken - Classic Battlegrounds|"
+    },
+    {
+      "name": "Bloodfell Manor - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Bloodfell Manor"
+      ],
+      "requires": "|Forsaken - Bloodfell Manor|"
+    },
+    {
+      "name": "Bloodfell Manor - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Bloodfell Manor"
+      ],
+      "requires": "|Forsaken - Bloodfell Manor|"
+    },
+    {
+      "name": "Bloodfell Manor - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Bloodfell Manor"
+      ],
+      "requires": "|Forsaken - Bloodfell Manor|"
+    },
+    {
+      "name": "Bloodfell Manor - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Bloodfell Manor"
+      ],
+      "requires": "|Forsaken - Bloodfell Manor|"
+    },
+    {
+      "name": "Bloodfell Manor - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Bloodfell Manor"
+      ],
+      "requires": "|Forsaken - Bloodfell Manor|"
+    },
+    {
+      "name": "Bloodfell Manor - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Bloodfell Manor"
+      ],
+      "requires": "|Forsaken - Bloodfell Manor|"
+    },
+    {
+      "name": "Bloodfell Manor - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Bloodfell Manor"
+      ],
+      "requires": "|Forsaken - Bloodfell Manor|"
+    },
+    {
+      "name": "Bloodfell Manor - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Bloodfell Manor"
+      ],
+      "requires": "|Forsaken - Bloodfell Manor|"
+    },
+    {
+      "name": "Bloodfell Manor - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Bloodfell Manor"
+      ],
+      "requires": "|Forsaken - Bloodfell Manor|"
+    },
+    {
+      "name": "Bloodfell Manor - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Bloodfell Manor"
+      ],
+      "requires": "|Forsaken - Bloodfell Manor|"
+    },
+    {
+      "name": "Familiar Ruins - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Familiar Ruins"
+      ],
+      "requires": "|Forsaken - Familiar Ruins|"
+    },
+    {
+      "name": "Familiar Ruins - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Familiar Ruins"
+      ],
+      "requires": "|Forsaken - Familiar Ruins|"
+    },
+    {
+      "name": "Familiar Ruins - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Familiar Ruins"
+      ],
+      "requires": "|Forsaken - Familiar Ruins|"
+    },
+    {
+      "name": "Familiar Ruins - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Familiar Ruins"
+      ],
+      "requires": "|Forsaken - Familiar Ruins|"
+    },
+    {
+      "name": "Familiar Ruins - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Familiar Ruins"
+      ],
+      "requires": "|Forsaken - Familiar Ruins|"
+    },
+    {
+      "name": "Familiar Ruins - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Familiar Ruins"
+      ],
+      "requires": "|Forsaken - Familiar Ruins|"
+    },
+    {
+      "name": "Familiar Ruins - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Familiar Ruins"
+      ],
+      "requires": "|Forsaken - Familiar Ruins|"
+    },
+    {
+      "name": "Familiar Ruins - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Familiar Ruins"
+      ],
+      "requires": "|Forsaken - Familiar Ruins|"
+    },
+    {
+      "name": "Familiar Ruins - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Familiar Ruins"
+      ],
+      "requires": "|Forsaken - Familiar Ruins|"
+    },
+    {
+      "name": "Familiar Ruins - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Familiar Ruins"
+      ],
+      "requires": "|Forsaken - Familiar Ruins|"
+    },
+    {
+      "name": "Natural Disaster Island - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Natural Disaster Island"
+      ],
+      "requires": "|Forsaken - Natural Disaster Island|"
+    },
+    {
+      "name": "Natural Disaster Island - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Natural Disaster Island"
+      ],
+      "requires": "|Forsaken - Natural Disaster Island|"
+    },
+    {
+      "name": "Natural Disaster Island - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Natural Disaster Island"
+      ],
+      "requires": "|Forsaken - Natural Disaster Island|"
+    },
+    {
+      "name": "Natural Disaster Island - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Natural Disaster Island"
+      ],
+      "requires": "|Forsaken - Natural Disaster Island|"
+    },
+    {
+      "name": "Natural Disaster Island - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Natural Disaster Island"
+      ],
+      "requires": "|Forsaken - Natural Disaster Island|"
+    },
+    {
+      "name": "Natural Disaster Island - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Natural Disaster Island"
+      ],
+      "requires": "|Forsaken - Natural Disaster Island|"
+    },
+    {
+      "name": "Natural Disaster Island - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Natural Disaster Island"
+      ],
+      "requires": "|Forsaken - Natural Disaster Island|"
+    },
+    {
+      "name": "Natural Disaster Island - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Natural Disaster Island"
+      ],
+      "requires": "|Forsaken - Natural Disaster Island|"
+    },
+    {
+      "name": "Natural Disaster Island - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Natural Disaster Island"
+      ],
+      "requires": "|Forsaken - Natural Disaster Island|"
+    },
+    {
+      "name": "Natural Disaster Island - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Natural Disaster Island"
+      ],
+      "requires": "|Forsaken - Natural Disaster Island|"
+    },
+    {
+      "name": "Roblox HQ - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Roblox HQ"
+      ],
+      "requires": "|Forsaken - Roblox HQ|"
+    },
+    {
+      "name": "Roblox HQ - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Roblox HQ"
+      ],
+      "requires": "|Forsaken - Roblox HQ|"
+    },
+    {
+      "name": "Roblox HQ - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Roblox HQ"
+      ],
+      "requires": "|Forsaken - Roblox HQ|"
+    },
+    {
+      "name": "Roblox HQ - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Roblox HQ"
+      ],
+      "requires": "|Forsaken - Roblox HQ|"
+    },
+    {
+      "name": "Roblox HQ - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Roblox HQ"
+      ],
+      "requires": "|Forsaken - Roblox HQ|"
+    },
+    {
+      "name": "Roblox HQ - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Roblox HQ"
+      ],
+      "requires": "|Forsaken - Roblox HQ|"
+    },
+    {
+      "name": "Roblox HQ - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Roblox HQ"
+      ],
+      "requires": "|Forsaken - Roblox HQ|"
+    },
+    {
+      "name": "Roblox HQ - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Roblox HQ"
+      ],
+      "requires": "|Forsaken - Roblox HQ|"
+    },
+    {
+      "name": "Roblox HQ - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Roblox HQ"
+      ],
+      "requires": "|Forsaken - Roblox HQ|"
+    },
+    {
+      "name": "Roblox HQ - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Roblox HQ"
+      ],
+      "requires": "|Forsaken - Roblox HQ|"
+    },
+    {
+      "name": "Robloxian Highschool - Gen 1",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Robloxian Highschool"
+      ],
+      "requires": "|Forsaken - Robloxian Highschool|"
+    },
+    {
+      "name": "Robloxian Highschool - Gen 2",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Robloxian Highschool"
+      ],
+      "requires": "|Forsaken - Robloxian Highschool|"
+    },
+    {
+      "name": "Robloxian Highschool - Gen 3",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Robloxian Highschool"
+      ],
+      "requires": "|Forsaken - Robloxian Highschool|"
+    },
+    {
+      "name": "Robloxian Highschool - Gen 4",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Robloxian Highschool"
+      ],
+      "requires": "|Forsaken - Robloxian Highschool|"
+    },
+    {
+      "name": "Robloxian Highschool - Gen 5",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Robloxian Highschool"
+      ],
+      "requires": "|Forsaken - Robloxian Highschool|"
+    },
+    {
+      "name": "Robloxian Highschool - Gen 6",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Robloxian Highschool"
+      ],
+      "requires": "|Forsaken - Robloxian Highschool|"
+    },
+    {
+      "name": "Robloxian Highschool - Gen 7",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Robloxian Highschool"
+      ],
+      "requires": "|Forsaken - Robloxian Highschool|"
+    },
+    {
+      "name": "Robloxian Highschool - Gen 8",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Robloxian Highschool"
+      ],
+      "requires": "|Forsaken - Robloxian Highschool|"
+    },
+    {
+      "name": "Robloxian Highschool - Gen 9",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Robloxian Highschool"
+      ],
+      "requires": "|Forsaken - Robloxian Highschool|"
+    },
+    {
+      "name": "Robloxian Highschool - Gen 10",
+      "region": "Gensanity",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken - Robloxian Highschool"
+      ],
+      "requires": "|Forsaken - Robloxian Highschool|"
     },
     {
       "name": "As Noob, Push an Adversary off an edge 5 times",
@@ -4468,6 +6359,739 @@
         "Final Task"
       ],
       "requires": "|JOMA - Flarereaver|"
+    },
+    {
+      "name": "As Dart, Dart into a Killer 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Dart Tasks"
+      ],
+      "requires": "|99STS - Dart|"
+    },
+    {
+      "name": "As Dart, Push a Killer off an Edge",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Dart Tasks"
+      ],
+      "requires": "|99STS - Dart|"
+    },
+    {
+      "name": "As Dart, Hit a Killer after Running for 5 seconds",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Dart Tasks"
+      ],
+      "requires": "|99STS - Dart|"
+    },
+    {
+      "name": "As Dart, Crash into a wall 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Dart Tasks"
+      ],
+      "requires": "|99STS - Dart|"
+    },
+    {
+      "name": "As Dart, Have a Survivor stun the killer after your crash into them",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Dart Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Dart|"
+    },
+    {
+      "name": "As Gulp, Teleport 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Gulp Tasks"
+      ],
+      "requires": "|99STS - Gulp|"
+    },
+    {
+      "name": "As Gulp, Teleport an Ally with you",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Gulp Tasks"
+      ],
+      "requires": "|99STS - Gulp|"
+    },
+    {
+      "name": "As Gulp, Teleport the Killer with you",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Gulp Tasks"
+      ],
+      "requires": "|99STS - Gulp|"
+    },
+    {
+      "name": "As Gulp, Teleport during Chase 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Gulp Tasks"
+      ],
+      "requires": "|99STS - Gulp|"
+    },
+    {
+      "name": "As Gulp, Teleport two or more Allies or Killers with you",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Gulp Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Gulp|"
+    },
+    {
+      "name": "As Quack, Have your Duck sent back at you",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Quack Tasks"
+      ],
+      "requires": "|99STS - Quack|"
+    },
+    {
+      "name": "As Quack, Hit the Killer with your duck 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Quack Tasks"
+      ],
+      "requires": "|99STS - Quack|"
+    },
+    {
+      "name": "As Quack, Swarm a Killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Quack Tasks"
+      ],
+      "requires": "|99STS - Quack|"
+    },
+    {
+      "name": "As Quack, Pick up your duck twice",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Quack Tasks"
+      ],
+      "requires": "|99STS - Quack|"
+    },
+    {
+      "name": "As Quack, Hit the Killer with your duck from a large distance",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Quack Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Quack|"
+    },
+    {
+      "name": "As Slam, Stun the Killer 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Slam Tasks"
+      ],
+      "requires": "|99STS - Slam|"
+    },
+    {
+      "name": "As Slam, Stun the killer around a corner",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Slam Tasks"
+      ],
+      "requires": "|99STS - Slam|"
+    },
+    {
+      "name": "As Slam, Stun the killer while a teammate is in chase",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Slam Tasks"
+      ],
+      "requires": "|99STS - Slam|"
+    },
+    {
+      "name": "As Slam, Stun a Killer that has protection",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Slam Tasks"
+      ],
+      "requires": "|99STS - Slam|"
+    },
+    {
+      "name": "As Slam, Stun a ragdolled killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Slam Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Slam|"
+    },
+    {
+      "name": "As Rocket, Shoot the Killer with a Rocket 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Rocket Tasks"
+      ],
+      "requires": "|99STS - Rocket|"
+    },
+    {
+      "name": "As Rocket, Shoot the Killer with a Trickshot",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Rocket Tasks"
+      ],
+      "requires": "|99STS - Rocket|"
+    },
+    {
+      "name": "As Rocket, Stun the killer by Launching yourself",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Rocket Tasks"
+      ],
+      "requires": "|99STS - Rocket|"
+    },
+    {
+      "name": "As Rocket, Shoot the Killer from a large distance",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Rocket Tasks"
+      ],
+      "requires": "|99STS - Rocket|"
+    },
+    {
+      "name": "As Rocket, Launch yourself away from a chase",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Rocket Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Rocket|"
+    },
+    {
+      "name": "As Destruct, Take a Vernon's Kneecaps",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Destruct Tasks"
+      ],
+      "requires": "|99STS - Destruct|"
+    },
+    {
+      "name": "As Destruct, Take a Killer's Move 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Destruct Tasks"
+      ],
+      "requires": "|99STS - Destruct|"
+    },
+    {
+      "name": "As Destruct, Launch a Killer with Landslide",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Destruct Tasks"
+      ],
+      "requires": "|99STS - Destruct|"
+    },
+    {
+      "name": "As Destruct, Steal a Killer's Move through a wall",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Destruct Tasks"
+      ],
+      "requires": "|99STS - Destruct|"
+    },
+    {
+      "name": "As Destruct, Steal a Killer's M1",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Destruct Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Destruct|"
+    },
+    {
+      "name": "As Remedy, Heal a Teammate 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Remedy Tasks"
+      ],
+      "requires": "|99STS - Remedy|"
+    },
+    {
+      "name": "As Remedy, Get a perfect 25 Heal",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Remedy Tasks"
+      ],
+      "requires": "|99STS - Remedy|"
+    },
+    {
+      "name": "As Remedy, Inject yourself twice",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Remedy Tasks"
+      ],
+      "requires": "|99STS - Remedy|"
+    },
+    {
+      "name": "As Remedy, Heal a Teammate in Chase",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Remedy Tasks"
+      ],
+      "requires": "|99STS - Remedy|"
+    },
+    {
+      "name": "As Remedy, Damage a Teammate",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Remedy Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Remedy|"
+    },
+    {
+      "name": "As Tracker, Bug the Killer 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Tracker Tasks"
+      ],
+      "requires": "|99STS - Tracker|"
+    },
+    {
+      "name": "As Tracker, Slow the Killer 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Tracker Tasks"
+      ],
+      "requires": "|99STS - Tracker|"
+    },
+    {
+      "name": "As Tracker, Mine the Killer 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Tracker Tasks"
+      ],
+      "requires": "|99STS - Tracker|"
+    },
+    {
+      "name": "As Tracker, Overload the Killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Tracker Tasks"
+      ],
+      "requires": "|99STS - Tracker|"
+    },
+    {
+      "name": "As Tracker, Have 5 of your traps destroyed",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Tracker Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Tracker|"
+    },
+    {
+      "name": "As Shine, Block damage for teammates 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Shine Tasks"
+      ],
+      "requires": "|99STS - Shine|"
+    },
+    {
+      "name": "As Shine, Have your lantern broken",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Shine Tasks"
+      ],
+      "requires": "|99STS - Shine|"
+    },
+    {
+      "name": "As Shine, Soulrend the Killer 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Shine Tasks"
+      ],
+      "requires": "|99STS - Shine|"
+    },
+    {
+      "name": "As Shine, Block a teammate with Intercession",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Shine Tasks"
+      ],
+      "requires": "|99STS - Shine|"
+    },
+    {
+      "name": "As Shine, Hit a Killer with Retribution",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Shine Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Shine|"
+    },
+    {
+      "name": "As Murmur, Parry the Killer 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Murmur Tasks"
+      ],
+      "requires": "|99STS - Murmur|"
+    },
+    {
+      "name": "As Murmur, Stun the killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Murmur Tasks"
+      ],
+      "requires": "|99STS - Murmur|"
+    },
+    {
+      "name": "As Murmur, Have the killer stunned while their Silenced",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Murmur Tasks"
+      ],
+      "requires": "|99STS - Murmur|"
+    },
+    {
+      "name": "As Murmur, Block an Attack for a Teammate",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Murmur Tasks"
+      ],
+      "requires": "|99STS - Murmur|"
+    },
+    {
+      "name": "As Murmur, Parry the killer 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Murmur Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Murmur|"
+    },
+    {
+      "name": "As Vernon, Kill a Survivor with Kneecaps",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Kill a Tracker",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Have 3 Survivors Marked at once",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Settle the Score with a Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Mark 2 or more Survivors by de-cloaking",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Hit a Survivor with Blink 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Mark 3 or more Survivors with One-Way Ticket in one use",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Kill a Survivor with Blink",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Blind a Survivor by Cloaking",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Hit 2 or more Survivors with one Kneecaps use",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Emory, Kill a Survivor with Reverie",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Kill a Survivor with Lullaby",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Hit 3 or more survivors with one Unwind usage",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Bring 2 or more Survivors into the Hereafter at once",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Kill a Survivor in the Hereafter",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Kill a Survivor inside of your void",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Hit 2 or more Survivors with one Lullaby usage",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Have a Survivor escape the Hereafter",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Kill 5 Survivors",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Charge into a Survivor around a corner with Everie",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Bloom Eye, Kill a Survivor with damage over time",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Dropkick a Survivor 2 times",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Trap a Survivor with your lanter",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Trap a Survivor with Sow 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Activate Lethality 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Kill a Survivor with Full Blossom",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Have your Minions deal damage to a Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Kill a Shine",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Hit two or more Survivors with one Full Blossom",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Trap two or more Survivors with one Lantern",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Bloom Eye|"
     }
   ]
 }

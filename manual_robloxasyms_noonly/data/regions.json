@@ -2,11 +2,15 @@
   "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
   "Survivor Tasks": {
     "starting": true,
-    "connects_to": ["Killer Tasks"],
+    "connects_to": ["Killer Tasks", "Gensanity"],
     "requires": "|@All Survivors:1|"
   },
   "Killer Tasks": {
     "connects_to": [],
     "requires": "|@All Killers:1|"
+  },
+  "Gensanity": {
+    "connects_to": [],
+    "requires": "|@Forsaken Maps:1|"
   }
 }

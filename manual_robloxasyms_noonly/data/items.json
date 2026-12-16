@@ -572,6 +572,177 @@
       "progression": true
     },
     {
+      "name": "Forsaken - Brandonworks",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Glass Houses",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Yorick's Resting Place",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Planet Voss",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Horror Hotel",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Ultimate Assassin Grounds",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - C00l Carnival",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Underground War",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Pirate Bay",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Builder Brothers Pizza",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - The Tempest",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Cake Factory",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Beach House Paradise",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Classic Battlegrounds",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Bloodfell Manor",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Familiar Ruins",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Natural Disaster Island",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Roblox HQ",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },
+    {
+      "name": "Forsaken - Robloxian Highschool",
+      "category": [
+        "Forsaken",
+        "Forsaken Gens",
+        "Forsaken Maps"
+      ],
+      "progression": true
+    },    
+    {
       "name": "JOMA - Noob",
       "category": [
         "All Survivors",
@@ -1486,6 +1657,123 @@
         "All Killers",
         "JOMA",
         "JOMA Adversaries"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Dart",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Gulp",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Quack",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Slam",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Rocket",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Destruct",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Remedy",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Tracker",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Shine",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Murmur",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Vernon",
+      "category": [
+        "All Killers",
+        "99STS",
+        "99STS Killers"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Emory",
+      "category": [
+        "All Killers",
+        "99STS",
+        "99STS Killers"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Bloom Eye",
+      "category": [
+        "All Killers",
+        "99STS",
+        "99STS Killers"
       ],
       "progression": true
     },

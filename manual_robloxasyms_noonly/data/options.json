@@ -82,12 +82,37 @@
             "description": "Includes Forsaken in Generation, must be on for any following Options in this category.",
             "group": "Forsaken"
         },
+        "gensanity":{
+            "type": "Toggle",
+            "default": false,
+            "display_name": "Gensanity",
+            "description": [
+                "Adds each individual map as a recievable item",
+                "If you have these maps, doing a gen counts as a check",
+                "You do not need the map in order to play on it (Unless you want to do that)"
+            ],
+            "group": "Forsaken"
+        },
+        "gensanity_amount":{
+            "type": "Range",
+            "range_start": 1,
+            "default": 3,
+            "range_end": 10,
+            "description": "How many Generators per map should count as Checks"
+        },
         "playing_joma":{
             "type": "Toggle",
             "default": false,
             "display_name": "Playing JOMA",
             "description": "Includes Just One More Asym in Generation, must be on for any following Options in this category.",
             "group": "JOMA"
+        },
+        "playing_99sts":{
+            "type": "Toggle",
+            "default": false,
+            "display_name": "Playing 99 Seconds to Survive",
+            "description": "Includes 99 Seconds to Survive in Generation, must be on for any following Options in this category.",
+            "group": "Forsaken"
         }
     }
 }
