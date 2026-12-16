@@ -755,6 +755,16 @@
       "progression": true
     },
     {
+      "name": "JOMA - Brawler - Workout",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
       "name": "JOMA - Firefighter",
       "category": [
         "All Survivors",
@@ -1058,16 +1068,6 @@
       "progression": true
     },
     {
-      "name": "JOMA - Sniper - ",
-      "category": [
-        "All Survivors",
-        "JOMA",
-        "JOMA Survivors",
-        "Moves"
-      ],
-      "progression": true
-    },
-    {
       "name": "JOMA - Sniper - Fire",
       "category": [
         "All Survivors",
@@ -1264,11 +1264,91 @@
       "progression": true
     },
     {
+      "name": "JOMA - Vocalist - Play",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Vocalist - Rupture",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Vocalist - Speaker",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
       "name": "JOMA - Poltergeist",
       "category": [
         "All Survivors",
         "JOMA",
         "JOMA Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Poltergeist - Force Fist",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Poltergeist - Clipthrough",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Poltergeist - Mercy Mantle",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Poltergeist - Soulstorm",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
+      ],
+      "progression": true
+    },
+    {
+      "name": "JOMA - Poltergeist - Refocus",
+      "category": [
+        "All Survivors",
+        "JOMA",
+        "JOMA Survivors",
+        "Moves"
       ],
       "progression": true
     },

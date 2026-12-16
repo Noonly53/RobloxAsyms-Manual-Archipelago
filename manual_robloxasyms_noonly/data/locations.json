@@ -2055,7 +2055,7 @@
         "JOMA",
         "JOMA - Jester Tasks"
       ],
-      "requires": "|JOMA - Jester| OR (|JOMA - Jester - Taunt| AND |JOMA - Jester - Carwheel|)"
+      "requires": "|JOMA - Jester| OR (|JOMA - Jester - Taunt| AND |JOMA - Jester - Cartwheel|)"
     },
     {
       "name": "As Jester, Taunt an Adversary 5 times",
@@ -2064,7 +2064,7 @@
         "JOMA",
         "JOMA - Jester Tasks"
       ],
-      "requires": "|JOMA - Jester| OR |JOMA - Jester - Taunt"
+      "requires": "|JOMA - Jester| OR |JOMA - Jester - Taunt|"
     },
     {
       "name": "As Jester, Whack an Adversary with a Mallet 3 times",
@@ -2936,7 +2936,7 @@
         "JOMA",
         "JOMA - Assistant Tasks"
       ],
-      "requires": "|JOMA - Assistant| OR |JOMA - Assistant - Recover|"
+      "requires": "|JOMA - Assistant| OR |JOMA - Assistant - Restore|"
     },
     {
       "name": "As Assistant, Hit an Adversary with Piston 5 times",
@@ -2954,7 +2954,7 @@
         "JOMA",
         "JOMA - Assistant Tasks"
       ],
-      "requires": "|JOMA - Assistant| OR (|JOMA - Assistant - Recover| AND |JOMA - Assistant - Recharge|)"
+      "requires": "|JOMA - Assistant| OR (|JOMA - Assistant - Restore| AND |JOMA - Assistant - Recharge|)"
     },
     {
       "name": "As Assistant, Deal 150 Total damage with Salvo mode",
@@ -3191,7 +3191,7 @@
         "JOMA",
         "JOMA - Poltergeist Tasks"
       ],
-      "requires": "|JOMA - Poltergeist|"
+      "requires": "|JOMA - Poltergeist| OR (|JOMA - Poltergeist - Refocus| AND |JOMA - Poltergeist - Force Fist|)"
     },
     {
       "name": "As Poltergeist, Have an Ally proc your afflicted Weakpoint",
@@ -3200,7 +3200,7 @@
         "JOMA",
         "JOMA - Poltergeist Tasks"
       ],
-      "requires": "|JOMA - Poltergeist|"
+      "requires": "|JOMA - Poltergeist| OR (|JOMA - Poltergeist - Refocus| AND |JOMA - Poltergeist - Force Fist|) OR (|JOMA - Poltergeist - Refocus| AND |JOMA - Poltergeist - Clipthrough|)"
     },
     {
       "name": "As Poltergeist, Defend a Host with Mercy Mantle 5 times",
@@ -3209,7 +3209,7 @@
         "JOMA",
         "JOMA - Poltergeist Tasks"
       ],
-      "requires": "|JOMA - Poltergeist|"
+      "requires": "|JOMA - Poltergeist| OR (|JOMA - Poltergeist - Refocus| AND |JOMA - Poltergeist - Mercy Mantle|)"
     },
     {
       "name": "As Poltergeist, Defend a Host from an attack that would have killed them with Mercy Mantle",
@@ -3218,7 +3218,7 @@
         "JOMA",
         "JOMA - Poltergeist Tasks"
       ],
-      "requires": "|JOMA - Poltergeist|"
+      "requires": "|JOMA - Poltergeist| OR (|JOMA - Poltergeist - Refocus| AND |JOMA - Poltergeist - Mercy Mantle|)"
     },
     {
       "name": "As Poltergeist, Hit 2 or more Adversaries with one Clipthrough",
@@ -3227,7 +3227,7 @@
         "JOMA",
         "JOMA - Poltergeist Tasks"
       ],
-      "requires": "|JOMA - Poltergeist|"
+      "requires": "|JOMA - Poltergeist| OR (|JOMA - Poltergeist - Refocus| AND |JOMA - Poltergeist - Clipthrough|)"
     },
     {
       "name": "As Poltergeist, Hit an Adversary with the last hit of Soulstorm",
@@ -3236,7 +3236,7 @@
         "JOMA",
         "JOMA - Poltergeist Tasks"
       ],
-      "requires": "|JOMA - Poltergeist|"
+      "requires": "|JOMA - Poltergeist| OR (|JOMA - Poltergeist - Refocus| AND |JOMA - Poltergeist - Clipthrough| AND |JOMA - Poltergeist - Force Fist| AND |JOMA - Poltergeist - Soulstorm|)"
     },
     {
       "name": "As Poltergeist, Heal 30+ HP by switching Hosts",
@@ -3245,7 +3245,7 @@
         "JOMA",
         "JOMA - Poltergeist Tasks"
       ],
-      "requires": "|JOMA - Poltergeist|"
+      "requires": "|JOMA - Poltergeist| OR (|JOMA - Poltergeist - Refocus| AND |JOMA - Poltergeist - Force Fist|) OR (|JOMA - Poltergeist - Refocus| AND |JOMA - Poltergeist - Clipthrough|)"
     },
     {
       "name": "As Poltergeist, Survive on 1 Host for the entire round",
@@ -3254,16 +3254,16 @@
         "JOMA",
         "JOMA - Poltergeist Tasks"
       ],
-      "requires": "|JOMA - Poltergeist|"
+      "requires": "|JOMA - Poltergeist| OR |JOMA - Poltergeist - Refocus|"
     },
     {
-      "name": "As Poltergeist, Die via your host dying",
+      "name": "As Poltergeist, Hit an Adversary with Force Fist without a Host",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Poltergeist Tasks"
       ],
-      "requires": "|JOMA - Poltergeist|"
+      "requires": "|JOMA - Poltergeist| OR |JOMA - Poltergeist - Force Fist|"
     },
     {
       "name": "As Poltergeist, Push an Adversary off an Edge with Force Fist",
@@ -3273,7 +3273,7 @@
         "JOMA - Poltergeist Tasks",
         "Final Task"
       ],
-      "requires": "|JOMA - Poltergeist|"
+      "requires": "|JOMA - Poltergeist| OR (|JOMA - Poltergeist - Refocus| AND |JOMA - Poltergeist - Force Fist|)"
     },
     {
       "name": "As Vocalist, Rupture an Adversary 3 times",
@@ -3282,7 +3282,7 @@
         "JOMA",
         "JOMA - Vocalist Tasks"
       ],
-      "requires": "|JOMA - Vocalist|"
+      "requires": "|JOMA - Vocalist| OR |JOMA - Vocalist - Rupture|"
     },
     {
       "name": "As Vocalist, Rupture two Adversaries at once",
@@ -3291,7 +3291,7 @@
         "JOMA",
         "JOMA - Vocalist Tasks"
       ],
-      "requires": "|JOMA - Vocalist|"
+      "requires": "|JOMA - Vocalist| OR |JOMA - Vocalist - Rupture|"
     },
     {
       "name": "As Vocalist, Place down both Speakers",
@@ -3300,7 +3300,7 @@
         "JOMA",
         "JOMA - Vocalist Tasks"
       ],
-      "requires": "|JOMA - Vocalist|"
+      "requires": "|JOMA - Vocalist| OR |JOMA - Vocalist - Speaker|"
     },
     {
       "name": "As Vocalist, Finish the full song (2:23)",
@@ -3309,7 +3309,7 @@
         "JOMA",
         "JOMA - Vocalist Tasks"
       ],
-      "requires": "|JOMA - Vocalist|"
+      "requires": "|JOMA - Vocalist| OR |JOMA - Vocalist - Play|"
     },
     {
       "name": "As Vocalist, Have a combo of 50",
@@ -3318,7 +3318,7 @@
         "JOMA",
         "JOMA - Vocalist Tasks"
       ],
-      "requires": "|JOMA - Vocalist|"
+      "requires": "|JOMA - Vocalist| OR |JOMA - Vocalist - Play|"
     },
     {
       "name": "As Vocalist, Make it 1 minute into the song without missing",
@@ -3327,7 +3327,7 @@
         "JOMA",
         "JOMA - Vocalist Tasks"
       ],
-      "requires": "|JOMA - Vocalist|"
+      "requires": "|JOMA - Vocalist| OR |JOMA - Vocalist - Play|"
     },
     {
       "name": "As Vocalist, Inspire 5 Allies at once",
@@ -3336,7 +3336,7 @@
         "JOMA",
         "JOMA - Vocalist Tasks"
       ],
-      "requires": "|JOMA - Vocalist|"
+      "requires": "|JOMA - Vocalist| OR |JOMA - Vocalist - Play|"
     },
     {
       "name": "As Vocalist, Play while in chase for at least 15 seconds",
@@ -3345,7 +3345,7 @@
         "JOMA",
         "JOMA - Vocalist Tasks"
       ],
-      "requires": "|JOMA - Vocalist|"
+      "requires": "|JOMA - Vocalist| OR |JOMA - Vocalist - Play|"
     },
     {
       "name": "As Vocalist, Proc an Adversary's Weakpoint with Rupture",
@@ -3354,16 +3354,16 @@
         "JOMA",
         "JOMA - Vocalist Tasks"
       ],
-      "requires": "|JOMA - Vocalist|"
+      "requires": "|JOMA - Vocalist| OR |JOMA - Vocalist - Play|"
     },
     {
-      "name": "As Vocalist, Survive a Round",
+      "name": "As Vocalist, Inspire an Ally with a speaker and your own playing",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
         "JOMA - Vocalist Tasks"
       ],
-      "requires": "|JOMA - Vocalist|"
+      "requires": "|JOMA - Vocalist| OR (|JOMA - Vocalist - Play| AND |JOMA - Vocalist - Speaker|)"
     },
     {
       "name": "As Spotter, Pull a Survivor 5 times",
