@@ -13,6 +13,7 @@
       "name": "Forsaken - Noob",
       "category": [
         "All Survivors",
+        "Survivors",
         "Forsaken",
         "Forsaken Survivors"
       ],
@@ -52,6 +53,7 @@
       "name": "Forsaken - 007n7",
       "category": [
         "All Survivors",
+        "Survivors",
         "Forsaken",
         "Forsaken Survivors"
       ],
@@ -91,6 +93,7 @@
       "name": "Forsaken - Veeronica",
       "category": [
         "All Survivors",
+        "Survivors",
         "Forsaken",
         "Forsaken Survivors"
       ],
@@ -140,6 +143,7 @@
       "name": "Forsaken - Shedletsky",
       "category": [
         "All Survivors",
+        "Survivors",
         "Forsaken",
         "Forsaken Survivors"
       ],
@@ -169,6 +173,7 @@
       "name": "Forsaken - Two Time",
       "category": [
         "All Survivors",
+        "Survivors",
         "Forsaken",
         "Forsaken Survivors"
       ],
@@ -218,6 +223,7 @@
       "name": "Forsaken - Guest 1337",
       "category": [
         "All Survivors",
+        "Survivors",
         "Forsaken",
         "Forsaken Survivors"
       ],
@@ -257,6 +263,7 @@
       "name": "Forsaken - Chance",
       "category": [
         "All Survivors",
+        "Survivors",
         "Forsaken",
         "Forsaken Survivors"
       ],
@@ -306,6 +313,7 @@
       "name": "Forsaken - Jane Doe",
       "category": [
         "All Survivors",
+        "Survivors",
         "Forsaken",
         "Forsaken Survivors"
       ],
@@ -335,6 +343,7 @@
       "name": "Forsaken - Elliot",
       "category": [
         "All Survivors",
+        "Survivors",
         "Forsaken",
         "Forsaken Survivors"
       ],
@@ -364,6 +373,7 @@
       "name": "Forsaken - Builderman",
       "category": [
         "All Survivors",
+        "Survivors",
         "Forsaken",
         "Forsaken Survivors"
       ],
@@ -403,6 +413,7 @@
       "name": "Forsaken - Dusekkar",
       "category": [
         "All Survivors",
+        "Survivors",
         "Forsaken",
         "Forsaken Survivors"
       ],
@@ -432,6 +443,7 @@
       "name": "Forsaken - Taph",
       "category": [
         "All Survivors",
+        "Survivors",
         "Forsaken",
         "Forsaken Survivors"
       ],
@@ -461,6 +473,7 @@
       "name": "Forsaken - Helperbot",
       "category": [
         "All Survivors",
+        "Survivors",
         "Forsaken",
         "Forsaken Survivors"
       ],
@@ -562,6 +575,7 @@
       "name": "JOMA - Noob",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -611,6 +625,7 @@
       "name": "JOMA - Jester",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -680,6 +695,7 @@
       "name": "JOMA - Knight",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -719,6 +735,7 @@
       "name": "JOMA - Brawler",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -768,6 +785,7 @@
       "name": "JOMA - Firefighter",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -807,6 +825,7 @@
       "name": "JOMA - Guest",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -876,6 +895,7 @@
       "name": "JOMA - Sheriff",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -935,6 +955,7 @@
       "name": "JOMA - Shielder",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -984,6 +1005,7 @@
       "name": "JOMA - Wrecker",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -1023,6 +1045,7 @@
       "name": "JOMA - Maniac",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -1062,6 +1085,7 @@
       "name": "JOMA - Sniper",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -1111,6 +1135,7 @@
       "name": "JOMA - Assistant",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -1160,6 +1185,7 @@
       "name": "JOMA - Doctor",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -1199,6 +1225,7 @@
       "name": "JOMA - Hemomancer",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -1258,6 +1285,7 @@
       "name": "JOMA - Vocalist",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -1297,6 +1325,7 @@
       "name": "JOMA - Poltergeist",
       "category": [
         "All Survivors",
+        "Survivors",
         "JOMA",
         "JOMA Survivors"
       ],
@@ -1465,21 +1494,24 @@
       "category": [
         "Traps"
       ],
-      "trap": true
+      "trap": true,
+      "count": 5
     },
     {
       "name": "Trap - Reset Trap",
       "category": [
         "Traps"
       ],
-      "trap": true
+      "trap": true,
+      "count": 3
     },
     {
       "name": "Trap - No Sprinting for 5 seconds",
       "category": [
         "Traps"
       ],
-      "trap": true
+      "trap": true,
+      "count": 5
     },
     {
       "name": "Forsaken - Noob Skin - Milestones",
@@ -2400,6 +2432,15 @@
       "filler": true
     },
     {
+      "name": "Forsaken - Veeronica Skin - Baveesta",
+      "category": [
+        "All Skins",
+        "Forsaken",
+        "Forsaken Survivor Skins"
+      ],
+      "filler": true
+    },
+    {
       "name": "Forsaken - Veeronica Skin - Mecha",
       "category": [
         "All Skins",
@@ -2463,7 +2504,7 @@
       "filler": true
     },
     {
-      "name": "Forsaken - Veeronica Skin - Moe",
+      "name": "Forsaken - Veeronica Skin - QT-Pie",
       "category": [
         "All Skins",
         "Forsaken",
@@ -3147,6 +3188,15 @@
       "filler": true
     },
     {
+      "name": "Forsaken - Two Time Skin - Tea Time",
+      "category": [
+        "All Skins",
+        "Forsaken",
+        "Forsaken Survivor Skins"
+      ],
+      "filler": true
+    },
+    {
       "name": "Forsaken - Two Time Skin - Madeline",
       "category": [
         "All Skins",
@@ -3822,6 +3872,15 @@
       "filler": true
     },
     {
+      "name": "Forsaken - Chance Skin - Miser",
+      "category": [
+        "All Skins",
+        "Forsaken",
+        "Forsaken Survivor Skins"
+      ],
+      "filler": true
+    },
+    {
       "name": "Forsaken - Chance Skin - Double Crossed",
       "category": [
         "All Skins",
@@ -3904,6 +3963,15 @@
     },
     {
       "name": "Forsaken - Chance Skin - Mysterious Sherrif",
+      "category": [
+        "All Skins",
+        "Forsaken",
+        "Forsaken Survivor Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Forsaken - Chance Skin - Beckoning Cat",
       "category": [
         "All Skins",
         "Forsaken",
@@ -5352,6 +5420,15 @@
       "filler": true
     },
     {
+      "name": "Forsaken - Builderman Skin - Cat Maniac",
+      "category": [
+        "All Skins",
+        "Forsaken",
+        "Forsaken Survivor Skins"
+      ],
+      "filler": true
+    },
+    {
       "name": "Forsaken - Builderman Skin - Y2K",
       "category": [
         "All Skins",
@@ -5488,6 +5565,15 @@
     },
     {
       "name": "Forsaken - Dusekkar Skin - Stone",
+      "category": [
+        "All Skins",
+        "Forsaken",
+        "Forsaken Survivor Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Forsaken - Dusekkar Skin - DIY",
       "category": [
         "All Skins",
         "Forsaken",
@@ -7585,6 +7671,15 @@
     },
     {
       "name": "Forsaken - Nosferatu Skin - Crow",
+      "category": [
+        "All Skins",
+        "Forsaken",
+        "Forsaken Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "Forsaken - Nosferatu Skin - Ghost",
       "category": [
         "All Skins",
         "Forsaken",

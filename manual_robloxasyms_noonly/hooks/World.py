@@ -108,6 +108,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
             if any(character in location["name"] for character in removed_characters) and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
 
+    logging.info(f"Locations Removed: {locationNamesToRemove}")
     
     for region in multiworld.regions:
         if region.player == player:
@@ -147,7 +148,8 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
                 removed_items.append(item_config.pop(item["name"], None))
     else:
         pass
-                
+
+    logging.info(f"Items Removed: {removed_items}")
     
     for item in item_table:
         if item["name"] in world.options.removed_characters.value and item["name"] not in removed_items:
