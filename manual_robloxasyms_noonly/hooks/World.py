@@ -18,6 +18,7 @@ from ..Helpers import is_option_enabled, get_option_value, format_state_prog_ite
 # calling logging.info("message") anywhere below in this file will output the message to both console and log file
 import logging
 import random
+import re
 
 ########################################################################################
 ## Order of method calls when the world generates:
@@ -58,19 +59,27 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
 
     category_table = []
     sacred_categories = [
-        "Win Button"
+        "Win Button",
+        "Forsaken Gens"
     ]
     
-    # Remove any locations if forsaken is turned off
+    # Remove any Forsaken locations if forsaken is turned off
     if not is_option_enabled(multiworld, player, "playing_forsaken"):
         for location in location_table:
             if "Forsaken" in location["category"] and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
 
+    # Remove any Joma locations if joma is turned off
     if not is_option_enabled(multiworld, player, "playing_joma"):
         for location in location_table:
             if "JOMA" in location["category"] and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
+
+    # Remove any 99sts locations if 99sts is turned off
+    if not is_option_enabled(multiworld, player, "playing_99sts"):
+            for location in location_table:
+                if "99STS" in location["category"] and location["name"] not in locationNamesToRemove:
+                    locationNamesToRemove.append(location["name"])
     
     if not getattr(multiworld, "generation_is_fake", False):
 
@@ -81,21 +90,27 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
 
         locations_to_keep = []
         for category in category_table:
+            # Set locations in the given category to none so there's no overlap
             locations_in_category = []
             for location in location_table:
                 if category in location["category"]:
+                    # Add the location to the list of the locations in said category
                     locations_in_category.append(location["name"])
                     if "Final Task" in location["category"] and get_option_value(multiworld, player, "tasks_per_character") != 11:
                         if len(locations_in_category) < get_option_value(multiworld, player, "tasks_per_character"):
+                            # if it doesn't have as many locations as is specified by the option, just use the max number
                             location_number = len(locations_in_category)
                         else:
                             location_number = get_option_value(multiworld, player, "tasks_per_character")
+                        # Choose a specified amount of locations for that category randomly
                         locations_to_keep.extend(world.random.sample(locations_in_category, location_number))
                         pass
                     elif "Final Task" in location["category"] and get_option_value(multiworld, player, "tasks_per_character") == 11:
+                        # If random for each is on, make it so each category has a random amount of locations based on how many locations are in the category
                         locations_to_keep.extend(world.random.sample(locations_in_category, world.random.randint(1, len(locations_in_category))))
                         pass
 
+        # Remove any locations that are not in locations_to_keep and not in any special categorys
         for location in location_table:
             if location["name"] not in locations_to_keep and not any(category in location["category"] for category in sacred_categories) and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
@@ -105,7 +120,8 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
         # Gensanity Amount Editing
         if get_option_value(multiworld, player, "gensanity"):
             genAmount = get_option_value(multiworld, player, "gensanity_amount")
-        
+
+        # Remove any Gensanity locatiosn that are above the option value
         for location in location_table:
             if "Forsaken Gens" not in location.get("category", []):
                 continue
@@ -139,10 +155,16 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
                 removed_items.append(item_config.pop(item["name"], None))
 
     if not is_option_enabled(multiworld, player, "playing_joma"):
+        for item in item_table:
+            if "JOMA" in item.get("category", []):
+                removed_items.append(item_config.pop(item["name"], None))
+
+    if not is_option_enabled(multiworld, player, "playing_99sts"):
             for item in item_table:
-                if "JOMA" in item.get("category", []):
+                if "99STS" in item.get("category", []):
                     removed_items.append(item_config.pop(item["name"], None))
 
+    # Remove any items with the category: Survivor if move_sanity is on, or do the opposite if it's off
     if get_option_value(multiworld, player, "move_sanity") == 0:
         for item in item_table:
             if "Moves" in item.get("category", []) and item["name"] not in removed_items:
@@ -154,8 +176,7 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     else:
         pass
 
-    logging.info(f"Items Removed: {removed_items}")
-    
+    # Remove any characters that are chosen to be removed by the option
     for item in item_table:
         if item["name"] in world.options.removed_characters.value and item["name"] not in removed_items:
             removed_items.append(item_config.pop(item["name"], None))
@@ -169,6 +190,7 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
 # The item pool before starting items are processed, in case you want to see the raw item pool at that stage
 def before_create_items_starting(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
 
+    # Edit wintoken required amount
     for location in location_table:
         if "Win " in location["name"]:
             location["requires"] = f"|Wintoken:{get_option_value(multiworld, player, "wintoken_amount")}|"
@@ -197,6 +219,11 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
             killerAmount += 1
             gamesPlayed += 1
 
+        if is_option_enabled(multiworld, player, "playing_99sts"):
+            survivorAmount += 1
+            killerAmount += 1
+            gamesPlayed += 1
+
         # Noonotes - use this template for other games
         # if is_option_enabled(multiworld, player, "enter game name")
         #    however much survivors/killers you want to increment. 
@@ -221,6 +248,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
         remove_specific_item(item_pool, character)
         multiworld.push_precollected(character)
 
+    # Change the requires of each location to require both the Survivor and their respective Moves for the location to be in logic
     if get_option_value(multiworld, player, "move_sanity") == 3:
                 for location in location_table:
                     location["requires"] = location["requires"].replace("OR", "AND")

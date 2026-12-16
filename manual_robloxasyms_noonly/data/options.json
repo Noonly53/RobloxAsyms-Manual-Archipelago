@@ -106,6 +106,13 @@
             "display_name": "Playing JOMA",
             "description": "Includes Just One More Asym in Generation, must be on for any following Options in this category.",
             "group": "JOMA"
+        },
+        "playing_99sts":{
+            "type": "Toggle",
+            "default": false,
+            "display_name": "Playing 99 Seconds to Survive",
+            "description": "Includes 99 Seconds to Survive in Generation, must be on for any following Options in this category.",
+            "group": "Forsaken"
         }
     }
 }

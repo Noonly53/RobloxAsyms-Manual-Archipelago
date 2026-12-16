@@ -1661,6 +1661,123 @@
       "progression": true
     },
     {
+      "name": "99STS - Dart",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Gulp",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Quack",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Slam",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Rocket",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Destruct",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Remedy",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Tracker",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Shine",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Murmur",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Vernon",
+      "category": [
+        "All Killers",
+        "99STS",
+        "99STS Killers"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Emory",
+      "category": [
+        "All Killers",
+        "99STS",
+        "99STS Killers"
+      ],
+      "progression": true
+    },
+    {
+      "name": "99STS - Bloom Eye",
+      "category": [
+        "All Killers",
+        "99STS",
+        "99STS Killers"
+      ],
+      "progression": true
+    },
+    {
       "name": "Trap - Use a Move or Item Immediately",
       "category": [
         "Traps"

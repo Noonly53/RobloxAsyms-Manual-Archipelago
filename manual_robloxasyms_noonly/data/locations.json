@@ -6359,6 +6359,739 @@
         "Final Task"
       ],
       "requires": "|JOMA - Flarereaver|"
+    },
+    {
+      "name": "As Dart, Dart into a Killer 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Dart Tasks"
+      ],
+      "requires": "|99STS - Dart|"
+    },
+    {
+      "name": "As Dart, Push a Killer off an Edge",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Dart Tasks"
+      ],
+      "requires": "|99STS - Dart|"
+    },
+    {
+      "name": "As Dart, Hit a Killer after Running for 5 seconds",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Dart Tasks"
+      ],
+      "requires": "|99STS - Dart|"
+    },
+    {
+      "name": "As Dart, Crash into a wall 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Dart Tasks"
+      ],
+      "requires": "|99STS - Dart|"
+    },
+    {
+      "name": "As Dart, Have a Survivor stun the killer after your crash into them",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Dart Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Dart|"
+    },
+    {
+      "name": "As Gulp, Teleport 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Gulp Tasks"
+      ],
+      "requires": "|99STS - Gulp|"
+    },
+    {
+      "name": "As Gulp, Teleport an Ally with you",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Gulp Tasks"
+      ],
+      "requires": "|99STS - Gulp|"
+    },
+    {
+      "name": "As Gulp, Teleport the Killer with you",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Gulp Tasks"
+      ],
+      "requires": "|99STS - Gulp|"
+    },
+    {
+      "name": "As Gulp, Teleport during Chase 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Gulp Tasks"
+      ],
+      "requires": "|99STS - Gulp|"
+    },
+    {
+      "name": "As Gulp, Teleport two or more Allies or Killers with you",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Gulp Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Gulp|"
+    },
+    {
+      "name": "As Quack, Have your Duck sent back at you",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Quack Tasks"
+      ],
+      "requires": "|99STS - Quack|"
+    },
+    {
+      "name": "As Quack, Hit the Killer with your duck 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Quack Tasks"
+      ],
+      "requires": "|99STS - Quack|"
+    },
+    {
+      "name": "As Quack, Swarm a Killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Quack Tasks"
+      ],
+      "requires": "|99STS - Quack|"
+    },
+    {
+      "name": "As Quack, Pick up your duck twice",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Quack Tasks"
+      ],
+      "requires": "|99STS - Quack|"
+    },
+    {
+      "name": "As Quack, Hit the Killer with your duck from a large distance",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Quack Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Quack|"
+    },
+    {
+      "name": "As Slam, Stun the Killer 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Slam Tasks"
+      ],
+      "requires": "|99STS - Slam|"
+    },
+    {
+      "name": "As Slam, Stun the killer around a corner",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Slam Tasks"
+      ],
+      "requires": "|99STS - Slam|"
+    },
+    {
+      "name": "As Slam, Stun the killer while a teammate is in chase",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Slam Tasks"
+      ],
+      "requires": "|99STS - Slam|"
+    },
+    {
+      "name": "As Slam, Stun a Killer that has protection",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Slam Tasks"
+      ],
+      "requires": "|99STS - Slam|"
+    },
+    {
+      "name": "As Slam, Stun a ragdolled killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Slam Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Slam|"
+    },
+    {
+      "name": "As Rocket, Shoot the Killer with a Rocket 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Rocket Tasks"
+      ],
+      "requires": "|99STS - Rocket|"
+    },
+    {
+      "name": "As Rocket, Shoot the Killer with a Trickshot",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Rocket Tasks"
+      ],
+      "requires": "|99STS - Rocket|"
+    },
+    {
+      "name": "As Rocket, Stun the killer by Launching yourself",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Rocket Tasks"
+      ],
+      "requires": "|99STS - Rocket|"
+    },
+    {
+      "name": "As Rocket, Shoot the Killer from a large distance",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Rocket Tasks"
+      ],
+      "requires": "|99STS - Rocket|"
+    },
+    {
+      "name": "As Rocket, Launch yourself away from a chase",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Rocket Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Rocket|"
+    },
+    {
+      "name": "As Destruct, Take a Vernon's Kneecaps",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Destruct Tasks"
+      ],
+      "requires": "|99STS - Destruct|"
+    },
+    {
+      "name": "As Destruct, Take a Killer's Move 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Destruct Tasks"
+      ],
+      "requires": "|99STS - Destruct|"
+    },
+    {
+      "name": "As Destruct, Launch a Killer with Landslide",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Destruct Tasks"
+      ],
+      "requires": "|99STS - Destruct|"
+    },
+    {
+      "name": "As Destruct, Steal a Killer's Move through a wall",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Destruct Tasks"
+      ],
+      "requires": "|99STS - Destruct|"
+    },
+    {
+      "name": "As Destruct, Steal a Killer's M1",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Destruct Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Destruct|"
+    },
+    {
+      "name": "As Remedy, Heal a Teammate 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Remedy Tasks"
+      ],
+      "requires": "|99STS - Remedy|"
+    },
+    {
+      "name": "As Remedy, Get a perfect 25 Heal",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Remedy Tasks"
+      ],
+      "requires": "|99STS - Remedy|"
+    },
+    {
+      "name": "As Remedy, Inject yourself twice",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Remedy Tasks"
+      ],
+      "requires": "|99STS - Remedy|"
+    },
+    {
+      "name": "As Remedy, Heal a Teammate in Chase",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Remedy Tasks"
+      ],
+      "requires": "|99STS - Remedy|"
+    },
+    {
+      "name": "As Remedy, Damage a Teammate",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Remedy Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Remedy|"
+    },
+    {
+      "name": "As Tracker, Bug the Killer 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Tracker Tasks"
+      ],
+      "requires": "|99STS - Tracker|"
+    },
+    {
+      "name": "As Tracker, Slow the Killer 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Tracker Tasks"
+      ],
+      "requires": "|99STS - Tracker|"
+    },
+    {
+      "name": "As Tracker, Mine the Killer 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Tracker Tasks"
+      ],
+      "requires": "|99STS - Tracker|"
+    },
+    {
+      "name": "As Tracker, Overload the Killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Tracker Tasks"
+      ],
+      "requires": "|99STS - Tracker|"
+    },
+    {
+      "name": "As Tracker, Have 5 of your traps destroyed",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Tracker Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Tracker|"
+    },
+    {
+      "name": "As Shine, Block damage for teammates 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Shine Tasks"
+      ],
+      "requires": "|99STS - Shine|"
+    },
+    {
+      "name": "As Shine, Have your lantern broken",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Shine Tasks"
+      ],
+      "requires": "|99STS - Shine|"
+    },
+    {
+      "name": "As Shine, Soulrend the Killer 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Shine Tasks"
+      ],
+      "requires": "|99STS - Shine|"
+    },
+    {
+      "name": "As Shine, Block a teammate with Intercession",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Shine Tasks"
+      ],
+      "requires": "|99STS - Shine|"
+    },
+    {
+      "name": "As Shine, Hit a Killer with Retribution",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Shine Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Shine|"
+    },
+    {
+      "name": "As Murmur, Parry the Killer 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Murmur Tasks"
+      ],
+      "requires": "|99STS - Murmur|"
+    },
+    {
+      "name": "As Murmur, Stun the killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Murmur Tasks"
+      ],
+      "requires": "|99STS - Murmur|"
+    },
+    {
+      "name": "As Murmur, Have the killer stunned while their Silenced",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Murmur Tasks"
+      ],
+      "requires": "|99STS - Murmur|"
+    },
+    {
+      "name": "As Murmur, Block an Attack for a Teammate",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Murmur Tasks"
+      ],
+      "requires": "|99STS - Murmur|"
+    },
+    {
+      "name": "As Murmur, Parry the killer 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Murmur Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Murmur|"
+    },
+    {
+      "name": "As Vernon, Kill a Survivor with Kneecaps",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Kill a Tracker",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Have 3 Survivors Marked at once",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Settle the Score with a Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Mark 2 or more Survivors by de-cloaking",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Hit a Survivor with Blink 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Mark 3 or more Survivors with One-Way Ticket in one use",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Kill a Survivor with Blink",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Blind a Survivor by Cloaking",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Vernon, Hit 2 or more Survivors with one Kneecaps use",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Vernon Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Vernon|"
+    },
+    {
+      "name": "As Emory, Kill a Survivor with Reverie",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Kill a Survivor with Lullaby",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Hit 3 or more survivors with one Unwind usage",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Bring 2 or more Survivors into the Hereafter at once",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Kill a Survivor in the Hereafter",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Kill a Survivor inside of your void",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Hit 2 or more Survivors with one Lullaby usage",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Have a Survivor escape the Hereafter",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Kill 5 Survivors",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Emory, Charge into a Survivor around a corner with Everie",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
+      "name": "As Bloom Eye, Kill a Survivor with damage over time",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Dropkick a Survivor 2 times",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Trap a Survivor with your lanter",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Trap a Survivor with Sow 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Activate Lethality 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Kill a Survivor with Full Blossom",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Have your Minions deal damage to a Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Kill a Shine",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Hit two or more Survivors with one Full Blossom",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Trap two or more Survivors with one Lantern",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Bloom Eye|"
     }
   ]
 }
