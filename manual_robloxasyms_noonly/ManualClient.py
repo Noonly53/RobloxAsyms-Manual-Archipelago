@@ -772,7 +772,7 @@ class ManualContext(SuperContext):
                 tracker_panel.bind(minimum_height=tracker_panel.setter('height'))
 
                 # Since items_received is not available on connect, don't bother building item labels here
-                for item_category in sorted(self.listed_items.keys()):
+                for item_category in sorted(self.listed_items.keys(), key=lambda c: (c != "(No Category)", not c.startswith("All "), c)):
                     category_tree = tracker_panel.add_node(
                         TreeViewLabel(text = "%s (%s)" % (item_category, len(self.listed_items[item_category])))
                     )
