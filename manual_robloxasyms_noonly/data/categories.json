@@ -6,11 +6,7 @@
         "hidden": true
     },
     "Forsaken Gens": {
-        "hidden": true,
-        "yaml_option": ["gensanity"],
-        "show_if_option": [
-            "gensanity"
-        ]
+        "hidden": true
     },
     "Final Task": {
         "hidden": true
@@ -32,6 +28,11 @@
     "Forsaken Killers": {
         "show_if_option": [
             "playing_forsaken"
+        ]
+    },
+    "Forsaken Maps": {
+        "show_if_option": [
+            "gensanity"
         ]
     },
     "Forsaken Survivor Skins": {

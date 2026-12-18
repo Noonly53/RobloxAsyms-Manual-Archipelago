@@ -44,6 +44,28 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     This is the earliest hook called during generation, before anything else is done.
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
+
+    games = {
+        {
+            "name": "Forsaken",
+            "option": get_option_value(multiworld, player, "playing_forsaken"),
+            "survivoramount": 1,
+            "killeramount": 1
+        },
+        {
+            "name": "JOMA",
+            "option": get_option_value(multiworld, player, "playing_joma"),
+            "survivoramount": 2,
+            "killeramount": 1
+        },
+        {
+            "name": "99STS",
+            "option": get_option_value(multiworld, player, "playing_99sts"),
+            "survivoramount": 1,
+            "killeramount": 0
+        }
+    }
+
     pass
 
 # Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.
@@ -61,24 +83,14 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     sacred_categories = [
         "Win Button",
         "Forsaken Gens"
-    ]
+    ] # These categories will not be included in the category_table, therefore they will not be randomized if a location has any of these categories
     
-    # Remove any Forsaken locations if forsaken is turned off
-    if not is_option_enabled(multiworld, player, "playing_forsaken"):
-        for location in location_table:
-            if "Forsaken" in location["category"] and location["name"] not in locationNamesToRemove:
-                locationNamesToRemove.append(location["name"])
 
-    # Remove any Joma locations if joma is turned off
-    if not is_option_enabled(multiworld, player, "playing_joma"):
-        for location in location_table:
-            if "JOMA" in location["category"] and location["name"] not in locationNamesToRemove:
-                locationNamesToRemove.append(location["name"])
-
-    # Remove any 99sts locations if 99sts is turned off
-    if not is_option_enabled(multiworld, player, "playing_99sts"):
+    # Remove any location relating to a game if that said game is turned off
+    for game in games:
+        if not game["option"]:
             for location in location_table:
-                if "99STS" in location["category"] and location["name"] not in locationNamesToRemove:
+                if game["name"] in location["category"] and location["name"] not in locationNamesToRemove:
                     locationNamesToRemove.append(location["name"])
     
     if not getattr(multiworld, "generation_is_fake", False):
@@ -150,39 +162,33 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     
     removed_items = []
     
-    if not is_option_enabled(multiworld, player, "playing_forsaken"):
-        for item in item_table:
-            if "Forsaken" in item.get("category", []):
-                removed_items.append(item_config.pop(item["name"], None))
-
-    if not is_option_enabled(multiworld, player, "playing_joma"):
-        for item in item_table:
-            if "JOMA" in item.get("category", []):
-                removed_items.append(item_config.pop(item["name"], None))
-
-    if not is_option_enabled(multiworld, player, "playing_99sts"):
+    # Remove any item relating to a game if said game is turned off
+    for game in games:
+        if not game["option"]:
             for item in item_table:
-                if "99STS" in item.get("category", []):
-                    removed_items.append(item_config.pop(item["name"], None))
+                if game["name"] in item.get("category", []):
+                    item_config.pop(item["name"], None)
+                    removed_items.append(item["name"])
 
     # Remove any items with the category: Survivor if move_sanity is on, or do the opposite if it's off
     if get_option_value(multiworld, player, "move_sanity") == 0:
         for item in item_table:
             if "Moves" in item.get("category", []) and item["name"] not in removed_items:
-                removed_items.append(item_config.pop(item["name"], None))
+                item_config.pop(item["name"], None)
+                removed_items.append(item["name"])
     elif get_option_value(multiworld, player, "move_sanity") == 1:
         for item in item_table:
             if "Survivors" in item.get("category", []) and item["name"] not in removed_items:
-                removed_items.append(item_config.pop(item["name"], None))
+                item_config.pop(item["name"], None)
+                removed_items.append(item["name"])
     else:
         pass
 
     # Remove any characters that are chosen to be removed by the option
     for item in item_table:
-        if item["name"] in world.options.removed_characters.value and item["name"] not in removed_items:
-            removed_items.append(item_config.pop(item["name"], None))
         if any(character in item["name"] for character in world.options.removed_characters.value) and item["name"] not in removed_items:
-            removed_items.append(item_config.pop(item["name"], None))
+            item_config.pop(item["name"], None)
+            removed_items.append(item["name"])
             
     item_config["Wintoken"] = world.options.wintoken_amount.value + 5
     
@@ -210,20 +216,11 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
         killerAmount = 0
         gamesPlayed = 0
 
-        if is_option_enabled(multiworld, player, "playing_forsaken"):
-            survivorAmount += 1
-            killerAmount += 1
-            gamesPlayed += 1
-
-        if is_option_enabled(multiworld, player, "playing_joma"):
-            survivorAmount += 1
-            killerAmount += 1
-            gamesPlayed += 1
-
-        if is_option_enabled(multiworld, player, "playing_99sts"):
-            survivorAmount += 1
-            killerAmount += 1
-            gamesPlayed += 1
+        for game in games:
+            if game["option"]:
+                survivorAmount += game["survivoramount"]
+                killerAmount += game["killeramount"]
+                gamesPlayed += 1
 
         # Noonotes - use this template for other games
         # if is_option_enabled(multiworld, player, "enter game name")
