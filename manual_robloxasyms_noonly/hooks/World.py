@@ -53,6 +53,18 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
             "killeramount": 1
         },
         {
+            "name": "DoD",
+            "option": get_option_value(multiworld, player, "playing_dod"),
+            "survivoramount": 1,
+            "killeramount": 1
+        },
+        {
+            "name": "OM",
+            "option": get_option_value(multiworld, player, "playing_om"),
+            "survivoramount": 1,
+            "killeramount": 1
+        },
+        {
             "name": "JOMA",
             "option": get_option_value(multiworld, player, "playing_joma"),
             "survivoramount": 2,

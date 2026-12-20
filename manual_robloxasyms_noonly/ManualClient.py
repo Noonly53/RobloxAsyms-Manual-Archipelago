@@ -215,18 +215,17 @@ class ManualContext(SuperContext):
         name = self.location_names.lookup_in_game(id)
         return self.get_location_by_name(name)
 
-    def get_location_display_name(self, id) -> str:
-        """The name shown on the location's button: its "name_fun" if it has one, otherwise its real name."""
-        real_name = self.location_names.lookup_in_game(id)
-        fun_name = self.get_location_by_name(real_name).get("name_fun")
-        return fun_name if isinstance(fun_name, str) and fun_name.strip() else real_name
+    def get_location_desc(self, id) -> str:
+        """The location's "desc" from locations.json (what you actually have to do), or "" if it has none."""
+        desc = self.get_location_by_id(id).get("desc")
+        return desc.strip() if isinstance(desc, str) else ""
 
     def location_matches_search(self, id) -> bool:
-        """True if there's no search, or if the search text is in the location's real name or its fun name."""
+        """True if there's no search, or if the search text is in the location's name or its desc."""
         if not self.search_term:
             return True
         term = self.search_term.lower()
-        return term in self.location_names.lookup_in_game(id).lower() or term in self.get_location_display_name(id).lower()
+        return term in self.location_names.lookup_in_game(id).lower() or term in self.get_location_desc(id).lower()
 
     def get_item_by_name(self, name):
         item = self.item_table.get(name)
@@ -405,7 +404,7 @@ class ManualContext(SuperContext):
         class TreeViewButton(Button, TreeViewNode):
             victory: bool = False
             id: int = None
-            real_name: str = None  # the location's real name, when the button shows a fun name instead
+            desc: str = None  # the location's "desc", shown in the hover tooltip
 
         class TreeViewScrollView(ScrollView, TreeViewNode):
             pass
@@ -634,8 +633,8 @@ class ManualContext(SuperContext):
                 self.set_mouse_pos(window, pos)
                 self.schedule_location_tooltip()
 
-            # --- hover tooltip for fun-named locations ---
-            TOOLTIP_DELAY = 0.6  # seconds the mouse has to rest on a location before its real name shows
+            # --- hover tooltip showing a location's "desc" ---
+            TOOLTIP_DELAY = 0.6  # seconds the mouse has to rest on a location before its desc shows
 
             def schedule_location_tooltip(self):
                 self.hide_location_tooltip()
@@ -671,8 +670,8 @@ class ManualContext(SuperContext):
                 if self.are_top_controls_at_mouse_pos():
                     return
                 btn = self.get_location_button_at_mouse_pos()
-                if not btn or not btn.real_name:
-                    return  # only fun-named locations get a tooltip
+                if not btn or not btn.desc:
+                    return  # only locations with a desc get a tooltip
 
                 tooltip = getattr(self, "_tooltip", None)
                 if tooltip is None:
@@ -691,11 +690,11 @@ class ManualContext(SuperContext):
                     self._tooltip = tooltip
 
                 max_width = dp(420)
-                tooltip.text = btn.real_name
+                tooltip.text = btn.desc
                 tooltip.text_size = (None, None)
                 tooltip.texture_update()
                 if tooltip.texture_size[0] > max_width:
-                    tooltip.text_size = (max_width - dp(16), None)  # wrap long names
+                    tooltip.text_size = (max_width - dp(16), None)  # wrap long descriptions
                     tooltip.texture_update()
                 tooltip.size = tooltip.texture_size
 
@@ -849,10 +848,10 @@ class ManualContext(SuperContext):
 
                 if abs(loc_sorting) == SortingOrderLoc.alphabetical:
                     for category in self.listed_locations:
-                        self.listed_locations[category].sort(key=self.ctx.get_location_display_name, reverse=loc_sorting < 0)
+                        self.listed_locations[category].sort(key=self.ctx.location_names.lookup_in_game, reverse=loc_sorting < 0)
                 elif abs(loc_sorting) == SortingOrderLoc.custom:
                     for category in self.listed_locations:
-                        self.listed_locations[category].sort(key=lambda i: self.ctx.get_location_by_id(i).get("sort-key", self.ctx.get_location_display_name(i)), \
+                        self.listed_locations[category].sort(key=lambda i: self.ctx.get_location_by_id(i).get("sort-key", self.ctx.get_location_by_id(i).get("name", "")), \
                             reverse=loc_sorting < 0)
 
                 elif abs(loc_sorting) == SortingOrderLoc.natural:
@@ -861,7 +860,7 @@ class ManualContext(SuperContext):
                         return int(text) if text.isdigit() else text.lower()
 
                     def alphanum_key(i):
-                        name = strip_articles(self.ctx.get_location_display_name(i))
+                        name = strip_articles(self.ctx.get_location_by_id(i).get("name", ""))
 
                         return [convert(c) for c in re.split('([0-9]+)', self.ctx.get_location_by_id(i).get("sort-key", name))]
 
@@ -911,13 +910,10 @@ class ManualContext(SuperContext):
                     category_scroll.add_widget(category_layout)
 
                     for location_id in self.listed_locations[location_category]:
-                        real_name = self.ctx.location_names.lookup_in_game(location_id)
-                        display_name = self.ctx.get_location_display_name(location_id)
-                        location_button = TreeViewButton(text=display_name, size_hint=(None, None), height=30, width=400)
+                        location_button = TreeViewButton(text=self.ctx.location_names.lookup_in_game(location_id), size_hint=(None, None), height=30, width=400)
                         location_button.bind(on_release=lambda *args, loc_id=location_id: self.location_button_callback(loc_id, *args))
                         location_button.id = location_id
-                        if display_name != real_name:
-                            location_button.real_name = real_name  # shown in the hover tooltip
+                        location_button.desc = self.ctx.get_location_desc(location_id) or None  # shown in the hover tooltip
                         self.location_buttons.append(location_button)
                         category_layout.add_widget(location_button)
 
@@ -1157,7 +1153,7 @@ class ManualContext(SuperContext):
                                 for location_button in category_grid.children:
                                     if type(location_button) is TreeViewButton:
                                         # should only be true for the victory location button, which has different text
-                                        if (location_button.real_name or location_button.text) not in (self.ctx.location_table or AutoWorldRegister.world_types[self.ctx.game].location_name_to_location):
+                                        if location_button.text not in (self.ctx.location_table or AutoWorldRegister.world_types[self.ctx.game].location_name_to_location):
                                             # if the player is searching for text and the location name doesn't contain it, hide and disable it
                                             if self.ctx.search_term and not self.ctx.search_term.lower() in location_button.text.lower():
                                                 hide_button_during_search(location_button)
@@ -1180,13 +1176,13 @@ class ManualContext(SuperContext):
 
                                         was_reachable = False
 
-                                        if (location_button.real_name or location_button.text) in self.ctx.tracker_reachable_locations:
+                                        if location_button.text in self.ctx.tracker_reachable_locations:
                                             location_button.background_color = self.ctx.colors['location_in_logic']
                                             was_reachable = True
                                         else:
                                             location_button.background_color = self.ctx.colors['location_default']
 
-                                        # if the player is searching for text and neither the real nor the fun name contains it, hide and disable it
+                                        # if the player is searching for text and neither the name nor the desc contains it, hide and disable it
                                         if location_button.id is not None and not self.ctx.location_matches_search(location_button.id):
                                             hide_button_during_search(location_button)
                                         else:

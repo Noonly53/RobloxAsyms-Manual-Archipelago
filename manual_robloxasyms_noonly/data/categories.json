@@ -11,6 +11,12 @@
     "Final Task": {
         "hidden": true
     },
+    "DoD": {
+        "hidden": true
+    },
+    "OM": {
+        "hidden": true
+    },
     "JOMA": {
         "hidden": true
     },
@@ -43,6 +49,31 @@
     "Forsaken Killer Skins": {
         "show_if_option": [
             "playing_forsaken"
+        ]
+    },
+    "DoD Moves": {
+        "show_if_option": [
+            "playing_dod"
+        ]
+    },
+    "DoD Killers": {
+        "show_if_option": [
+            "playing_dod"
+        ]
+    },
+    "OM Survivors": {
+        "show_if_option": [
+            "playing_om"
+        ]
+    },
+    "OM Executioners": {
+        "show_if_option": [
+            "playing_om"
+        ]
+    },
+    "OM Executioner Variants": {
+        "show_if_option": [
+            "playing_om"
         ]
     },
     "JOMA Survivors": {

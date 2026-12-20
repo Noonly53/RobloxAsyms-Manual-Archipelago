@@ -101,6 +101,20 @@
             "description": "How many Generators per map should count as Checks",
             "group": "Forsaken"
         },
+        "playing_dod":{
+            "type": "Toggle",
+            "default": false,
+            "display_name": "Playing DoD",
+            "description": "Includes Die of Death in Generation, must be on for any following Options in this category.",
+            "group": "DoD"
+        },
+        "playing_om":{
+            "type": "Toggle",
+            "default": false,
+            "display_name": "Playing Outcome Memories",
+            "description": "Includes Outcome Memories in Generation, must be on for any following Options in this category.",
+            "group": "OM"
+        },
         "playing_joma":{
             "type": "Toggle",
             "default": false,

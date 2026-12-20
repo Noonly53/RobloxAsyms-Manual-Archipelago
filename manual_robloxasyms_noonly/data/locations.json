@@ -3922,7 +3922,8 @@
       "requires": "|OM - Tails| OR |OM - Tails - Laser Cannon - Default|"
     },
     {
-      "name": "As Tails, Use a full Glide charge, then fall further than you flew",
+      "name": "As Tails, [Insert Kratos Falling Meme]",
+      "desc": "As Tails, Use a full Glide charge, then fall further than you flew",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -3946,7 +3947,7 @@
         "OM",
         "OM - Tails Tasks"
       ],
-      "requires": "|OM - Tails| OR (|OM - Tails - Laser Cannon| AND |OM - Tails - Glide|)"
+      "requires": "|OM - Tails| OR (|OM - Tails - Laser Cannon - Default| AND |OM - Tails - Glide|)"
     },
     {
       "name": "As Tails, Go under a structure, then land on top of it",
@@ -4373,7 +4374,7 @@
         "OM",
         "OM - Metal Sonic Tasks"
       ],
-      "requires": "|OM - Metal Sonic| OR (|OM - Metal Sonic - Destructive Charge| OR |OM - Metal Sonic - Self-Repair|)"
+      "requires": "|OM - Metal Sonic| OR (|OM - Metal Sonic - Destructive Charge| OR |OM - Metal Sonic - Self Repair|)"
     },
     {
       "name": "As Metal Sonic, Stun near the start of Destructive Charge",
@@ -4621,7 +4622,7 @@
       "requires": "|OM - Blaze| OR |OM - Blaze - Burning Javelin / Sol Flame|"
     },
     {
-      "name": "As Blaze, Burn the Executioner into a corner with Sol Flame",
+      "name": "As Blaze, Dodge an Attack with Sol Flame I-Frames",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -4649,7 +4650,7 @@
       "requires": "|OM - 2011X|"
     },
     {
-      "name": "As 2011X, Stom a Metal Sonic into the Ground with Charge",
+      "name": "As 2011X, Stomp a Metal Sonic into the Ground with Charge",
       "region": "Killer Tasks",
       "category": [
         "OM",
@@ -4658,7 +4659,8 @@
       "requires": "|OM - 2011X|"
     },
     {
-      "name": "As 2011X, Stom a Metal Sonic into the Ground with Charge",
+      "name": "As 2011X, Dodge with Invisibility, God's Trickery, or Entering Rage",
+      "name_fun": "As 2011X, Dodge a Stun",
       "region": "Killer Tasks",
       "category": [
         "OM",
@@ -4667,7 +4669,7 @@
       "requires": "|OM - 2011X|"
     },
     {
-      "name": "As 2011X, kill a Survivor to Charge",
+      "name": "As 2011X, Kill a Survivor to Charge",
       "region": "Killer Tasks",
       "category": [
         "OM",
@@ -4694,7 +4696,7 @@
       "requires": "|OM - 2011X|"
     },
     {
-      "name": "As 2011X, Give the Survivors false hope and activate Rage just before the Ring opens",
+      "name": "As 2011X, Kill or Down 2+ Survivors in Rage Mode",
       "region": "Killer Tasks",
       "category": [
         "OM",
@@ -4703,7 +4705,7 @@
       "requires": "|OM - 2011X|"
     },
     {
-      "name": "As 2011X, Give the Survivors false hope and activate Rage just before the Ring opens",
+      "name": "As 2011X, Kill a Survivor before entering Rage Mode",
       "region": "Killer Tasks",
       "category": [
         "OM",
@@ -4712,7 +4714,7 @@
       "requires": "|OM - 2011X|"
     },
     {
-      "name": "As 2011X, Purposly take a Stun to get Rage meter progress",
+      "name": "As 2011X, Purposly take a Stun to get Rage Meter progress",
       "region": "Killer Tasks",
       "category": [
         "OM",
@@ -4749,7 +4751,8 @@
       "requires": "|OM - Kolossos|"
     },
     {
-      "name": "As Kolossos, Grab a Survivor using a Counter and Bash them when it ends (Seriously tho, WHY can Kolossos do this???)",
+      "name": "As Kolossos, Grab a Survivor using a Counter and Bash them when it ends",
+      "desc": "(Seriously tho, WHY can Kolossos do this???)",
       "region": "Killer Tasks",
       "category": [
         "OM",
@@ -4776,7 +4779,8 @@
       "requires": "|OM - Kolossos|"
     },
     {
-      "name": "As Kolossos, Block a Stun while Stunned",
+      "name": "As Kolossos, Land a Charge out of nowhere",
+      "desc": "Start a Charge while out of sight, and imaple a survivor",
       "region": "Killer Tasks",
       "category": [
         "OM",
@@ -4794,7 +4798,8 @@
       "requires": "|OM - Kolossos|"
     },
     {
-      "name": "As Kolossos, 'Heal' a Survivor with Charge (Charge cannot kill, instead sets health at 5 if 'kills')",
+      "name": "As Kolossos, 'Heal' a Survivor with Charge",
+      "desc": "Charge cannot kill, instead sets health at 5 if it would have killed",
       "region": "Killer Tasks",
       "category": [
         "OM",
@@ -4803,7 +4808,8 @@
       "requires": "|OM - Kolossos|"
     },
     {
-      "name": "As Kolossos, 'Heal' a Survivor with Charge (Charge cannot kill, instead sets health at 5 if 'kills')",
+      "name": "As Kolossos, Resist the Urge to Bash a grabbed survivor",
+      "desc": "Do not do it! Do not even think about Bashing them",
       "region": "Killer Tasks",
       "category": [
         "OM",
@@ -4876,7 +4882,8 @@
       "requires": "|OM - Tripwire|"
     },
     {
-      "name": "As Tripwire, Have 2 S.T.E.P. Mines go off in quick succession",
+      "name": "As Tripwire, Place a S.T.E.P. Mine in a Tight Hallway",
+      "desc": "Such that the best way to get past it is to jump over it",
       "region": "Killer Tasks",
       "category": [
         "OM",
