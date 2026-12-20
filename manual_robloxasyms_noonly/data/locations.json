@@ -4660,7 +4660,7 @@
     },
     {
       "name": "As 2011X, Dodge with Invisibility, God's Trickery, or Entering Rage",
-      "name_fun": "As 2011X, Dodge a Stun",
+      "desc": "As 2011X, Dodge a Stun",
       "region": "Killer Tasks",
       "category": [
         "OM",

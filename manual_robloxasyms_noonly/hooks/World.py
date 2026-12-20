@@ -39,13 +39,13 @@ import re
 def hook_get_filler_item_name(world: World, multiworld: MultiWorld, player: int) -> str | bool:
     return False
 
-def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> None:
+def get_games(multiworld: MultiWorld, player: int) -> list[dict]:
     """
-    This is the earliest hook called during generation, before anything else is done.
-    Use it to check or modify incompatible options, or to set up variables for later use.
+    Which games this player has turned on. Built fresh each time instead of once in before_generate_early,
+    because Universal Tracker only applies the real options from slot data AFTER before_generate_early runs
+    (so a list built there would have every game turned off), and so two players of this game don't share one list.
     """
-    global games
-    games = [
+    return [
         {
             "name": "Forsaken",
             "option": get_option_value(multiworld, player, "playing_forsaken"),
@@ -77,6 +77,13 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
             "killeramount": 0
         }
     ]
+
+def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> None:
+    """
+    This is the earliest hook called during generation, before anything else is done.
+    Use it to check or modify incompatible options, or to set up variables for later use.
+    """
+    # the games list is built by get_games() wherever it's needed, so it always uses this player's final options
     
     pass
 
@@ -99,7 +106,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     
 
     # Remove any location relating to a game if that said game is turned off
-    for game in games:
+    for game in get_games(multiworld, player):
         if not game["option"]:
             for location in location_table:
                 if game["name"] in location["category"] and location["name"] not in locationNamesToRemove:
@@ -175,7 +182,7 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     removed_items = []
     
     # Remove any item relating to a game if said game is turned off
-    for game in games:
+    for game in get_games(multiworld, player):
         if not game["option"]:
             for item in item_table:
                 if game["name"] in item.get("category", []):
@@ -228,7 +235,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
         killerAmount = 0
         gamesPlayed = 0
 
-        for game in games:
+        for game in get_games(multiworld, player):
             if game["option"]:
                 survivorAmount += game["survivoramount"]
                 killerAmount += game["killeramount"]

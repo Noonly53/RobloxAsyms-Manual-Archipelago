@@ -406,6 +406,11 @@ class ManualContext(SuperContext):
             id: int = None
             desc: str = None  # the location's "desc", shown in the hover tooltip
 
+            def fit_width(self):
+                """At least the usual 400 wide, but wider when the text needs it so long names don't spill off the edges."""
+                self.texture_update()
+                self.width = max(dp(400), self.texture_size[0] + dp(24))
+
         class TreeViewScrollView(ScrollView, TreeViewNode):
             pass
 
@@ -651,17 +656,17 @@ class ManualContext(SuperContext):
                     # skip buttons that aren't on screen: collapsed category, other tab, hidden by search
                     if btn.get_root_window() is None or btn.disabled or btn.opacity == 0:
                         continue
-                    if not btn.collide_point(*btn.to_widget(*pos)):
-                        continue
-                    # the button may be scrolled out of view inside a scroll area, so the mouse must be inside every scroll area around it too
-                    parent = btn.parent
-                    visible = True
-                    while parent is not None and parent is not Window:
-                        if isinstance(parent, ScrollView) and not parent.collide_point(*parent.to_widget(*pos)):
-                            visible = False
-                            break
-                        parent = parent.parent
-                    if visible:
+                    # the mouse must be on the button, and inside every scroll area around it (the button may be scrolled out of view).
+                    # each widget's position is measured in its parent's coordinates, and ScrollViews shift those, so convert per parent
+                    widget = btn
+                    under_mouse = True
+                    while widget is not None and widget.parent is not None and widget.parent is not widget:
+                        if widget is btn or isinstance(widget, ScrollView):
+                            if not widget.collide_point(*widget.parent.to_widget(*pos)):
+                                under_mouse = False
+                                break
+                        widget = widget.parent
+                    if under_mouse:
                         return btn
                 return None
 
@@ -914,6 +919,7 @@ class ManualContext(SuperContext):
                         location_button.bind(on_release=lambda *args, loc_id=location_id: self.location_button_callback(loc_id, *args))
                         location_button.id = location_id
                         location_button.desc = self.ctx.get_location_desc(location_id) or None  # shown in the hover tooltip
+                        location_button.fit_width()
                         self.location_buttons.append(location_button)
                         category_layout.add_widget(location_button)
 
@@ -925,6 +931,7 @@ class ManualContext(SuperContext):
                         victory_text = "VICTORY! (seed finished)" if victory_location["name"] == "__Manual Game Complete__" else "GOAL: " + victory_location["name"]
                         location_button = TreeViewButton(text=victory_text, size_hint=(None, None), height=dp(30), width=dp(400))
                         location_button.victory = True
+                        location_button.fit_width()
                         location_button.bind(on_release=self.victory_button_callback)
                         category_layout.add_widget(location_button)
 
@@ -1138,7 +1145,7 @@ class ManualContext(SuperContext):
 
                                 # since victory is handled more briefly below, need to pull show/hide into functions here to reuse
                                 def show_button_during_search(btn: TreeViewButton):
-                                    btn.width = dp(400)
+                                    btn.fit_width()
                                     btn.height = dp(30)
                                     btn.opacity = 1
                                     btn.disabled = False
