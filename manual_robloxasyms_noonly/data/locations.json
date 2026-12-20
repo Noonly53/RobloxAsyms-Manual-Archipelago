@@ -3822,7 +3822,7 @@
       "requires": "|Forsaken - Robloxian Highschool|"
     },
     {
-      "name": "As Sonic, Replenish your Dodge Meter after it hits 0",
+      "name": "As Sonic, Max out your Dodge Meter after it hits 0",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -3876,7 +3876,7 @@
       "requires": "|OM - Sonic| OR |OM - Sonic - Peelout|"
     },
     {
-      "name": "As Sonic, Pick up 3 Survivors with one Peelout",
+      "name": "As Sonic, Pick up a Survivor While they are using an ability",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -3913,7 +3913,7 @@
       "requires": "|OM - Sonic| OR |OM - Sonic - Peelout|"
     },
     {
-      "name": "As Tails, Push the Executioner back a fair distance with Laser Cannon",
+      "name": "As Tails, Push the Executioner back a large distance with Laser Cannon",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -3931,7 +3931,7 @@
       "requires": "|OM - Tails| OR |OM - Tails - Glide|"
     },
     {
-      "name": "As Tails, Stun the Executioner with both Laser Cannon varients in one round",
+      "name": "As Tails, Stun the Executioner twice with both Laser Cannon varients in one round",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -3940,7 +3940,7 @@
       "requires": "|OM - Tails| OR (|OM - Tails - Laser Cannon - Default| AND |OM - Tails - Laser Cannon - Burst|)"
     },
     {
-      "name": "As Tails, Glide to a vantage point and stun the Executioner",
+      "name": "As Tails, Glide to a Vantage Point and stun the Executioner",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -4022,7 +4022,7 @@
       "requires": "|OM - Knuckles| OR |OM - Knuckles - Punch|"
     },
     {
-      "name": "As Knuckles, Slam the ground and cause the Executioner to roll off a Edge",
+      "name": "As Knuckles, Slam the ground and cause the Executioner to roll off an Edge",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -4085,7 +4085,7 @@
       "requires": "|OM - Knuckles| OR |OM - Knuckles - Punch|"
     },
     {
-      "name": "As Knuckles, Counter the Executioner shortly after it gets off cooldown",
+      "name": "As Knuckles, Counter the Executioner shortly after Counter gets off cooldown",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -4095,7 +4095,7 @@
       "requires": "|OM - Knuckles| OR |OM - Knuckles - Counter|"
     },
     {
-      "name": "As Amy, Bounce off the Executioner",
+      "name": "As Amy, Bounce off the Executioner with Hammer",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -4104,7 +4104,7 @@
       "requires": "|OM - Amy| OR |OM - Amy - Hammer|"
     },
     {
-      "name": "As Amy, Bounce off the floor to escape chase",
+      "name": "As Amy, Bounce off the floor to get to a Vantage Point",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -4140,7 +4140,7 @@
       "requires": "|OM - Amy| OR |OM - Amy - Hammer Throw|"
     },
     {
-      "name": "As Amy, Hit the Executioner with Hammer Throw with The Moon active",
+      "name": "As Amy, Daze the Executioner with Hammer Throw with The Moon active",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -4230,7 +4230,7 @@
       "requires": "|OM - Cream| OR |OM - Cream - Dash|"
     },
     {
-      "name": "As Cream, Bonk a Survivor off an Edge and stare them down as/after they fall.",
+      "name": "As Cream, Bonk a Survivor off an Edge and stare them down as/after they fall",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -4239,7 +4239,7 @@
       "requires": "|OM - Cream| OR |OM - Cream - Dash|"
     },
     {
-      "name": "As Cream, Bonk a Survivor to tell them to leave your Heal.",
+      "name": "As Cream, Bonk a Survivor to tell them to leave your Heal",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -4257,7 +4257,7 @@
       "requires": "|OM - Cream| OR (|OM - Cream - Dash| OR |OM - Cream - Heal|)"
     },
     {
-      "name": "As Cream, Be rescued by another Survivor (Or zeus... y'know).",
+      "name": "As Cream, Be rescued by another Survivor (Or Zeus... y'know)",
       "region": "Survivor Tasks",
       "category": [
         "OM",
