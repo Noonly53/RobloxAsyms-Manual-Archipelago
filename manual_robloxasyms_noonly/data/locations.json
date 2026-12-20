@@ -38,7 +38,7 @@
       "requires": "|Forsaken - Noob| OR |Forsaken - Noob - Bloxy Cola|"
     },
     {
-      "name": "As Noob, Push the Killer off an edge by leaving Slateskin Potion early",
+      "name": "As Noob, Push the Killer off an Edge by leaving Slateskin Potion early",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -493,7 +493,7 @@
       "requires": "|Forsaken - Guest 1337| OR |Forsaken - Guest 1337 - Punch|"
     },
     {
-      "name": "As Guest 1337, Charge the Killer off an edge",
+      "name": "As Guest 1337, Charge the Killer off an Edge",
       "region": "Survivor Tasks",
       "category": [
         "Forsaken",
@@ -3822,7 +3822,1189 @@
       "requires": "|Forsaken - Robloxian Highschool|"
     },
     {
-      "name": "As Noob, Push an Adversary off an edge 5 times",
+      "name": "As Sonic, Replenish your Dodge Meter after it hits 0",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Sonic Tasks"
+      ],
+      "requires": "|OM - Sonic| OR |OM - Sonic - Dropdash|"
+    },
+    {
+      "name": "As Sonic, Land a full Dropdash combo 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Sonic Tasks"
+      ],
+      "requires": "|OM - Sonic| OR |OM - Sonic - Dropdash|"
+    },
+    {
+      "name": "As Sonic, Send an Executioner off a ledge with Dropdash",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Sonic Tasks"
+      ],
+      "requires": "|OM - Sonic| OR |OM - Sonic - Dropdash|"
+    },
+    {
+      "name": "As Sonic, Save a Survivor from chase with Peelout",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Sonic Tasks"
+      ],
+      "requires": "|OM - Sonic| OR |OM - Sonic - Peelout|"
+    },
+    {
+      "name": "As Sonic, Protect a Survivor in chase with Dropdash",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Sonic Tasks"
+      ],
+      "requires": "|OM - Sonic| OR |OM - Sonic - Dropdash|"
+    },
+    {
+      "name": "As Sonic, Pick up 3 Survivors with one Peelout",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Sonic Tasks"
+      ],
+      "requires": "|OM - Sonic| OR |OM - Sonic - Peelout|"
+    },
+    {
+      "name": "As Sonic, Pick up 3 Survivors with one Peelout",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Sonic Tasks"
+      ],
+      "requires": "|OM - Sonic| OR |OM - Sonic - Peelout|"
+    },
+    {
+      "name": "As Sonic, Dodge a Dashslop attack",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Sonic Tasks"
+      ],
+      "requires": "|OM - Sonic| OR (|OM - Sonic - Dropdash| OR |OM - Sonic - Peelout|)"
+    },
+    {
+      "name": "As Sonic, Carry a Survivor into Not Perfect's Void",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Sonic Tasks"
+      ],
+      "requires": "|OM - Sonic| OR |OM - Sonic - Peelout|"
+    },
+    {
+      "name": "As Sonic, Try (and fail) to pick up Eggman or Metal Sonic with Peelout",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Sonic Tasks",
+        "Final Task"
+      ],
+      "requires": "|OM - Sonic| OR |OM - Sonic - Peelout|"
+    },
+    {
+      "name": "As Tails, Push the Executioner back a fair distance with Laser Cannon",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Tails Tasks"
+      ],
+      "requires": "|OM - Tails| OR |OM - Tails - Laser Cannon - Default|"
+    },
+    {
+      "name": "As Tails, Use a full Glide charge, then fall further than you flew",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Tails Tasks"
+      ],
+      "requires": "|OM - Tails| OR |OM - Tails - Glide|"
+    },
+    {
+      "name": "As Tails, Stun the Executioner with both Laser Cannon varients in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Tails Tasks"
+      ],
+      "requires": "|OM - Tails| OR (|OM - Tails - Laser Cannon - Default| AND |OM - Tails - Laser Cannon - Burst|)"
+    },
+    {
+      "name": "As Tails, Glide to a vantage point and stun the Executioner",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Tails Tasks"
+      ],
+      "requires": "|OM - Tails| OR (|OM - Tails - Laser Cannon| AND |OM - Tails - Glide|)"
+    },
+    {
+      "name": "As Tails, Go under a structure, then land on top of it",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Tails Tasks"
+      ],
+      "requires": "|OM - Tails| OR |OM - Tails - Glide|"
+    },
+    {
+      "name": "As Tails, Stun the Executioner during their I-Frames with Burst",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Tails Tasks"
+      ],
+      "requires": "|OM - Tails| OR |OM - Tails - Laser Cannon - Burst|"
+    },
+    {
+      "name": "As Tails, Start charging your laser, then Stun the Executioner after switching laser varients",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Tails Tasks"
+      ],
+      "requires": "|OM - Tails| OR (|OM - Tails - Laser Cannon - Default| AND |OM - Tails - Laser Cannon - Burst|)"
+    },
+    {
+      "name": "As Tails, Help a Metal-Sonic Heal",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Tails Tasks"
+      ],
+      "requires": "|OM - Tails| OR (|OM - Tails - Laser Cannon - Default| OR |OM - Tails - Laser Cannon - Burst| OR |OM - Tails - Glide|)"
+    },
+    {
+      "name": "As Tails, Get picked up by a Sonic (Best Friends!)",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Tails Tasks"
+      ],
+      "requires": "|OM - Tails| OR (|OM - Tails - Laser Cannon - Default| OR |OM - Tails - Laser Cannon - Burst| OR |OM - Tails - Glide|)"
+    },
+    {
+      "name": "As Tails, Snipe the killer from a large distance",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Tails Tasks",
+        "Final Task"
+      ],
+      "requires": "|OM - Tails| OR |OM - Tails - Laser Cannon - Default|"
+    },
+    {
+      "name": "As Knuckles, Chain 3 Wall Glides near the Executioner",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Knuckles Tasks"
+      ],
+      "requires": "|OM - Knuckles| OR (|OM - Knuckles - Punch| OR |OM - Knuckles - Counter|)"
+    },
+    {
+      "name": "As Knuckles, Stun the Executioner with a max charge Punch",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Knuckles Tasks"
+      ],
+      "requires": "|OM - Knuckles| OR |OM - Knuckles - Punch|"
+    },
+    {
+      "name": "As Knuckles, Slam the ground and cause the Executioner to roll off a Edge",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Knuckles Tasks"
+      ],
+      "requires": "|OM - Knuckles| OR |OM - Knuckles - Punch|"
+    },
+    {
+      "name": "As Knuckles, Stun the Executioner in all three ways (Punch, Slam, Counter) in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Knuckles Tasks"
+      ],
+      "requires": "|OM - Knuckles| OR (|OM - Knuckles - Punch| AND |OM - Knuckles - Counter|)"
+    },
+    {
+      "name": "As Knuckles, Counter a Dashslop move",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Knuckles Tasks"
+      ],
+      "requires": "|OM - Knuckles| OR |OM - Knuckles - Counter|"
+    },
+    {
+      "name": "As Knuckles, Stun the Executioner with each Phase of Punch in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Knuckles Tasks"
+      ],
+      "requires": "|OM - Knuckles| OR |OM - Knuckles - Punch|"
+    },
+    {
+      "name": "As Knuckles, Slam the ground after jumping off a wall",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Knuckles Tasks"
+      ],
+      "requires": "|OM - Knuckles| OR |OM - Knuckles - Punch|"
+    },
+    {
+      "name": "As Knuckles, Burn the Executioner with Counter",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Knuckles Tasks"
+      ],
+      "requires": "|OM - Knuckles| OR |OM - Knuckles - Counter|"
+    },
+    {
+      "name": "As Knuckles, While charging a Punch, take a total of 50 damage",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Knuckles Tasks"
+      ],
+      "requires": "|OM - Knuckles| OR |OM - Knuckles - Punch|"
+    },
+    {
+      "name": "As Knuckles, Counter the Executioner shortly after it gets off cooldown",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Knuckles Tasks",
+        "Final Task"
+      ],
+      "requires": "|OM - Knuckles| OR |OM - Knuckles - Counter|"
+    },
+    {
+      "name": "As Amy, Bounce off the Executioner",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Amy Tasks"
+      ],
+      "requires": "|OM - Amy| OR |OM - Amy - Hammer|"
+    },
+    {
+      "name": "As Amy, Bounce off the floor to escape chase",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Amy Tasks"
+      ],
+      "requires": "|OM - Amy| OR |OM - Amy - Hammer|"
+    },
+    {
+      "name": "As Amy, Roll into The Emporer and The Sun",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Amy Tasks"
+      ],
+      "requires": "|OM - Amy| OR |OM - Amy - Reroll|"
+    },
+    {
+      "name": "As Amy, Hit the Executioner with Hammer Throw from high up",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Amy Tasks"
+      ],
+      "requires": "|OM - Amy| OR |OM - Amy - Hammer Throw|"
+    },
+    {
+      "name": "As Amy, Hit the Executioner with Hammer Throw from far away",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Amy Tasks"
+      ],
+      "requires": "|OM - Amy| OR |OM - Amy - Hammer Throw|"
+    },
+    {
+      "name": "As Amy, Hit the Executioner with Hammer Throw with The Moon active",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Amy Tasks"
+      ],
+      "requires": "|OM - Amy| OR |OM - Amy - Hammer Throw|"
+    },
+    {
+      "name": "As Amy, Shamefully pick up a Hammer after you missed",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Amy Tasks"
+      ],
+      "requires": "|OM - Amy| OR |OM - Amy - Hammer Throw|"
+    },
+    {
+      "name": "As Amy, Stun the Executioner with Strength active",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Amy Tasks"
+      ],
+      "requires": "|OM - Amy| OR (|OM - Amy - Hammer| OR |OM - Amy - Hammer Throw|)"
+    },
+    {
+      "name": "As Amy, Stun the Executioner with The Fool active",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Amy Tasks"
+      ],
+      "requires": "|OM - Amy| OR (|OM - Amy - Hammer| OR |OM - Amy - Hammer Throw|)"
+    },
+    {
+      "name": "As Amy, Ready your hammer to throw, and spin around with your mouse",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Amy Tasks"
+      ],
+      "requires": "|OM - Amy| OR |OM - Amy - Hammer Throw|"
+    },
+    {
+      "name": "As Cream, Bonk off a wall twice before touching the ground",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Cream Tasks"
+      ],
+      "requires": "|OM - Cream| OR |OM - Cream - Dash|"
+    },
+    {
+      "name": "As Cream, Heal a Survivor to full",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Cream Tasks"
+      ],
+      "requires": "|OM - Cream| OR |OM - Cream - Heal|"
+    },
+    {
+      "name": "As Cream, Heal yourself to full",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Cream Tasks"
+      ],
+      "requires": "|OM - Cream| OR |OM - Cream - Heal|"
+    },
+    {
+      "name": "As Cream, Heal 3+ Survivors with one Heal",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Cream Tasks"
+      ],
+      "requires": "|OM - Cream| OR |OM - Cream - Heal|"
+    },
+    {
+      "name": "As Cream, Bonk into the Executioner and scurry away",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Cream Tasks"
+      ],
+      "requires": "|OM - Cream| OR |OM - Cream - Dash|"
+    },
+    {
+      "name": "As Cream, Bonk a Survivor off an Edge and stare them down as/after they fall.",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Cream Tasks"
+      ],
+      "requires": "|OM - Cream| OR |OM - Cream - Dash|"
+    },
+    {
+      "name": "As Cream, Bonk a Survivor to tell them to leave your Heal.",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Cream Tasks"
+      ],
+      "requires": "|OM - Cream| OR (|OM - Cream - Dash| AND |OM - Cream - Heal|)"
+    },
+    {
+      "name": "As Cream, Loose Cheese",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Cream Tasks"
+      ],
+      "requires": "|OM - Cream| OR (|OM - Cream - Dash| OR |OM - Cream - Heal|)"
+    },
+    {
+      "name": "As Cream, Be rescued by another Survivor (Or zeus... y'know).",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Cream Tasks"
+      ],
+      "requires": "|OM - Cream| OR (|OM - Cream - Dash| OR |OM - Cream - Heal|)"
+    },
+    {
+      "name": "As Cream, Dodge an attack with Heal's windup",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Cream Tasks",
+        "Final Task"
+      ],
+      "requires": "|OM - Cream| OR |OM - Cream - Heal|"
+    },
+    {
+      "name": "As Eggman, Double Jump away from the Executioner",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Eggman Tasks"
+      ],
+      "requires": "|OM - Eggman| OR (|OM - Eggman - Jetpack Boost| OR |OM - Eggman - Energy Shield|)"
+    },
+    {
+      "name": "As Eggman, Run past the Executioner with Jetpack boost and then escape chase",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Eggman Tasks"
+      ],
+      "requires": "|OM - Eggman| OR |OM - Eggman - Jetpack Boost|"
+    },
+    {
+      "name": "As Eggman, Use Jetpack Boost, then Energy Shield and Stun the Executioner",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Eggman Tasks"
+      ],
+      "requires": "|OM - Eggman| OR (|OM - Eggman - Jetpack Boost| AND |OM - Eggman - Energy Shield|)"
+    },
+    {
+      "name": "As Eggman, Block a Dashslop move or Tripwire mine with Energy Shield",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Eggman Tasks"
+      ],
+      "requires": "|OM - Eggman| OR |OM - Eggman - Energy Shield|"
+    },
+    {
+      "name": "As Eggman, Block the Executioner 3 times with Energy Shield",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Eggman Tasks"
+      ],
+      "requires": "|OM - Eggman| OR |OM - Eggman - Energy Shield|"
+    },
+    {
+      "name": "As Eggman, Flex your superior legs by jumping more often than the other Survivors",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Eggman Tasks"
+      ],
+      "requires": "|OM - Eggman| OR (|OM - Eggman - Jetpack Boost| OR |OM - Eggman - Energy Shield|)"
+    },
+    {
+      "name": "As Eggman, Help Your Boy heal",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Eggman Tasks"
+      ],
+      "requires": "|OM - Eggman| OR (|OM - Eggman - Jetpack Boost| OR |OM - Eggman - Energy Shield|)"
+    },
+    {
+      "name": "As Eggman, Have your master plan succeed (win)",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Eggman Tasks"
+      ],
+      "requires": "|OM - Eggman| OR (|OM - Eggman - Jetpack Boost| AND |OM - Eggman - Energy Shield|)"
+    },
+    {
+      "name": "As Eggman, Have a free check, because you have 5 fingers when all the Rodents here only have 4",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Eggman Tasks"
+      ],
+      "requires": "|OM - Eggman| OR (|OM - Eggman - Jetpack Boost| OR |OM - Eggman - Energy Shield|)"
+    },
+    {
+      "name": "As Eggman, Block an attack meant for another Survivor with Energy Shield",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Eggman Tasks",
+        "Final Task"
+      ],
+      "requires": "|OM - Eggman| OR |OM - Eggman - Energy Shield|"
+    },
+    {
+      "name": "As Metal Sonic, Stun the Executioner with your vengeful demise",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Metal Sonic Tasks"
+      ],
+      "requires": "|OM - Metal Sonic| OR (|OM - Metal Sonic - Destructive Charge| OR |OM - Metal Sonic - Self-Repair|)"
+    },
+    {
+      "name": "As Metal Sonic, Stun near the start of Destructive Charge",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Metal Sonic Tasks"
+      ],
+      "requires": "|OM - Metal Sonic| OR |OM - Metal Sonic - Destructive Charge|"
+    },
+    {
+      "name": "As Metal Sonic, Stun just before Destructive Charge might end",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Metal Sonic Tasks"
+      ],
+      "requires": "|OM - Metal Sonic| OR |OM - Metal Sonic - Destructive Charge|"
+    },
+    {
+      "name": "As Metal Sonic, Destructive Charge into a wall near another Survivor",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Metal Sonic Tasks"
+      ],
+      "requires": "|OM - Metal Sonic| OR |OM - Metal Sonic - Destructive Charge|"
+    },
+    {
+      "name": "As Metal Sonic, Drag the Executioner around for the entire length of Destructive Charge",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Metal Sonic Tasks"
+      ],
+      "requires": "|OM - Metal Sonic| OR |OM - Metal Sonic - Destructive Charge|"
+    },
+    {
+      "name": "As Metal Sonic, Protect Father with Destructive Charge 3 Times",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Metal Sonic Tasks"
+      ],
+      "requires": "|OM - Metal Sonic| OR |OM - Metal Sonic - Destructive Charge|"
+    },
+    {
+      "name": "As Metal Sonic, Slam the Executioner into a wall 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Metal Sonic Tasks"
+      ],
+      "requires": "|OM - Metal Sonic| OR |OM - Metal Sonic - Destructive Charge|"
+    },
+    {
+      "name": "As Metal Sonic, Heal 70 HP with Self Repair",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Metal Sonic Tasks"
+      ],
+      "requires": "|OM - Metal Sonic| OR |OM - Metal Sonic - Self Repair|"
+    },
+    {
+      "name": "As Metal Sonic, Heal next to Tails or Eggman",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Metal Sonic Tasks"
+      ],
+      "requires": "|OM - Metal Sonic| OR |OM - Metal Sonic - Self Repair|"
+    },
+    {
+      "name": "As Metal Sonic, Have a free Check because Eggman gave you 5 fingers unlike the Rodents here who only have 4",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Metal Sonic Tasks",
+        "Final Task"
+      ],
+      "requires": "|OM - Metal Sonic| OR |OM - Metal Sonic - Self Repair|"
+    },
+    {
+      "name": "As Silver, Fly away from the Executioner",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Silver Tasks"
+      ],
+      "requires": "|OM - Silver| OR |OM - Silver - Suspension| OR |OM - Silver - Rock| OR |OM - Silver - Time Reversal|"
+    },
+    {
+      "name": "As Silver, Have the Executioner be stunned while they are Suspended",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Silver Tasks"
+      ],
+      "requires": "|OM - Silver| OR |OM - Silver - Suspension|"
+    },
+    {
+      "name": "As Silver, Toss the Executioner away 5 times with Suspension",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Silver Tasks"
+      ],
+      "requires": "|OM - Silver| OR |OM - Silver - Suspension|"
+    },
+    {
+      "name": "As Silver, Toss the Executioner off a Edge with Suspension",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Silver Tasks"
+      ],
+      "requires": "|OM - Silver| OR |OM - Silver - Suspension|"
+    },
+    {
+      "name": "As Silver, Stun the Executioner by landing 3 Rocks",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Silver Tasks"
+      ],
+      "requires": "|OM - Silver| OR |OM - Silver - Rock|"
+    },
+    {
+      "name": "As Silver, Hit the Executioner with Rock while another Survivor is in chase",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Silver Tasks"
+      ],
+      "requires": "|OM - Silver| OR |OM - Silver - Rock|"
+    },
+    {
+      "name": "As Silver, Use Time Reversal to Escape the Executioner",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Silver Tasks"
+      ],
+      "requires": "|OM - Silver| OR |OM - Silver - Time Reversal|"
+    },
+    {
+      "name": "As Silver, Lob a rock upwards and have it land on the Executioner",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Silver Tasks"
+      ],
+      "requires": "|OM - Silver| OR |OM - Silver - Rock|"
+    },
+    {
+      "name": "As Silver, Have the Executioner break out of Suspension",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Silver Tasks"
+      ],
+      "requires": "|OM - Silver| OR |OM - Silver - Suspension|"
+    },
+    {
+      "name": "As Silver, Land a total of 6 Rocks in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Silver Tasks",
+        "Final Task"
+      ],
+      "requires": "|OM - Silver| OR |OM - Silver - Rock|"
+    },
+    {
+      "name": "As Blaze, Stun the Execitioner with Roundhouse Kick, Sol Dash, and Sol Boost in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Blaze Tasks"
+      ],
+      "requires": "|OM - Blaze| OR |OM - Blaze - Roundhouse Kick / Sol Dash / Sol Boost|"
+    },
+    {
+      "name": "As Blaze, Reach an elevated position with Sol Dash or Sol Boost",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Blaze Tasks"
+      ],
+      "requires": "|OM - Blaze| OR |OM - Blaze - Roundhouse Kick / Sol Dash / Sol Boost|"
+    },
+    {
+      "name": "As Blaze, Set the Executioner on fire 3 Times in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Blaze Tasks"
+      ],
+      "requires": "|OM - Blaze| OR (|OM - Blaze - Roundhouse Kick / Sol Dash / Sol Boost| AND |OM - Blaze - Burning Javelin / Sol Flame|)"
+    },
+    {
+      "name": "As Blaze, Stun the Executioner with a downward angled Sol Dash or Sol Boost",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Blaze Tasks"
+      ],
+      "requires": "|OM - Blaze| OR |OM - Blaze - Roundhouse Kick / Sol Dash / Sol Boost|"
+    },
+    {
+      "name": "As Blaze, Send the killer away with Burning Javelin 3 Times in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Blaze Tasks"
+      ],
+      "requires": "|OM - Blaze| OR |OM - Blaze - Burning Javelin / Sol Flame|"
+    },
+    {
+      "name": "As Blaze, Push a kiler off an Edge with Burning Javelin or Sol Flame",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Blaze Tasks"
+      ],
+      "requires": "|OM - Blaze| OR |OM - Blaze - Burning Javelin / Sol Flame|"
+    },
+    {
+      "name": "As Blaze, Reach 85 Sol Meter",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Blaze Tasks"
+      ],
+      "requires": "|OM - Blaze| OR |OM - Blaze - Roundhouse Kick / Sol Dash / Sol Boost|"
+    },
+    {
+      "name": "As Blaze, Burn the Executioner into a corner with Sol Flame",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Blaze Tasks"
+      ],
+      "requires": "|OM - Blaze| OR |OM - Blaze - Burning Javelin / Sol Flame|"
+    },
+    {
+      "name": "As Blaze, Burn the Executioner into a corner with Sol Flame",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Blaze Tasks"
+      ],
+      "requires": "|OM - Blaze| OR |OM - Blaze - Burning Javelin / Sol Flame|"
+    },
+    {
+      "name": "As Blaze, Land a Burning Javelin from far away",
+      "region": "Survivor Tasks",
+      "category": [
+        "OM",
+        "OM - Blaze Tasks",
+        "Final Task"
+      ],
+      "requires": "|OM - Blaze| OR |OM - Blaze - Burning Javelin / Sol Flame|"
+    },
+    {
+      "name": "As 2011X, Exit Invisibility in the air, and fall near a Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - 2011X Tasks"
+      ],
+      "requires": "|OM - 2011X|"
+    },
+    {
+      "name": "As 2011X, Stom a Metal Sonic into the Ground with Charge",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - 2011X Tasks"
+      ],
+      "requires": "|OM - 2011X|"
+    },
+    {
+      "name": "As 2011X, Stom a Metal Sonic into the Ground with Charge",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - 2011X Tasks"
+      ],
+      "requires": "|OM - 2011X|"
+    },
+    {
+      "name": "As 2011X, kill a Survivor to Charge",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - 2011X Tasks"
+      ],
+      "requires": "|OM - 2011X|"
+    },
+    {
+      "name": "As 2011X, Successfully fool someone with God's Trickery",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - 2011X Tasks"
+      ],
+      "requires": "|OM - 2011X|"
+    },
+    {
+      "name": "As 2011X, Give the Survivors false hope and activate Rage just before the Ring opens",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - 2011X Tasks"
+      ],
+      "requires": "|OM - 2011X|"
+    },
+    {
+      "name": "As 2011X, Give the Survivors false hope and activate Rage just before the Ring opens",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - 2011X Tasks"
+      ],
+      "requires": "|OM - 2011X|"
+    },
+    {
+      "name": "As 2011X, Give the Survivors false hope and activate Rage just before the Ring opens",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - 2011X Tasks"
+      ],
+      "requires": "|OM - 2011X|"
+    },
+    {
+      "name": "As 2011X, Purposly take a Stun to get Rage meter progress",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - 2011X Tasks"
+      ],
+      "requires": "|OM - 2011X|"
+    },
+    {
+      "name": "As 2011X, Kill Sonic",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - 2011X Tasks",
+        "Final Task"
+      ],
+      "requires": "|OM - 2011X|"
+    },
+    {
+      "name": "As Kolossos, Cry when you unlock him, because this Executioner is dumb",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Kolossos Tasks"
+      ],
+      "requires": "|OM - Kolossos|"
+    },
+    {
+      "name": "As Kolossos, Impale 3+ Survivors with one Charge",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Kolossos Tasks"
+      ],
+      "requires": "|OM - Kolossos|"
+    },
+    {
+      "name": "As Kolossos, Grab a Survivor using a Counter and Bash them when it ends (Seriously tho, WHY can Kolossos do this???)",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Kolossos Tasks"
+      ],
+      "requires": "|OM - Kolossos|"
+    },
+    {
+      "name": "As Kolossos, Block 5 Stuns",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Kolossos Tasks"
+      ],
+      "requires": "|OM - Kolossos|"
+    },
+    {
+      "name": "As Kolossos, Block a Stun while Stunned",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Kolossos Tasks"
+      ],
+      "requires": "|OM - Kolossos|"
+    },
+    {
+      "name": "As Kolossos, Block a Stun while Stunned",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Kolossos Tasks"
+      ],
+      "requires": "|OM - Kolossos|"
+    },
+    {
+      "name": "As Kolossos, Block a Long Ranged Stun",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Kolossos Tasks"
+      ],
+      "requires": "|OM - Kolossos|"
+    },
+    {
+      "name": "As Kolossos, 'Heal' a Survivor with Charge (Charge cannot kill, instead sets health at 5 if 'kills')",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Kolossos Tasks"
+      ],
+      "requires": "|OM - Kolossos|"
+    },
+    {
+      "name": "As Kolossos, 'Heal' a Survivor with Charge (Charge cannot kill, instead sets health at 5 if 'kills')",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Kolossos Tasks"
+      ],
+      "requires": "|OM - Kolossos|"
+    },
+    {
+      "name": "As Kolossos, Climb a wall to get to a Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Kolossos Tasks",
+        "Final Task"
+      ],
+      "requires": "|OM - Kolossos|"
+    },
+    {
+      "name": "As Tripwire, Glide down to a Survivor and attack them",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Tripwire Tasks"
+      ],
+      "requires": "|OM - Tripwire|"
+    },
+    {
+      "name": "As Tripwire, Place down all you S.T.E.P. Mines",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Tripwire Tasks"
+      ],
+      "requires": "|OM - Tripwire|"
+    },
+    {
+      "name": "As Tripwire, Down or Kill a Survivor with S.T.E.P.",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Tripwire Tasks"
+      ],
+      "requires": "|OM - Tripwire|"
+    },
+    {
+      "name": "As Tripwire, Hit 3+ Survivors with a Brighter Day",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Tripwire Tasks"
+      ],
+      "requires": "|OM - Tripwire|"
+    },
+    {
+      "name": "As Tripwire, Reach Out and grab 3+ Survivors",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Tripwire Tasks"
+      ],
+      "requires": "|OM - Tripwire|"
+    },
+    {
+      "name": "As Tripwire, Have 2 S.T.E.P. Mines go off in quick succession",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Tripwire Tasks"
+      ],
+      "requires": "|OM - Tripwire|"
+    },
+    {
+      "name": "As Tripwire, Have 2 S.T.E.P. Mines go off in quick succession",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Tripwire Tasks"
+      ],
+      "requires": "|OM - Tripwire|"
+    },
+    {
+      "name": "As Tripwire, Surround a Survivor with Brighter Day's Lingering Effect ",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Tripwire Tasks"
+      ],
+      "requires": "|OM - Tripwire|"
+    },
+    {
+      "name": "As Tripwire, Cry when someone Disarms a S.T.E.P. Mine ",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Tripwire Tasks"
+      ],
+      "requires": "|OM - Tripwire|"
+    },
+    {
+      "name": "As Tripwire, Attack a Survivor stuck in a S.T.E.P. Mine ",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Tripwire Tasks",
+        "Final Task"
+      ],
+      "requires": "|OM - Tripwire|"
+    },
+    {
+      "name": "As Fleetway, Crit a Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Fleetway Tasks"
+      ],
+      "requires": "|OM - Fleetway|"
+    },
+    {
+      "name": "As Fleetway, Become Enraged",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Fleetway Tasks"
+      ],
+      "requires": "|OM - Fleetway|"
+    },
+    {
+      "name": "As Fleetway, Land Chaos Dash 5 Times and have the Move end prematurly",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Fleetway Tasks"
+      ],
+      "requires": "|OM - Fleetway|"
+    },
+    {
+      "name": "As Fleetway, Eviscerate a Survivor with Laser Of Destruction",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Fleetway Tasks"
+      ],
+      "requires": "|OM - Fleetway|"
+    },
+    {
+      "name": "As Fleetway, Drain a Survivors Health with Fateful Drain",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Fleetway Tasks"
+      ],
+      "requires": "|OM - Fleetway|"
+    },
+    {
+      "name": "As Fleetway, Burst while stunned and hit a Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Fleetway Tasks"
+      ],
+      "requires": "|OM - Fleetway|"
+    },
+    {
+      "name": "As Fleetway, Max out Burst's damage by filling the bar below your Health",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Fleetway Tasks"
+      ],
+      "requires": "|OM - Fleetway|"
+    },
+    {
+      "name": "As Fleetway, Damage 3+ Survivors with Burst",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Fleetway Tasks"
+      ],
+      "requires": "|OM - Fleetway|"
+    },
+    {
+      "name": "As Fleetway, Fly up to a elevated Survivor and Attack them",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Fleetway Tasks"
+      ],
+      "requires": "|OM - Fleetway|"
+    },
+    {
+      "name": "As Fleetway, Die",
+      "region": "Killer Tasks",
+      "category": [
+        "OM",
+        "OM - Fleetway Tasks",
+        "Final Task"
+      ],
+      "requires": "|OM - Fleetway|"
+    },
+    {
+      "name": "As Noob, Push an Adversary off an Edge 5 times",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -4085,7 +5267,7 @@
       "requires": "|JOMA - Knight| OR (|JOMA - Knight - Slash| AND |JOMA - Knight - Cleave| AND |JOMA - Knight - Parry|)"
     },
     {
-      "name": "As Knight, Push an Adversary off an edge with Slash",
+      "name": "As Knight, Push an Adversary off an Edge with Slash",
       "region": "Survivor Tasks",
       "category": [
         "JOMA",
@@ -5705,7 +6887,7 @@
       "requires": "|JOMA - Firework|"
     },
     {
-      "name": "As Firework, Push a Survivor off an edge with Bash",
+      "name": "As Firework, Push a Survivor off an Edge with Bash",
       "region": "Killer Tasks",
       "category": [
         "JOMA",

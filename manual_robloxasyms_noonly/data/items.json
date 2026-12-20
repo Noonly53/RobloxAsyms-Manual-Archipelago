@@ -932,6 +932,400 @@
       "progression": true
     },
     {
+      "name": "OM - Sonic",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Sonic - Dropdash",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Sonic - Peelout",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Tails",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Tails - Laser Cannon - Default",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Tails - Laser Cannon - Burst",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Tails - Glide",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Knuckles",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Knuckles - Punch",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Knuckles - Counter",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Amy",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Amy - Hammer",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Amy - Hammer Throw",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Amy - Reroll",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Cream",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Cream - Heal",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Cream - Dash",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Eggman",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Eggman - Jetpack Boost",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Eggman - Energy Shield",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Metal Sonic",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Metal Sonic - Destructive Charge",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Metal Sonic - Self Repair",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Silver",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Silver - Suspension",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Silver - Rock",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Silver - Time Reversal",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Blaze",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Blaze - Roundhouse Kick / Sol Dash / Sol Boost",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Blaze - Burning Javelin / Sol Flame",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "OM",
+        "OM Survivors"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - 2011X",
+      "category": [
+        "All Killers",
+        "Survivors",
+        "OM",
+        "OM Executioners"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Kolossos",
+      "category": [
+        "All Killers",
+        "Survivors",
+        "OM",
+        "OM Executioners"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Tripwire",
+      "category": [
+        "All Killers",
+        "Survivors",
+        "OM",
+        "OM Executioners"
+      ],
+      "progression": true
+    },
+    {
+      "name": "OM - Fleetway",
+      "category": [
+        "All Killers",
+        "Survivors",
+        "OM",
+        "OM Executioners"
+      ],
+      "progression": true
+    },
+    {
+	  "name": "OM - 2011X Variant - Classic",
+	  "category": [
+	    "All Skins",
+	    "OM",
+	    "OM Executioner Variants"
+	  ],
+	  "filler": true
+	  },
+    {
+	  "name": "OM - 2011X Variant - Miku X",
+	  "category": [
+	    "All Skins",
+	    "OM",
+	    "OM Executioner Variants"
+	  ],
+	  "filler": true
+	  },
+    {
+	  "name": "OM - Kolossos Variant - Forest Kolossos",
+	  "category": [
+	    "All Skins",
+	    "OM",
+	    "OM Executioner Variants"
+	  ],
+	  "filler": true
+	  },
+    {
+	  "name": "OM - Tripwire Variant - GlorbWire",
+	  "category": [
+	    "All Skins",
+	    "OM",
+	    "OM Executioner Variants"
+	  ],
+	  "filler": true
+	  },
+    {
+	  "name": "OM - Tripwire Variant - Amy Doll",
+	  "category": [
+	    "All Skins",
+	    "OM",
+	    "OM Executioner Variants"
+	  ],
+	  "filler": true
+	  },
+    {
+	  "name": "OM - Fleetway Variant - Sonic's Fit",
+	  "category": [
+	    "All Skins",
+	    "OM",
+	    "OM Executioner Variants"
+	  ],
+	  "filler": true
+	  },
+    {
       "name": "JOMA - Noob",
       "category": [
         "All Survivors",
