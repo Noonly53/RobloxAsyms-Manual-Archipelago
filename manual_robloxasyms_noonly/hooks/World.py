@@ -45,30 +45,32 @@ def get_games(multiworld: MultiWorld, player: int) -> list[dict]:
     because Universal Tracker only applies the real options from slot data AFTER before_generate_early runs
     (so a list built there would have every game turned off), and so two players of this game don't share one list.
     """
-    return [
+    global games
+    movesanity = bool(get_option_value(multiworld, player, "move_sanity"))
+    games = [
         {
             "name": "Forsaken",
             "option": get_option_value(multiworld, player, "playing_forsaken"),
-            "survivoramount": 1,
+            "survivoramount": 2 if movesanity else 1,
             "killeramount": 1
         },
         {
             "name": "DoD",
             "option": get_option_value(multiworld, player, "playing_dod"),
-            "survivoramount": 1,
+            "survivoramount": 2,
             "killeramount": 1
         },
         {
             "name": "OM",
             "option": get_option_value(multiworld, player, "playing_om"),
-            "survivoramount": 1,
+            "survivoramount": 2 if movesanity else 1,
             "killeramount": 1
         },
         {
             "name": "JOMA",
             "option": get_option_value(multiworld, player, "playing_joma"),
-            "survivoramount": 2,
-            "killeramount": 1
+            "survivoramount": 4 if movesanity else 2,
+            "killeramount": 1,
         },
         {
             "name": "99STS",

@@ -878,6 +878,46 @@
       "progression": true
     },
     {
+      "name": "DoD - Loveshot",
+      "category": [
+        "All Survivors",
+        "DoD",
+        "Synergies",
+        "DoD Synergies"
+      ],
+      "progression": true
+    },
+    {
+      "name": "DoD - Carepad",
+      "category": [
+        "All Survivors",
+        "DoD",
+        "Synergies",
+        "DoD Synergies"
+      ],
+      "progression": true
+    },
+    {
+      "name": "DoD - SweetTooth",
+      "category": [
+        "All Survivors",
+        "DoD",
+        "Synergies",
+        "DoD Synergies"
+      ],
+      "progression": true
+    },
+    {
+      "name": "DoD - Noisemaker",
+      "category": [
+        "All Survivors",
+        "DoD",
+        "Synergies",
+        "DoD Synergies"
+      ],
+      "progression": true
+    },
+    {
       "name": "DoD - Pursuer",
       "category": [
         "All Killers",
@@ -1262,60 +1302,6 @@
       ],
       "progression": true
     },
-    {
-	  "name": "OM - 2011X Variant - Classic",
-	  "category": [
-	    "All Skins",
-	    "OM",
-	    "OM Executioner Variants"
-	  ],
-	  "filler": true
-	  },
-    {
-	  "name": "OM - 2011X Variant - Miku X",
-	  "category": [
-	    "All Skins",
-	    "OM",
-	    "OM Executioner Variants"
-	  ],
-	  "filler": true
-	  },
-    {
-	  "name": "OM - Kolossos Variant - Forest Kolossos",
-	  "category": [
-	    "All Skins",
-	    "OM",
-	    "OM Executioner Variants"
-	  ],
-	  "filler": true
-	  },
-    {
-	  "name": "OM - Tripwire Variant - GlorbWire",
-	  "category": [
-	    "All Skins",
-	    "OM",
-	    "OM Executioner Variants"
-	  ],
-	  "filler": true
-	  },
-    {
-	  "name": "OM - Tripwire Variant - Amy Doll",
-	  "category": [
-	    "All Skins",
-	    "OM",
-	    "OM Executioner Variants"
-	  ],
-	  "filler": true
-	  },
-    {
-	  "name": "OM - Fleetway Variant - Sonic's Fit",
-	  "category": [
-	    "All Skins",
-	    "OM",
-	    "OM Executioner Variants"
-	  ],
-	  "filler": true
-	  },
     {
       "name": "JOMA - Noob",
       "category": [
@@ -8990,6 +8976,950 @@
       ],
       "filler": true
     },
+    {
+      "name": "DoD - Pursuer Skin - Avoider",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Phantasm",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Zombie",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Zombie_1",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Zombie_2",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Zombie_3",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Classic",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Meatwad",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Pursued",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Freshrun",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - StaleRun",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Painkiller",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Slaughterlock",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Maze Guy",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Hardest Game",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Morph",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - MeQuot",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - IQuot",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Clawsguy",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - The Stalker",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Clawsguy",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Seesaws",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Thec",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Screecher",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Famine",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Bling",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Pursuer Skin - Watchlight",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Goodware",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Devilware",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Angelware",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Spyware",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Ms. Input",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Careware",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Catwash",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Geoware",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Runictale",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Relicware",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Cookieware",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Muffinbot",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Loveware",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Plunderton",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Thinkware",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Aeroware",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },{
+      "name": "DoD - Badware Skin - Omegaware",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Badware Skin - Wiperware",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Artless",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Builder",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Conejurer",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Seaful",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Chroma",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Swapful",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Actful",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - #SoRetro",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Inoovationful",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Tixful",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Paintful",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Evil Guy",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Kind Gal",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Necromancer",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Devesto",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Showstopper",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Artistry",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Artful Skin - Peeled",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Sonorous",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Conceptual",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Audie",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Scriptron",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Crypt Crusher",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Hamken",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Smoken",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Cescente",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Landscapist",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Discerna",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Raigken",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Miss Trinket",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Mr. Screwy",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Trollken",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Ruins",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Harken Skin - Cesus",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Livedroid",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Eggdroid",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - 9000DROID",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Teadroid",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Pixeldroid",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Turkeydroid",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Duckdroid",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Tankdroid",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Hookline",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Astroid",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Jetdroid",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Futuristic",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Vigilante",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Gachadroid",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Awesomedroid",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - MLGdroid",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Deathstar",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Sparkletime",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Outlawed",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+      "name": "DoD - Killdroid Skin - Wardroid",
+      "category": [
+        "All Skins",
+        "DoD",
+        "DoD Killer Skins"
+      ],
+      "filler": true
+    },
+    {
+	  "name": "OM - 2011X Variant - Classic",
+	  "category": [
+	    "All Skins",
+	    "OM",
+	    "OM Executioner Variants"
+	  ],
+	  "filler": true
+	  },
+    {
+	  "name": "OM - 2011X Variant - Miku X",
+	  "category": [
+	    "All Skins",
+	    "OM",
+	    "OM Executioner Variants"
+	  ],
+	  "filler": true
+	  },
+    {
+	  "name": "OM - Kolossos Variant - Forest Kolossos",
+	  "category": [
+	    "All Skins",
+	    "OM",
+	    "OM Executioner Variants"
+	  ],
+	  "filler": true
+	  },
+    {
+	  "name": "OM - Tripwire Variant - GlorbWire",
+	  "category": [
+	    "All Skins",
+	    "OM",
+	    "OM Executioner Variants"
+	  ],
+	  "filler": true
+	  },
+    {
+	  "name": "OM - Tripwire Variant - Amy Doll",
+	  "category": [
+	    "All Skins",
+	    "OM",
+	    "OM Executioner Variants"
+	  ],
+	  "filler": true
+	  },
+    {
+	  "name": "OM - Fleetway Variant - Sonic's Fit",
+	  "category": [
+	    "All Skins",
+	    "OM",
+	    "OM Executioner Variants"
+	  ],
+	  "filler": true
+	  },
     {
 	  "name": "JOMA - Noob Skin - Milestones",
 	  "category": [

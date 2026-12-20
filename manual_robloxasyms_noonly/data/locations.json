@@ -3822,6 +3822,1375 @@
       "requires": "|Forsaken - Robloxian Highschool|"
     },
     {
+      "name": "As Adrenaline, Boost 5 Survivors with one Adrenaline use",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Adrenaline Tasks"
+      ],
+      "requires": "|DoD - Adrenaline|"
+    },
+    {
+      "name": "As Adrenaline, Boost 15 total Survivors",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Adrenaline Tasks"
+      ],
+      "requires": "|DoD - Adrenaline|"
+    },
+    {
+      "name": "As Adrenaline, Escape Chase 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Adrenaline Tasks"
+      ],
+      "requires": "|DoD - Adrenaline|"
+    },
+    {
+      "name": "As Adrenaline, Boost a Survivor in chase",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Adrenaline Tasks"
+      ],
+      "requires": "|DoD - Adrenaline|"
+    },
+    {
+      "name": "As Adrenaline, End the move right next to the killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Adrenaline Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Adrenaline|"
+    },
+    {
+      "name": "As Banana Peel, Trip a Killer 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Banana Peel Tasks"
+      ],
+      "requires": "|DoD - Banana Peel|"
+    },
+    {
+      "name": "As Banana Peel, Trip an Artful",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Banana Peel Tasks"
+      ],
+      "requires": "|DoD - Banana Peel|"
+    },
+    {
+      "name": "As Banana Peel, Have a Killer stunned while ragdolled",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Banana Peel Tasks"
+      ],
+      "requires": "|DoD - Banana Peel|"
+    },
+    {
+      "name": "As Banana Peel, Trip the Killer 3 seconds after shooting your banana",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Banana Peel Tasks"
+      ],
+      "requires": "|DoD - Banana Peel|"
+    },
+    {
+      "name": "As Banana Peel, Trip on your own Banana Peel 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Banana Peel Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Banana Peel|"
+    },
+    {
+      "name": "As Block, Block 3 attacks",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Block Tasks"
+      ],
+      "requires": "|DoD - Block|"
+    },
+    {
+      "name": "As Block, Block an attack for a teammate",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Block Tasks"
+      ],
+      "requires": "|DoD - Block|"
+    },
+    {
+      "name": "As Block, Block an attack that would kill you",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Block Tasks"
+      ],
+      "requires": "|DoD - Block|"
+    },
+    {
+      "name": "As Block, Heal 10 HP with Block",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Block Tasks"
+      ],
+      "requires": "|DoD - Block|"
+    },
+    {
+      "name": "As Block, Block 2 attacks in one game",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Block Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Block|"
+    },
+    {
+      "name": "As Bonuspad, Have a Civilian speed up 10 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Bonuspad Tasks"
+      ],
+      "requires": "|DoD - Bonuspad|"
+    },
+    {
+      "name": "As Bonuspad, Have your Bonuspad broken 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Bonuspad Tasks"
+      ],
+      "requires": "|DoD - Bonuspad|"
+    },
+    {
+      "name": "As Bonuspad, Bodyblock for a Civilian with your Bonuspad",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Bonuspad Tasks"
+      ],
+      "requires": "|DoD - Bonuspad|"
+    },
+    {
+      "name": "As Bonuspad, Use Bonuspad in chase 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Bonuspad Tasks"
+      ],
+      "requires": "|DoD - Bonuspad|"
+    },
+    {
+      "name": "As Bonuspad, Get interrupted while building a Bonuspad",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Bonuspad Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Bonuspad|"
+    },
+    {
+      "name": "As Bugle, Land all 4 Bugle qtes 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Bugle Tasks"
+      ],
+      "requires": "|DoD - Bugle|"
+    },
+    {
+      "name": "As Bugle, Buff 5 teammates with one Bugle use",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Bugle Tasks"
+      ],
+      "requires": "|DoD - Bugle|"
+    },
+    {
+      "name": "As Bugle, Buff 20 Civilians total",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Bugle Tasks"
+      ],
+      "requires": "|DoD - Bugle|"
+    },
+    {
+      "name": "As Bugle, Get interrupted while playing your Bugle",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Bugle Tasks"
+      ],
+      "requires": "|DoD - Bugle|"
+    },
+    {
+      "name": "As Bugle, Use Bugle 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Bugle Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Bugle|"
+    },
+    {
+      "name": "As Caretaker, Heal 3 Allies with one Caretaker",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Caretaker Tasks"
+      ],
+      "requires": "|DoD - Caretaker|"
+    },
+    {
+      "name": "As Caretaker, Heal an Ally 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Caretaker Tasks"
+      ],
+      "requires": "|DoD - Caretaker|"
+    },
+    {
+      "name": "As Caretaker, Attempt to heal a Killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Caretaker Tasks"
+      ],
+      "requires": "|DoD - Caretaker|"
+    },
+    {
+      "name": "As Caretaker, Whiff your heal right in front of an Ally",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Caretaker Tasks"
+      ],
+      "requires": "|DoD - Caretaker|"
+    },
+    {
+      "name": "As Caretaker, Heal a Civilian to full HP",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Caretaker Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Caretaker|"
+    },
+    {
+      "name": "As Cloak, Cloak 10 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Cloak Tasks"
+      ],
+      "requires": "|DoD - Cloak|"
+    },
+    {
+      "name": "As Cloak, Cloak 5 times in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Cloak Tasks"
+      ],
+      "requires": "|DoD - Cloak|"
+    },
+    {
+      "name": "As Cloak, Escape from a Killer 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Cloak Tasks"
+      ],
+      "requires": "|DoD - Cloak|"
+    },
+    {
+      "name": "As Cloak, Get hit out of Cloak 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Cloak Tasks"
+      ],
+      "requires": "|DoD - Cloak|"
+    },
+    {
+      "name": "As Cloak, Use up all your stamina while Cloaked 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Cloak Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Cloak|"
+    },
+    {
+      "name": "As Dash, Dash into a Killer 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Dash Tasks"
+      ],
+      "requires": "|DoD - Dash|"
+    },
+    {
+      "name": "As Dash, Dash into a Killer 3 times in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Dash Tasks"
+      ],
+      "requires": "|DoD - Dash|"
+    },
+    {
+      "name": "As Dash, Get Ragdolled 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Dash Tasks"
+      ],
+      "requires": "|DoD - Dash|"
+    },
+    {
+      "name": "As Dash, Push a Killer of a cliff",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Dash Tasks"
+      ],
+      "requires": "|DoD - Dash|"
+    },
+    {
+      "name": "As Dash, Dash into a Killer while below 30 stamina",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Dash Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Dash|"
+    },
+    {
+      "name": "As Flashlight, Shine a Killer while they're ragdolled",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Flashlight Tasks"
+      ],
+      "requires": "|DoD - Flashlight|"
+    },
+    {
+      "name": "As Flashlight, Daze a Killer 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Flashlight Tasks"
+      ],
+      "requires": "|DoD - Flashlight|"
+    },
+    {
+      "name": "As Flashlight, Daze a Killer 3 times in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Flashlight Tasks"
+      ],
+      "requires": "|DoD - Flashlight|"
+    },
+    {
+      "name": "As Flashlight, Have a Killer get stunned while dazed",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Flashlight Tasks"
+      ],
+      "requires": "|DoD - Flashlight|"
+    },
+    {
+      "name": "As Flashlight, Win a Round",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Flashlight Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Flashlight|"
+    },
+    {
+      "name": "As Hotdog, Eat 5 Hotdogs",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Hotdog Tasks"
+      ],
+      "requires": "|DoD - Hotdog|"
+    },
+    {
+      "name": "As Hotdog, Eat 3 Hotdogs in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Hotdog Tasks"
+      ],
+      "requires": "|DoD - Hotdog|"
+    },
+    {
+      "name": "As Hotdog, Bodyblock a Killer hit",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Hotdog Tasks"
+      ],
+      "requires": "|DoD - Hotdog|"
+    },
+    {
+      "name": "As Hotdog, Eat a Hotdog near another Hotdog or Sweettooth",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Hotdog Tasks"
+      ],
+      "requires": "|DoD - Hotdog|"
+    },
+    {
+      "name": "As Hotdog, Get hit while eating a hotdog",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Hotdog Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Hotdog|"
+    },
+    {
+      "name": "As Pie, Hit a Killer 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pie Tasks"
+      ],
+      "requires": "|DoD - Pie|"
+    },
+    {
+      "name": "As Pie, Hit a Killer with a fully charged Pie",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pie Tasks"
+      ],
+      "requires": "|DoD - Pie|"
+    },
+    {
+      "name": "As Pie, Hit a Killer 3 times in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pie Tasks"
+      ],
+      "requires": "|DoD - Pie|"
+    },
+    {
+      "name": "As Pie, On the highground, hit a Killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pie Tasks"
+      ],
+      "requires": "|DoD - Pie|"
+    },
+    {
+      "name": "As Pie, Hit the killer by auto-throwing the pie",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pie Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Pie|"
+    },
+    {
+      "name": "As Punch, Stun a Killer 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Punch Tasks"
+      ],
+      "requires": "|DoD - Punch|"
+    },
+    {
+      "name": "As Punch, Hit a Killer of a cliff",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Punch Tasks"
+      ],
+      "requires": "|DoD - Punch|"
+    },
+    {
+      "name": "As Punch, Hit a Object (Not Killer) 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Punch Tasks"
+      ],
+      "requires": "|DoD - Punch|"
+    },
+    {
+      "name": "As Punch, Stun a Killer 3 times in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Punch Tasks"
+      ],
+      "requires": "|DoD - Punch|"
+    },
+    {
+      "name": "As Punch, Get hit while Punching",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Punch Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Punch|"
+    },
+    {
+      "name": "As Reroll, Stun the Killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Reroll Tasks"
+      ],
+      "requires": "|DoD - Reroll|"
+    },
+    {
+      "name": "As Reroll, Taunt the Killer or make them slip on a banana",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Reroll Tasks"
+      ],
+      "requires": "|DoD - Reroll|"
+    },
+    {
+      "name": "As Reroll, Eat a hotdog or hit a pie",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Reroll Tasks"
+      ],
+      "requires": "|DoD - Reroll|"
+    },
+    {
+      "name": "As Reroll, Dash into the Killer or escape with cloak from the Killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Reroll Tasks"
+      ],
+      "requires": "|DoD - Reroll|"
+    },
+    {
+      "name": "As Reroll, heal a survivor or block a hit from a Killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Reroll Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Reroll|"
+    },
+    {
+      "name": "As Revolver, Stun a Killer 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Revolver Tasks"
+      ],
+      "requires": "|DoD - Revolver|"
+    },
+    {
+      "name": "As Revolver, Stun a Killer from a long distance 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Revolver Tasks"
+      ],
+      "requires": "|DoD - Revolver|"
+    },
+    {
+      "name": "As Revolver, Stun a Killer point blank",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Revolver Tasks"
+      ],
+      "requires": "|DoD - Revolver|"
+    },
+    {
+      "name": "As Revolver, Stun a Killer 3 times in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Revolver Tasks"
+      ],
+      "requires": "|DoD - Revolver|"
+    },
+    {
+      "name": "As Revolver, Reload 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Revolver Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Revolver|"
+    },
+    {
+      "name": "As Taunt, Taunt a Killer 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Taunt Tasks"
+      ],
+      "requires": "|DoD - Taunt|"
+    },
+    {
+      "name": "As Taunt, Whiff a Taunt and get punished",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Taunt Tasks"
+      ],
+      "requires": "|DoD - Taunt|"
+    },
+    {
+      "name": "As Taunt, knock a Killer of a cliff",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Taunt Tasks"
+      ],
+      "requires": "|DoD - Taunt|"
+    },
+    {
+      "name": "As Taunt, Get hit while a Killer has Rage",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Taunt Tasks"
+      ],
+      "requires": "|DoD - Taunt|"
+    },
+    {
+      "name": "As Taunt, Have Rage end on a Killer 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD - Taunt Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Taunt|"
+    },
+    {
+      "name": "As Loveshot, Hit a Killer 10 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Loveshot Tasks"
+      ],
+      "requires": "|DoD - Loveshot|"
+    },
+    {
+      "name": "As Loveshot, Hit a Killer from a long distance 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Loveshot Tasks"
+      ],
+      "requires": "|DoD - Loveshot|"
+    },
+    {
+      "name": "As Loveshot, Heal 3 Civilians",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Loveshot Tasks"
+      ],
+      "requires": "|DoD - Loveshot|"
+    },
+    {
+      "name": "As Loveshot, Hit a Killer 5 times in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Loveshot Tasks"
+      ],
+      "requires": "|DoD - Loveshot|"
+    },
+    {
+      "name": "As Loveshot, Reload 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Loveshot Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Loveshot|"
+    },
+    {
+      "name": "As Carepad, Have your Carepad heal a Civilian 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Carepad Tasks"
+      ],
+      "requires": "|DoD - Carepad|"
+    },
+    {
+      "name": "As Carepad, Have your Carepad destroyed 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Carepad Tasks"
+      ],
+      "requires": "|DoD - Carepad|"
+    },
+    {
+      "name": "As Carepad, Heal a Civilian 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Carepad Tasks"
+      ],
+      "requires": "|DoD - Carepad|"
+    },
+    {
+      "name": "As Carepad, Heal a Civlian standing on your Carepad",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Carepad Tasks"
+      ],
+      "requires": "|DoD - Carepad|"
+    },
+    {
+      "name": "As Carepad, Survive a round (Or get targetted and die)",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Carepad Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Carepad|"
+    },
+    {
+      "name": "As SweetTooth, Eat 5 Cakes",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - SweetTooth Tasks"
+      ],
+      "requires": "|DoD - SweetTooth|"
+    },
+    {
+      "name": "As SweetTooth, Eat 3 Cakes in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - SweetTooth Tasks"
+      ],
+      "requires": "|DoD - SweetTooth|"
+    },
+    {
+      "name": "As SweetTooth, Get to 50 max hp",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - SweetTooth Tasks"
+      ],
+      "requires": "|DoD - SweetTooth|"
+    },
+    {
+      "name": "As SweetTooth, Bodyblock a Killer hit",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - SweetTooth Tasks"
+      ],
+      "requires": "|DoD - SweetTooth|"
+    },
+    {
+      "name": "As SweetTooth, Eat a cake near another Sweettooth or Hotdog",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - SweetTooth Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - SweetTooth|"
+    },
+    {
+      "name": "As Noisemaker, Affect 10 Civilians",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Noisemaker Tasks"
+      ],
+      "requires": "|DoD - Noisemaker|"
+    },
+    {
+      "name": "As Noisemaker, Hit all eight inputs correctly in a row",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Noisemaker Tasks"
+      ],
+      "requires": "|DoD - Noisemaker|"
+    },
+    {
+      "name": "As Noisemaker, Succeed 30 inputs",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Noisemaker Tasks"
+      ],
+      "requires": "|DoD - Noisemaker|"
+    },
+    {
+      "name": "As Noisemaker, Have a Survivor take a hit while they have Resistance",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Noisemaker Tasks"
+      ],
+      "requires": "|DoD - Noisemaker|"
+    },
+    {
+      "name": "As Noisemaker, Get hit while doing the Minigame",
+      "region": "Survivor Tasks",
+      "category": [
+        "DoD",
+        "DoD Synergies",
+        "Synergies",
+        "DoD - Noisemaker Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Noisemaker|"
+    },
+    {
+      "name": "As Pursuer, Kill a Flashlight",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pursuer Tasks"
+      ],
+      "requires": "|DoD - Pursuer|"
+    },
+    {
+      "name": "As Pursuer, Kill a Survivor with Cleave",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pursuer Tasks"
+      ],
+      "requires": "|DoD - Pursuer|"
+    },
+    {
+      "name": "As Pursuer, Hit a Survivor with Chomp 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pursuer Tasks"
+      ],
+      "requires": "|DoD - Pursuer|"
+    },
+    {
+      "name": "As Pursuer, Hit a Survivor with Lunge 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pursuer Tasks"
+      ],
+      "requires": "|DoD - Pursuer|"
+    },
+    {
+      "name": "As Pursuer, Kill a Slowed Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pursuer Tasks"
+      ],
+      "requires": "|DoD - Pursuer|"
+    },
+    {
+      "name": "As Pursuer, Get stunned while in Shroud",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pursuer Tasks"
+      ],
+      "requires": "|DoD - Pursuer|"
+    },
+    {
+      "name": "As Pursuer, Howl 3 or more Survivors with one Howl",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pursuer Tasks"
+      ],
+      "requires": "|DoD - Pursuer|"
+    },
+    {
+      "name": "As Pursuer, Unshroud 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pursuer Tasks"
+      ],
+      "requires": "|DoD - Pursuer|"
+    },
+    {
+      "name": "As Pursuer, Hit two or more Survivors with one Cleave/Lunge",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pursuer Tasks"
+      ],
+      "requires": "|DoD - Pursuer|"
+    },
+    {
+      "name": "As Pursuer, Hit two or more Survivors with one Chomp",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Pursuer Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Pursuer|"
+    },
+    {
+      "name": "As Badware, Be Buffed by 2 or more Computers at once",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Badware Tasks"
+      ],
+      "requires": "|DoD - Badware|"
+    },
+    {
+      "name": "As Badware, Have down 4 Computers",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Badware Tasks"
+      ],
+      "requires": "|DoD - Badware|"
+    },
+    {
+      "name": "As Badware, Throw a Survivor into a Computer with Bolt",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Badware Tasks"
+      ],
+      "requires": "|DoD - Badware|"
+    },
+    {
+      "name": "As Badware, Land Bolt 5 times",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Badware Tasks"
+      ],
+      "requires": "|DoD - Badware|"
+    },
+    {
+      "name": "As Badware, Rift onto a Survivor",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Badware Tasks"
+      ],
+      "requires": "|DoD - Badware|"
+    },
+    {
+      "name": "As Badware, Kill a Survivor with Bolt",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Badware Tasks"
+      ],
+      "requires": "|DoD - Badware|"
+    },
+    {
+      "name": "As Badware, Kill 3 Survivors",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Badware Tasks"
+      ],
+      "requires": "|DoD - Badware|"
+    },
+    {
+      "name": "As Badware, Hit a Block with Bolt",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Badware Tasks"
+      ],
+      "requires": "|DoD - Badware|"
+    },
+    {
+      "name": "As Badware, Have 4 Computers Destroyed",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Badware Tasks"
+      ],
+      "requires": "|DoD - Badware|"
+    },
+    {
+      "name": "As Badware, Win a Round",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Badware Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Badware|"
+    },
+    {
+      "name": "As Artful, Kill a Banana Peel",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Artful Tasks"
+      ],
+      "requires": "|DoD - Artful|"
+    },
+    {
+      "name": "As Artful, Snipe a Civilian from a large distance with a Rock",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Artful Tasks"
+      ],
+      "requires": "|DoD - Artful|"
+    },
+    {
+      "name": "As Artful, Hit a Ragdolled Civilian",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Artful Tasks"
+      ],
+      "requires": "|DoD - Artful|"
+    },
+    {
+      "name": "As Artful, Summon 2 or more Puppets at once",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Artful Tasks"
+      ],
+      "requires": "|DoD - Artful|"
+    },
+    {
+      "name": "As Artful, Trap a Civilian in a closed off section of a map with Implement",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Artful Tasks"
+      ],
+      "requires": "|DoD - Artful|"
+    },
+    {
+      "name": "As Artful, Kill a Survivors slowed by a Music Box",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Artful Tasks"
+      ],
+      "requires": "|DoD - Artful|"
+    },
+    {
+      "name": "As Artful, Place down max Walls and Music Boxes",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Artful Tasks"
+      ],
+      "requires": "|DoD - Artful|"
+    },
+    {
+      "name": "As Artful, Hit a Civilian with the startup of Implement",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Artful Tasks"
+      ],
+      "requires": "|DoD - Artful|"
+    },
+    {
+      "name": "As Artful, Hit a Civilian then immediately Repurpose them",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Artful Tasks"
+      ],
+      "requires": "|DoD - Artful|"
+    },
+    {
+      "name": "As Artful, Hit a Civilian 3 times while having a Repurposed Music Box",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Artful Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Artful|"
+    },
+    {
+      "name": "As Harken, Kill a Taunt",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Harken Tasks"
+      ],
+      "requires": "|DoD - Harken|"
+    },
+    {
+      "name": "As Harken, Have 3 or more Civilians in your zone at once",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Harken Tasks"
+      ],
+      "requires": "|DoD - Harken|"
+    },
+    {
+      "name": "As Harken, Damage a Civilian with Agitation 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Harken Tasks"
+      ],
+      "requires": "|DoD - Harken|"
+    },
+    {
+      "name": "As Harken, Pummel a Survivor 2 times",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Harken Tasks"
+      ],
+      "requires": "|DoD - Harken|"
+    },
+    {
+      "name": "As Harken, Kill a Survivor with Light Piercer or Agitation",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Harken Tasks"
+      ],
+      "requires": "|DoD - Harken|"
+    },
+    {
+      "name": "As Harken, Kill a Survivor with Pummel",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Harken Tasks"
+      ],
+      "requires": "|DoD - Harken|"
+    },
+    {
+      "name": "As Harken, Enter Enraged with max Rage",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Harken Tasks"
+      ],
+      "requires": "|DoD - Harken|"
+    },
+    {
+      "name": "As Harken, Kill 3 Survivors while Enraged",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Harken Tasks"
+      ],
+      "requires": "|DoD - Harken|"
+    },
+    {
+      "name": "As Harken, Kill 3 Survivors while Calm",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Harken Tasks"
+      ],
+      "requires": "|DoD - Harken|"
+    },
+    {
+      "name": "As Harken, Pull a Survivor to you after missing Pummel",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Harken Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Harken|"
+    },
+    {
+      "name": "As Killdroid, Kill a Survivor with Propel",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Killdroid Tasks"
+      ],
+      "requires": "|DoD - Killdroid|"
+    },
+    {
+      "name": "As Killdroid, Kill a Revolver",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Killdroid Tasks"
+      ],
+      "requires": "|DoD - Killdroid|"
+    },
+    {
+      "name": "As Killdroid, Hit a Survivor with the Killbot dropping",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Killdroid Tasks"
+      ],
+      "requires": "|DoD - Killdroid|"
+    },
+    {
+      "name": "As Killdroid, Kill a Survivor while Flying",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Killdroid Tasks"
+      ],
+      "requires": "|DoD - Killdroid|"
+    },
+    {
+      "name": "As Killdroid, Drop onto a Survivor with Propel out of Flight",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Killdroid Tasks"
+      ],
+      "requires": "|DoD - Killdroid|"
+    },
+    {
+      "name": "As Killdroid, Fall off the map",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Killdroid Tasks"
+      ],
+      "requires": "|DoD - Killdroid|"
+    },
+    {
+      "name": "As Killdroid, Kill a Survivor with a Killbot",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Killdroid Tasks"
+      ],
+      "requires": "|DoD - Killdroid|"
+    },
+    {
+      "name": "As Killdroid, Have down 4 Killbots",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Killdroid Tasks"
+      ],
+      "requires": "|DoD - Killdroid|"
+    },
+    {
+      "name": "As Killdroid, Shoot a Survivor from a large distance",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Killdroid Tasks"
+      ],
+      "requires": "|DoD - Killdroid|"
+    },
+    {
+      "name": "As Killdroid, Hit 2 or more Survivors with one Rocket",
+      "region": "Killer Tasks",
+      "category": [
+        "DoD",
+        "DoD - Killdroid Tasks",
+        "Final Task"
+      ],
+      "requires": "|DoD - Killdroid|"
+    },
+    {
       "name": "As Sonic, Max out your Dodge Meter after it hits 0",
       "region": "Survivor Tasks",
       "category": [
