@@ -56,7 +56,21 @@
             "playing_dod"
         ]
     },
+    "Synergies": {
+        "hidden": true,
+        "yaml_option": ["synergies"]
+    },
+    "DoD Synergies": {
+        "show_if_option": [
+            "synergies"
+        ]
+    },
     "DoD Killers": {
+        "show_if_option": [
+            "playing_dod"
+        ]
+    },
+    "DoD Killer Skins": {
         "show_if_option": [
             "playing_dod"
         ]

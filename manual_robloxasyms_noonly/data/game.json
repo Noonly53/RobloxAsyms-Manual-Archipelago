@@ -3,15 +3,11 @@
   "game": "RobloxAsyms",
   "creator": "Noonly",
   "death_link": true,
-  "filler_item_name": "Random Skins of Your Choice!",
+  "filler_item_name": "Random Skin of Your Choice!",
   "starting_items": [
     {
       "item_categories": ["All Skins"],
       "random": 20
-    },
-    {
-      "item_categories": ["All Survivors"],
-      "random": 2
     }
   ]
 }
