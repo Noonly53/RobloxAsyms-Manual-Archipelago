@@ -86,4 +86,5 @@
 ###### Doofnugget - Secondary tester and Supervisor, DoD Task Recommender
 ###### Bellflower - Lead BIAST Planner
 ###### H4Z3L - Lead JOMA Planner
+###### DB - Lead Trap creator, Inspiritation 
 ###### Chat GPT - Being useless because no ai was used in the creation of this AP :3
