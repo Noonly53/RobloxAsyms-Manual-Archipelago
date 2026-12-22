@@ -11,6 +11,26 @@
       "requires": "|Wintoken:5|"
     },
     {
+      "name": "Win - Completionist",
+      "desc": "Complete 70% of your tasks",
+      "region": "Survivor Tasks",
+      "victory": true,
+      "category": [
+        "Win Button"
+      ],
+      "requires": "{percentOfTasks(70)}"
+    },
+    {
+      "name": "Win - Completionist+",
+      "desc": "Complete 90% of your tasks",
+      "region": "Survivor Tasks",
+      "victory": true,
+      "category": [
+        "Win Button"
+      ],
+      "requires": "{percentOfTasks(90)}"
+    },
+    {
       "name": "As Noob, Stay in chase for a full minute",
       "region": "Survivor Tasks",
       "category": [ 

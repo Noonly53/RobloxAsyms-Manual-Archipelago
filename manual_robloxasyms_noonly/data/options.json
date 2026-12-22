@@ -3,13 +3,15 @@
     "_comment": "Add a _ before an option name to comment it out and it wont be added to the apworld",
     "core": {
         "goal":{
-            "_comment": [
-                "Using 'goal' as the name of an option let you override some of the generated goal parameters"
-            ],
-            "display_name": "The End Objective",
-            "description": "How to End your Randomized playthrough.",
-            "aliases": {"easiest": 0},
-            "hidden": false
+            "display_name": "Goal Type",
+            "description": ["How to Goal in Asyms (yes)",
+                            "Wintokens: collect your Wintokens",
+                            "Completionist: complete 70% of your tasks",
+                            "Completionist+: complete 90% of your tasks"],
+            "aliases": {"wintokens": 0,
+                        "completionist": 1,
+                        "completionist+": 2,
+                        "completionist_plus": 2}
         },
         "death_link": {
             "default": false

@@ -240,7 +240,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
 
     # Edit wintoken required amount
     for location in location_table:
-        if "Win " in location["name"]:
+        if location["name"] == "Win - Collect your necessary Wintokens":  # only the Wintoken goal, not the Completionist one
             location["requires"] = f"|Wintoken:{get_option_value(multiworld, player, "wintoken_amount")}|"
             break
 
