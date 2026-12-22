@@ -123,7 +123,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
         "Forsaken Gens"
     ] # These categories will not be included in the category_table, therefore they will not be randomized if a location has any of these categories
     
-
+    
     # Remove any location relating to a game if that said game is turned off
     for game in get_games(multiworld, player):
         if not game["option"]:
@@ -232,6 +232,9 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
             removed_items.append(item["name"])
             
     item_config["Wintoken"] = world.options.wintoken_amount.value + 5
+
+    if get_option_value(multiworld, player, "goal") != 0:
+        item_config["Wintoken"] = 0
     
     return item_config
 
