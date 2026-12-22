@@ -5126,6 +5126,7 @@
     },
     {
       "name": "As Killdroid, Fall off the map",
+      "desc": "[Insert Kratos Falling Meme]",
       "region": "Killer Tasks",
       "category": [
         "DoD",
@@ -5144,6 +5145,7 @@
     },
     {
       "name": "As Killdroid, Have down 4 Killbots",
+      "desc": "Kill-bots... ROLL-OUT",
       "region": "Killer Tasks",
       "category": [
         "DoD",
@@ -5190,6 +5192,7 @@
     },
     {
       "name": "As Sonic, Send an Executioner off a ledge with Dropdash",
+      "desc": "So long a' nerd",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -5216,7 +5219,7 @@
       "requires": "|OM - Sonic| OR |OM - Sonic - Dropdash|"
     },
     {
-      "name": "As Sonic, Pick up 3 Survivors with one Peelout",
+      "name": "As Sonic, Pick up 3 different Survivors with one Peelout",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -5243,7 +5246,8 @@
       "requires": "|OM - Sonic| OR (|OM - Sonic - Dropdash| OR |OM - Sonic - Peelout|)"
     },
     {
-      "name": "As Sonic, Carry a Survivor into Not Perfect's Void",
+      "name": "As Sonic, You're Coming Down With Me!",
+      "desc": "Carry a Survivor into Not Perfect's Void",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -5253,6 +5257,7 @@
     },
     {
       "name": "As Sonic, Try (and fail) to pick up Eggman or Metal Sonic with Peelout",
+      "desc": "They just too heavy",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -5271,8 +5276,8 @@
       "requires": "|OM - Tails| OR |OM - Tails - Laser Cannon - Default|"
     },
     {
-      "name": "As Tails, [Insert Kratos Falling Meme]",
-      "desc": "As Tails, Use a full Glide charge, then fall further than you flew",
+      "name": "As Tails, Use a full Glide charge, then fall further than you flew",
+      "desc": "[Insert Kratos Falling Meme]",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -5299,7 +5304,8 @@
       "requires": "|OM - Tails| OR (|OM - Tails - Laser Cannon - Default| AND |OM - Tails - Glide|)"
     },
     {
-      "name": "As Tails, Go under a structure, then land on top of it",
+      "name": "As Tails, Over and Under!",
+      "desc": "Go under a structure, then land on top of it",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -5335,7 +5341,8 @@
       "requires": "|OM - Tails| OR (|OM - Tails - Laser Cannon - Default| OR |OM - Tails - Laser Cannon - Burst| OR |OM - Tails - Glide|)"
     },
     {
-      "name": "As Tails, Get picked up by a Sonic (Best Friends!)",
+      "name": "As Tails, Get picked up by a Sonic",
+      "desc": "Best Friends!",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -6008,8 +6015,7 @@
       "requires": "|OM - 2011X|"
     },
     {
-      "name": "As 2011X, Dodge with Invisibility, God's Trickery, or Entering Rage",
-      "desc": "As 2011X, Dodge a Stun",
+      "name": "As 2011X, Dodge a Stun with Invisibility, God's Trickery, or Entering Rage",
       "region": "Killer Tasks",
       "category": [
         "OM",
