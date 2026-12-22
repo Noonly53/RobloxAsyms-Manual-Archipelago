@@ -1189,16 +1189,21 @@ class ManualContext(SuperContext):
                                                 category_count += 1
 
                                                 if location_button.victory:
+                                                    goal_met = True  # Wintokens goal: no task count to wait for
                                                     progress = self.ctx.get_goal_progress()
                                                     if progress:
                                                         done, needed = progress
+                                                        goal_met = done >= needed
                                                         location_button.text = f"GOAL: {self.ctx.goal_location['name']} ({done} / {needed})"
-                                                        location_button.disabled = done < needed  # greyed out and unclickable until you've done enough
                                                         location_button.fit_width()  # the text got longer
 
-                                                if location_button.victory and "__Victory__" in self.ctx.tracker_reachable_events:
-                                                    location_button.background_color = self.ctx.colors['location_in_logic']
-                                                    reachable_count += 1
+                                                    # green (and counted towards the category) only once you can actually win;
+                                                    # until then it looks out of logic. Clicking early is blocked in victory_button_callback.
+                                                    if goal_met and "__Victory__" in self.ctx.tracker_reachable_events:
+                                                        location_button.background_color = self.ctx.colors['location_in_logic']
+                                                        reachable_count += 1
+                                                    else:
+                                                        location_button.background_color = self.ctx.colors['location_default']
 
                                                 continue
 
