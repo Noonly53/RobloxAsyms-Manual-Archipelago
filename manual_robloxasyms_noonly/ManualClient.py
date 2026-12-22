@@ -406,10 +406,13 @@ class ManualContext(SuperContext):
             id: int = None
             desc: str = None  # the location's "desc", shown in the hover tooltip
 
+            shared_width = dp(400)  # every location button is this wide: the widest one's width, set after the list is built
+
             def fit_width(self):
-                """At least the usual 400 wide, but wider when the text needs it so long names don't spill off the edges."""
+                """Measure how wide this button's text needs it to be, then use the shared width (or its own, if that's somehow wider)."""
                 self.texture_update()
-                self.width = max(dp(400), self.texture_size[0] + dp(24))
+                self.natural_width = self.texture_size[0] + dp(24)
+                self.width = max(TreeViewButton.shared_width, self.natural_width)
 
         class TreeViewScrollView(ScrollView, TreeViewNode):
             pass
@@ -760,6 +763,7 @@ class ManualContext(SuperContext):
                     self._tooltip_touch_bound = True
                 self.hide_location_tooltip()
                 self.location_buttons = []
+                TreeViewButton.shared_width = dp(400)  # recalculated below once every button exists
 
                 self.controls_panel.clear_widgets()
                 self.tracker_and_locations_panel.clear_widgets()
@@ -932,8 +936,14 @@ class ManualContext(SuperContext):
                         location_button = TreeViewButton(text=victory_text, size_hint=(None, None), height=dp(30), width=dp(400))
                         location_button.victory = True
                         location_button.fit_width()
+                        self.location_buttons.append(location_button)
                         location_button.bind(on_release=self.victory_button_callback)
                         category_layout.add_widget(location_button)
+
+                # make every location button as wide as the widest one, so the list lines up
+                TreeViewButton.shared_width = max([dp(400)] + [btn.natural_width for btn in self.location_buttons])
+                for btn in self.location_buttons:
+                    btn.width = TreeViewButton.shared_width
 
                 tracker_panel_scrollable.add_widget(tracker_panel)
                 locations_panel_scrollable.add_widget(locations_panel)
