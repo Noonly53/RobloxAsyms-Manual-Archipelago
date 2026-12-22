@@ -17,6 +17,9 @@
     "OM": {
         "hidden": true
     },
+    "PS": {
+        "hidden": true
+    },
     "JOMA": {
         "hidden": true
     },
@@ -88,6 +91,16 @@
     "OM Executioner Variants": {
         "show_if_option": [
             "playing_om"
+        ]
+    },
+    "PS Users": {
+        "show_if_option": [
+            "playing_ps"
+        ]
+    },
+    "PS Terminators": {
+        "show_if_option": [
+            "playing_ps"
         ]
     },
     "JOMA Survivors": {

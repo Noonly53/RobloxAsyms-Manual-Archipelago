@@ -17,7 +17,7 @@
         "filler_traps": {
             "_comment": "Using values here let you set a 'recommended' filler_trap percentage or even a default percentage",
             "values": {
-                "recommended": 20
+                "recommended": 10
             }
         }
     },
@@ -27,7 +27,7 @@
             "display_name": "Wintoken Amount",
             "description": [
                 "How many Wintokens will be included in generation",
-                "Only applies if the goal is: Collect all WiDntokens",
+                "Only applies if the goal is: Collect all Wintokens",
                 "Automatically adds 5 extra wintokens",
                 "Larger number = Longer playthrough"
             ],
@@ -36,17 +36,31 @@
             "range_end": 30,
             "group": "Goal Options"
         },
-        "tasks_per_character":{
+        "tasks_per_survivor":{
             "type": "Range",
-            "display_name": "Tasks Per Character",
-            "description": [ "Amount of tasks / locations for each character when generated.",
-                            "Random Each = Random amount for each character",
-                            "Only Supports - Forsaken, Outcome Memories, JOMA and Pursuitcore" ],
+            "display_name": "Tasks Per Survivor",
+            "description": [ "Amount of tasks / locations for each Survivor when generated.",
+                            "Random Each = Random amount for each Survivor" ],
             "range_start": 3,
             "default": 5,
             "range_end": 10,
             "values": {
                 "random for each character": 11
+            },
+            "group": "Global Options"
+        },
+        "tasks_per_killer":{
+            "type": "Range",
+            "display_name": "Tasks Per Killer",
+            "description": [ "Amount of tasks / locations for each Killer when generated.",
+                            "Random Each = Random amount for each Killer",
+                            "0 = Killers left out of generation" ],
+            "range_start": 0,
+            "default": 5,
+            "range_end": 10,
+            "values": {
+                "random for each character": 11,
+                "remove Killers": 0
             },
             "group": "Global Options"
         },
@@ -119,8 +133,15 @@
             "type": "Toggle",
             "default": false,
             "display_name": "Playing Outcome Memories",
-            "description": "Includes Forsaken in Generation, must be on for any following Options in this category.",
+            "description": "Includes Outcome Memories in Generation, must be on for any following Options in this category.",
             "group": "Outcome Memories"
+        },
+        "playing_ps":{
+            "type": "Toggle",
+            "default": false,
+            "display_name": "Playing Pursuitcore",
+            "description": "Includes Pursuitcore in Generation, must be on for any following Options in this category.",
+            "group": "Pursuitcore"
         },
         "playing_joma":{
             "type": "Toggle",

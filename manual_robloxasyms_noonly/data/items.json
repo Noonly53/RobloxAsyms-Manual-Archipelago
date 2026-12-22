@@ -440,6 +440,16 @@
       "progression": true
     },
     {
+      "name": "Forsaken - Dusekkar - Omniscience",
+      "category": [
+        "All Survivors",
+        "Forsaken",
+        "Forsaken Survivors",
+        "Moves"
+      ],
+      "useful": true
+    },
+    {
       "name": "Forsaken - Taph",
       "category": [
         "All Survivors",
@@ -1299,6 +1309,430 @@
         "Survivors",
         "OM",
         "OM Executioners"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Dante",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Dante - Quick Swing",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Dante - Wingbeat",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Mikaela",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Mikaela - Snipe",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Mikaela - Smokebomb",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Mikaela - Do the Dew",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Nyan",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Nyan - Slide",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Nyan - Tartshare",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Fukatsuki",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Fukatsuki - Bunny",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Fukatsuki - Frog",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Fukatsuki - Lucky Cat",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Fukatsuki - Bike",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Fukatsuki - Knife",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Fukatsuki - Statue",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Crafter",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Crafter - Sword",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Crafter - Pickaxe",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Crafter - Dirt Wall",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Crafter - Stone Wall",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Crafter - Minecart",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Vinnie",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Vinnie - Popup Block",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Vinnie - Serpent Crash",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Tac9",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Tac9 - Walljump",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Tac9 - Divekick",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Tac9 - Skullbuster",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Tac9 - Dropkick",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Roflpix",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Roflpix - Movement Opportunity",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Roflpix - Camcheck",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - The Kit",
+      "category": [
+        "All Survivors",
+        "Survivors",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - The Kit - Pistol",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - The Kit - Charge Up",
+      "category": [
+        "All Survivors",
+        "Moves",
+        "PS",
+        "PS Users"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - PartyPwny",
+      "category": [
+        "All Killers",
+        "PS",
+        "PS Terminators"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - DotX",
+      "category": [
+        "All Killers",
+        "PS",
+        "PS Terminators"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Blankstare",
+      "category": [
+        "All Killers",
+        "PS",
+        "PS Terminators"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Sweep",
+      "category": [
+        "All Killers",
+        "PS",
+        "PS Terminators"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Captain Limewire",
+      "category": [
+        "All Killers",
+        "PS",
+        "PS Terminators"
+      ],
+      "progression": true
+    },
+    {
+      "name": "PS - Jack Noir",
+      "category": [
+        "All Killers",
+        "PS",
+        "PS Terminators"
       ],
       "progression": true
     },

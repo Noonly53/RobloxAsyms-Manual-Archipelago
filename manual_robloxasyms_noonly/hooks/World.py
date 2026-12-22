@@ -78,6 +78,12 @@ def get_games(multiworld: MultiWorld, player: int) -> list[dict]:
             "killeramount": 1
         },
         {
+            "name": "PS",
+            "option": get_option_value(multiworld, player, "playing_ps"),
+            "survivoramount": 2 if movesanity else 1,
+            "killeramount": 1
+        },
+        {
             "name": "JOMA",
             "option": get_option_value(multiworld, player, "playing_joma"),
             "survivoramount": 4 if movesanity else 2,
@@ -140,16 +146,19 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
                 if category in location["category"]:
                     # Add the location to the list of the locations in said category
                     locations_in_category.append(location["name"])
-                    if "Final Task" in location["category"] and get_option_value(multiworld, player, "tasks_per_character") != 11:
-                        if len(locations_in_category) < get_option_value(multiworld, player, "tasks_per_character"):
+                    option = get_option_value(multiworld, player, "tasks_per_survivor") if location["region"] == "Survivor Tasks" else get_option_value(multiworld, player, "tasks_per_killer")
+                    if option == 0:
+                        continue
+                    elif "Final Task" in location["category"] and option != 11:
+                        if len(locations_in_category) < option:
                             # if it doesn't have as many locations as is specified by the option, just use the max number
                             location_number = len(locations_in_category)
                         else:
-                            location_number = get_option_value(multiworld, player, "tasks_per_character")
+                            location_number = option
                         # Choose a specified amount of locations for that category randomly
                         locations_to_keep.extend(world.random.sample(locations_in_category, location_number))
                         pass
-                    elif "Final Task" in location["category"] and get_option_value(multiworld, player, "tasks_per_character") == 11:
+                    elif "Final Task" in location["category"] and option == 11:
                         # If random for each is on, make it so each category has a random amount of locations based on how many locations are in the category
                         locations_to_keep.extend(world.random.sample(locations_in_category, world.random.randint(1, len(locations_in_category))))
                         pass
@@ -281,7 +290,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
     # Change the requires of each location to require both the Survivor and their respective Moves for the location to be in logic
     if get_option_value(multiworld, player, "move_sanity") == 3:
                 for location in location_table:
-                    location["requires"] = location["requires"].replace("OR", "AND")
+                    location["requires"] = location["requires"].replace("OR", "AND", 1)
                     location["requires"] = location["requires"].replace("(", "")
                     location["requires"] = location["requires"].replace(")", "")
 

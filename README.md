@@ -41,6 +41,7 @@
 
 - Maps - Progression
 - Survivor Moves - Progression / Useful
+    - Currently Dusekkar's Omniscience is just Useful because it does NOTHING
 
 ### Locations
 
@@ -63,11 +64,13 @@
     - These are chosen randomly, so each generation will have different tasks
 
 #### Move Sanity
-- An option to change the logic of tasks for Survivors
+- An option to change the logic of tasks for Survivors NOT KILLERS
     - Off: The items in the multiworld will only be the Survivors and the locations will only require the survivor connected to them
     - On: The items will be replaced with each Survivor's Individual moves, meaning you can only use their moves if you have them unlocked
     - Both: Both the Survivors and their Moves will be included as items, meaning both logic will work seperately
+        - For example: You can do every task for Noob if you have Noob, but only 1 task if you have Bloxy Cola
     - Both, Connected: Both the Survivors and their Moves will be included as items, however you will require the Survivor and their moves for a given location
+        - Currently somewhat bugged logic, be careful with this option
 - Currently only supports Forsaken, Outcome Memories, Pursuitcore, JOMA
 
 ### Forsaken
@@ -80,3 +83,7 @@
 ##### Credits
 ###### Noonly - Lead Programmer, Planner and Founder
 ###### Studmuffin2227 - Secondary Programmer, Icon creator and Supervisor
+###### Doofnugget - Secondary tester and Supervisor, DoD Task Recommender
+###### Bellflower - Lead BIAST Planner
+###### H4Z3L - Lead JOMA Planner
+###### Chat GPT - Being useless because no ai was used in the creation of this AP :3

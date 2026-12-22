@@ -6360,6 +6360,1326 @@
       "requires": "|OM - Fleetway|"
     },
     {
+      "name": "As Dante, Stun the Terminator 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Dante Tasks"
+      ],
+      "requires": "|PS - Dante| OR |PS - Dante - Wingbeat| OR |PS - Dante - Quick Swing|"
+    },
+    {
+      "name": "As Dante, Stun the Terminator with Wingbeat 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Dante Tasks"
+      ],
+      "requires": "|PS - Dante| OR |PS - Dante - Wingbeat|"
+    },
+    {
+      "name": "As Dante, Stun the Terminator with Quick Swing 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Dante Tasks"
+      ],
+      "requires": "|PS - Dante| OR |PS - Dante - Quick Swing|"
+    },
+    {
+      "name": "As Dante, Save a User by stunning the Terminator",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Dante Tasks"
+      ],
+      "requires": "|PS - Dante| OR |PS - Dante - Wingbeat| OR |PS - Dante - Quick Swing|"
+    },
+    {
+      "name": "As Dante, Use Wingbeat for Movement and Juke a Terminator",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Dante Tasks"
+      ],
+      "requires": "|PS - Dante| OR |PS - Dante - Wingbeat|"
+    },
+    {
+      "name": "As Dante, Stun a Terminator around a corner with Quick Swing",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Dante Tasks"
+      ],
+      "requires": "|PS - Dante| OR |PS - Dante - Quick Swing|"
+    },
+    {
+      "name": "As Dante, Survive a Round",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Dante Tasks"
+      ],
+      "requires": "|PS - Dante| OR (|PS - Dante - Quick Swing| AND |PS - Dante - Wingbeat|)"
+    },
+    {
+      "name": "As Dante, Jump up a tall wall with Wingbeat",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Dante Tasks"
+      ],
+      "requires": "|PS - Dante| OR |PS - Dante - Wingbeat|"
+    },
+    {
+      "name": "As Dante, Save 2 or More teammates with one Stun",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Dante Tasks"
+      ],
+      "requires": "|PS - Dante| OR |PS - Dante - Wingbeat| OR |PS - Dante - Quick Swing|"
+    },
+    {
+      "name": "As Dante, Hit a User with Wingbeat while a Zombie",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Dante Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - Dante| OR |PS - Dante - Wingbeat|"
+    },
+    {
+      "name": "As Mikaela, Snipe the Terminator 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Mikaela Tasks"
+      ],
+      "requires": "|PS - Mikaela| OR |PS - Mikaela - Snipe|"
+    },
+    {
+      "name": "As Mikaela, Evade chase by using Smokebomb",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Mikaela Tasks"
+      ],
+      "requires": "|PS - Mikaela| OR |PS - Mikaela - Smokebomb|"
+    },
+    {
+      "name": "As Mikaela, Snipe the Killer while Empowered by the Dew",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Mikaela Tasks"
+      ],
+      "requires": "|PS - Mikaela| OR (|PS - Mikaela - Snipe| AND |PS - Mikaela - Do the Dew|)"
+    },
+    {
+      "name": "As Mikaela, Get hit while Invisible",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Mikaela Tasks"
+      ],
+      "requires": "|PS - Mikaela| OR |PS - Mikaela - Smokebomb|"
+    },
+    {
+      "name": "As Mikaela, Do a 360 then Quickscope the Killer (kinda)",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Mikaela Tasks"
+      ],
+      "requires": "|PS - Mikaela| OR |PS - Mikaela - Snipe|"
+    },
+    {
+      "name": "As Mikaela, Stun the Killer while in chase",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Mikaela Tasks"
+      ],
+      "requires": "|PS - Mikaela| OR (|PS - Mikaela - Snipe| AND |PS - Mikaela - Do the Dew|)"
+    },
+    {
+      "name": "As Mikaela, Chug 5 Mountain Dews",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Mikaela Tasks"
+      ],
+      "requires": "|PS - Mikaela| OR |PS - Mikaela - Do the Dew|"
+    },
+    {
+      "name": "As Mikaela, Snipe the Terminator while a User is in chase",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Mikaela Tasks"
+      ],
+      "requires": "|PS - Mikaela| OR |PS - Mikaela - Snipe|"
+    },
+    {
+      "name": "As Mikaela, Land a fully charged shot 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Mikaela Tasks"
+      ],
+      "requires": "|PS - Mikaela| OR |PS - Mikaela - Snipe|"
+    },
+    {
+      "name": "As Mikaela, Snipe the Terminator from across the map",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Mikaela Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - Mikaela| OR |PS - Mikaela - Snipe|"
+    },
+    {
+      "name": "As Nyan, Heal a User to full",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Nyan Tasks"
+      ],
+      "requires": "|PS - Nyan| OR |PS - Nyan - Tartshare|"
+    },
+    {
+      "name": "As Nyan, Slide away from the Terminator 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Nyan Tasks"
+      ],
+      "requires": "|PS - Nyan| OR |PS - Nyan - Slide|"
+    },
+    {
+      "name": "As Nyan, Slide through the Terminator",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Nyan Tasks"
+      ],
+      "requires": "|PS - Nyan| OR |PS - Nyan - Slide|"
+    },
+    {
+      "name": "As Nyan, Heal a User while in chase",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Nyan Tasks"
+      ],
+      "requires": "|PS - Nyan| OR |PS - Nyan - Tartshare|"
+    },
+    {
+      "name": "As Nyan, Slide from one ledge to another",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Nyan Tasks"
+      ],
+      "requires": "|PS - Nyan| OR |PS - Nyan - Slide|"
+    },
+    {
+      "name": "As Nyan, Heal 50+ HP total",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Nyan Tasks"
+      ],
+      "requires": "|PS - Nyan| OR |PS - Nyan - Tartshare|"
+    },
+    {
+      "name": "As Nyan, Heal 20 HP in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Nyan Tasks"
+      ],
+      "requires": "|PS - Nyan| OR |PS - Nyan - Tartshare|"
+    },
+    {
+      "name": "As Nyan, Slide to a User and Proceed to heal them... Nonchalantly",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Nyan Tasks"
+      ],
+      "requires": "|PS - Nyan| OR (|PS - Nyan - Slide| AND |PS - Nyan - Tartshare|)"
+    },
+    {
+      "name": "As Nyan, Recieve Healing",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Nyan Tasks"
+      ],
+      "requires": "|PS - Nyan| OR |PS - Nyan - Tartshare| OR |PS - Nyan - Slide|"
+    },
+    {
+      "name": "As Nyan, Heal two different Users with one Tartshare",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Nyan Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - Nyan| OR |PS - Nyan - Tartshare| OR |PS - Nyan - Slide|"
+    },
+    {
+      "name": "As Fukatsuki, Speed up 3 Users with Bunny",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Fukatsuki Tasks"
+      ],
+      "requires": "|PS - Fukatsuki| OR |PS - Fukatsuki - Bunny|"
+    },
+    {
+      "name": "As Fukatsuki, Buff 3 Users with Frog",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Fukatsuki Tasks"
+      ],
+      "requires": "|PS - Fukatsuki| OR |PS - Fukatsuki - Frog|"
+    },
+    {
+      "name": "As Fukatsuki, Heal a User to 75 HP with Statue",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Fukatsuki Tasks"
+      ],
+      "requires": "|PS - Fukatsuki| OR |PS - Fukatsuki - Statue|"
+    },
+    {
+      "name": "As Fukatsuki, Buff 3 Users with Lucky Cat",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Fukatsuki Tasks"
+      ],
+      "requires": "|PS - Fukatsuki| OR |PS - Fukatsuki - Lucky Cat|"
+    },
+    {
+      "name": "As Fukatsuki, Stun the Terminator 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Fukatsuki Tasks"
+      ],
+      "requires": "|PS - Fukatsuki| OR |PS - Fukatsuki - Knife|"
+    },
+    {
+      "name": "As Fukatsuki, Escape chase with Bike",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Fukatsuki Tasks"
+      ],
+      "requires": "|PS - Fukatsuki| OR |PS - Fukatsuki - Bike|"
+    },
+    {
+      "name": "As Fukatsuki, Save a User by stunning the Terminator",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Fukatsuki Tasks"
+      ],
+      "requires": "|PS - Fukatsuki| OR |PS - Fukatsuki - Knife|"
+    },
+    {
+      "name": "As Fukatsuki, Heal 3 or more Users at once with Statue",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Fukatsuki Tasks"
+      ],
+      "requires": "|PS - Fukatsuki| OR |PS - Fukatsuki - Statue|"
+    },
+    {
+      "name": "As Fukatsuki, Buff a User in chase with Bunny",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Fukatsuki Tasks"
+      ],
+      "requires": "|PS - Fukatsuki| OR |PS - Fukatsuki - Bunny|"
+    },
+    {
+      "name": "As Fukatsuki, Jump up a high wall with Frog Boost",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Fukatsuki Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - Fukatsuki| OR |PS - Fukatsuki - Frog|"
+    },
+    {
+      "name": "As Crafter, Stun the Terminator 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Crafter Tasks"
+      ],
+      "requires": "|PS - Crafter| OR |PS - Crafter - Sword|"
+    },
+    {
+      "name": "As Crafter, Stun the Terminator with Minecart",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Crafter Tasks"
+      ],
+      "requires": "|PS - Crafter| OR (|PS - Crafter - Pickaxe| AND |PS - Crafter - Minecart|)"
+    },
+    {
+      "name": "As Crafter, Block the Terminator with a dirt wall",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Crafter Tasks"
+      ],
+      "requires": "|PS - Crafter| OR (|PS - Crafter - Pickaxe| AND |PS - Crafter - Dirt Wall|)"
+    },
+    {
+      "name": "As Crafter, Block the Terminator with a Stone Wall",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Crafter Tasks"
+      ],
+      "requires": "|PS - Crafter| OR (|PS - Crafter - Pickaxe| AND |PS - Crafter - Stone Wall|)"
+    },
+    {
+      "name": "As Crafter, Stun the Terminator with a Diamond Sword",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Crafter Tasks"
+      ],
+      "requires": "|PS - Crafter| OR (|PS - Crafter - Pickaxe| AND |PS - Crafter - Sword|)"
+    },
+    {
+      "name": "As Crafter, Save a User with Sword",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Crafter Tasks"
+      ],
+      "requires": "|PS - Crafter| OR |PS - Crafter - Sword|"
+    },
+    {
+      "name": "As Crafter, Stun the Terminator with a Golden Sword",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Crafter Tasks"
+      ],
+      "requires": "|PS - Crafter| OR (|PS - Crafter - Pickaxe| AND |PS - Crafter - Sword|)"
+    },
+    {
+      "name": "As Crafter, Get a Diamond with Wooden Tools",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Crafter Tasks"
+      ],
+      "requires": "|PS - Crafter| OR |PS - Crafter - Pickaxe|"
+    },
+    {
+      "name": "As Crafter, Push a stunned Terminator away with Minecart",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Crafter Tasks"
+      ],
+      "requires": "|PS - Crafter| OR (|PS - Crafter - Pickaxe| AND |PS - Crafter - Minecart|)"
+    },
+    {
+      "name": "As Crafter, Get interrupted while Mining",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Crafter Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - Crafter| OR |PS - Crafter - Pickaxe|"
+    },
+    {
+      "name": "As Vinnie, Stun the Terminator 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Vinnie Tasks"
+      ],
+      "requires": "|PS - Vinnie| OR |PS - Vinnie - Serpent Crash|"
+    },
+    {
+      "name": "As Vinnie, Block 3 attacks",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Vinnie Tasks"
+      ],
+      "requires": "|PS - Vinnie| OR |PS - Vinnie - Popup Block|"
+    },
+    {
+      "name": "As Vinnie, Block a Rush move like Party Hard",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Vinnie Tasks"
+      ],
+      "requires": "|PS - Vinnie| OR |PS - Vinnie - Popup Block|"
+    },
+    {
+      "name": "As Vinnie, Serpent Crash the Terminator with 1 Venom Apple",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Vinnie Tasks"
+      ],
+      "requires": "|PS - Vinnie| OR (|PS - Vinnie - Popup Block| AND |PS - Vinnie - Serpent Crash|)"
+    },
+    {
+      "name": "As Vinnie, Serpent Crash the Terminator with 2 Venom Apples",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Vinnie Tasks"
+      ],
+      "requires": "|PS - Vinnie| OR (|PS - Vinnie - Popup Block| AND |PS - Vinnie - Serpent Crash|)"
+    },
+    {
+      "name": "As Vinnie, Serpent Crash the Terminator with 3 Venom Apples",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Vinnie Tasks"
+      ],
+      "requires": "|PS - Vinnie| OR (|PS - Vinnie - Popup Block| AND |PS - Vinnie - Serpent Crash|)"
+    },
+    {
+      "name": "As Vinnie, Block an attack for a User",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Vinnie Tasks"
+      ],
+      "requires": "|PS - Vinnie| OR |PS - Vinnie - Popup Block|"
+    },
+    {
+      "name": "As Vinnie, Save a User with Serpent Crash",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Vinnie Tasks"
+      ],
+      "requires": "|PS - Vinnie| OR |PS - Vinnie - Serpent Crash|"
+    },
+    {
+      "name": "As Vinnie, Serpent Crash the Terminator with 0 Venom Apples",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Vinnie Tasks"
+      ],
+      "requires": "|PS - Vinnie| OR |PS - Vinnie - Serpent Crash|"
+    },
+    {
+      "name": "As Vinnie, Serpent Crash a User as a Zombie",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Vinnie Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - Vinnie| OR |PS - Vinnie - Serpent Crash|"
+    },
+    {
+      "name": "As Tac9, Dropkick the Terminator 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Tac9 Tasks"
+      ],
+      "requires": "|PS - Tac9| OR |PS - Tac9 - Dropkick|"
+    },
+    {
+      "name": "As Tac9, Divekick the Terminator 2 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Tac9 Tasks"
+      ],
+      "requires": "|PS - Tac9| OR (|PS - Tac9 - Walljump| AND |PS - Tac9 - Divekick|)"
+    },
+    {
+      "name": "As Tac9, Dropkick a Terminator effected by Skullbuster",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Tac9 Tasks"
+      ],
+      "requires": "|PS - Tac9| OR (|PS - Tac9 - Dropkick| AND |PS - Tac9 - Skullbuster|)"
+    },
+    {
+      "name": "As Tac9, Divekick a Terminator effected by Skullbuster",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Tac9 Tasks"
+      ],
+      "requires": "|PS - Tac9| OR (|PS - Tac9 - Divekick| AND |PS - Tac9 - Walljump| AND |PS - Tac9 - Skullbuster|)"
+    },
+    {
+      "name": "As Tac9, Walljump up to a higher leverage point",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Tac9 Tasks"
+      ],
+      "requires": "|PS - Tac9| OR |PS - Tac9 - Walljump|"
+    },
+    {
+      "name": "As Tac9, Have a User stun the Terminator while effected by Skullbuster",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Tac9 Tasks"
+      ],
+      "requires": "|PS - Tac9| OR |PS - Tac9 - Skullbuster|"
+    },
+    {
+      "name": "As Tac9, Use Dropkick for Distance",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Tac9 Tasks"
+      ],
+      "requires": "|PS - Tac9| OR |PS - Tac9 - Dropkick|"
+    },
+    {
+      "name": "As Tac9, Push the Terminator with Divekick's Shockwave",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Tac9 Tasks"
+      ],
+      "requires": "|PS - Tac9| OR (|PS - Tac9 - Walljump| AND |PS - Tac9 - Divekick|)"
+    },
+    {
+      "name": "As Tac9, Snipe a Terminator from a large distance with Skullbuster",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Tac9 Tasks"
+      ],
+      "requires": "|PS - Tac9| OR |PS - Tac9 - Skullbuster|"
+    },
+    {
+      "name": "As Tac9, Have Skullbuster Proc 3 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Tac9 Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - Tac9| OR |PS - Tac9 - Skullbuster|"
+    },
+    {
+      "name": "As Roflpix, Camcheck the Terminator 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Roflpix Tasks"
+      ],
+      "requires": "|PS - Roflpix| OR |PS - Roflpix - Camcheck|"
+    },
+    {
+      "name": "As Roflpix, Fill the Generator with 5 Gas Canisters in one round",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Roflpix Tasks"
+      ],
+      "requires": "|PS - Roflpix| OR |PS - Roflpix - Camcheck|"
+    },
+    {
+      "name": "As Roflpix, Escape chase with Movement Opportunity",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Roflpix Tasks"
+      ],
+      "requires": "|PS - Roflpix| OR |PS - Roflpix - Movement Opportunity|"
+    },
+    {
+      "name": "As Roflpix, Wallrun with Movement Opportunity",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Roflpix Tasks"
+      ],
+      "requires": "|PS - Roflpix| OR |PS - Roflpix - Movement Opportunity|"
+    },
+    {
+      "name": "As Roflpix, Use 100% Battery with one Movement Opportunity",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Roflpix Tasks"
+      ],
+      "requires": "|PS - Roflpix| OR |PS - Roflpix - Movement Opportunity|"
+    },
+    {
+      "name": "As Roflpix, Camcheck at Terminator, Fuel Canister, and Hyperlink Generator with one Camcheck",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Roflpix Tasks"
+      ],
+      "requires": "|PS - Roflpix| OR |PS - Roflpix - Camcheck|"
+    },
+    {
+      "name": "As Roflpix, Camcheck 5+ Fuel Canisters with one Camcheck",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Roflpix Tasks"
+      ],
+      "requires": "|PS - Roflpix| OR |PS - Roflpix - Camcheck|"
+    },
+    {
+      "name": "As Roflpix, Camcheck Sweep's Mines or Blankstare's Totem",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Roflpix Tasks"
+      ],
+      "requires": "|PS - Roflpix| OR |PS - Roflpix - Camcheck|"
+    },
+    {
+      "name": "As Roflpix, Bonk into a wall with Movement Opportunity",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Roflpix Tasks"
+      ],
+      "requires": "|PS - Roflpix| OR |PS - Roflpix - Movement Opportunity|"
+    },
+    {
+      "name": "As Roflpix, Bonk into the Terminator (Not yet really but imagine it does)",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - Roflpix Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - Roflpix| OR |PS - Roflpix - Movement Opportunity|"
+    },
+    {
+      "name": "As The Kit, Shoot the Terminator 20 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - The Kit Tasks"
+      ],
+      "requires": "|PS - The Kit| OR |PS - The Kit - Pistol|"
+    },
+    {
+      "name": "As The Kit, Double jump up a Wall",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - The Kit Tasks"
+      ],
+      "requires": "|PS - The Kit| OR |PS - The Kit - Pistol|"
+    },
+    {
+      "name": "As The Kit, Stun the Terminator with Charge Up",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - The Kit Tasks"
+      ],
+      "requires": "|PS - The Kit| OR |PS - The Kit - Charge Up|"
+    },
+    {
+      "name": "As The Kit, Ask for heals",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - The Kit Tasks"
+      ],
+      "requires": "|PS - The Kit| OR |PS - The Kit - Pistol| OR |PS - The Kit - Charge Up|"
+    },
+    {
+      "name": "As The Kit, Die",
+      "region": "Survivor Tasks",
+      "category": [
+        "PS",
+        "PS - The Kit Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - The Kit| OR |PS - The Kit - Pistol|"
+    },
+    {
+      "name": "As PartyPwny, Kill/Down a User with PARTY HARD",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - PartyPwny Tasks"
+      ],
+      "requires": "|PS - PartyPwny|"
+    },
+    {
+      "name": "As PartyPwny, Kill/Down a User with Kick",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - PartyPwny Tasks"
+      ],
+      "requires": "|PS - PartyPwny|"
+    },
+    {
+      "name": "As PartyPwny, Kick a User then Cakeslice them",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - PartyPwny Tasks"
+      ],
+      "requires": "|PS - PartyPwny|"
+    },
+    {
+      "name": "As PartyPwny, Use 4TH Wall 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - PartyPwny Tasks"
+      ],
+      "requires": "|PS - PartyPwny|"
+    },
+    {
+      "name": "As PartyPwny, PARTY HARD into a User after Kicking them",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - PartyPwny Tasks"
+      ],
+      "requires": "|PS - PartyPwny|"
+    },
+    {
+      "name": "As PartyPwny, PARTY HARD a User from a long distance",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - PartyPwny Tasks"
+      ],
+      "requires": "|PS - PartyPwny|"
+    },
+    {
+      "name": "As PartyPwny, Kill 3 Users",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - PartyPwny Tasks"
+      ],
+      "requires": "|PS - PartyPwny|"
+    },
+    {
+      "name": "As PartyPwny, Win a Round",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - PartyPwny Tasks"
+      ],
+      "requires": "|PS - PartyPwny|"
+    },
+    {
+      "name": "As PartyPwny, PARTY HARD a User while 4TH Wall is active",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - PartyPwny Tasks"
+      ],
+      "requires": "|PS - PartyPwny|"
+    },
+    {
+      "name": "As PartyPwny, Kick a User 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - PartyPwny Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - PartyPwny|"
+    },
+    {
+      "name": "As DotX, Counter an attack 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - DotX Tasks"
+      ],
+      "requires": "|PS - DotX|"
+    },
+    {
+      "name": "As DotX, Kill/down a User with HERE I COME",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - DotX Tasks"
+      ],
+      "requires": "|PS - DotX|"
+    },
+    {
+      "name": "As DotX, Hit 3 or more Users with one use of HERE I COME",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - DotX Tasks"
+      ],
+      "requires": "|PS - DotX|"
+    },
+    {
+      "name": "As DotX, Land the final Spindash of HERE I COME 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - DotX Tasks"
+      ],
+      "requires": "|PS - DotX|"
+    },
+    {
+      "name": "As DotX, Jumpscare a User by appearing on top of them",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - DotX Tasks"
+      ],
+      "requires": "|PS - DotX|"
+    },
+    {
+      "name": "As DotX, Kill/Down a User with a counter",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - DotX Tasks"
+      ],
+      "requires": "|PS - DotX|"
+    },
+    {
+      "name": "As DotX, Get Stunned while Spindashing",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - DotX Tasks"
+      ],
+      "requires": "|PS - DotX|"
+    },
+    {
+      "name": "As DotX, Kill 3 Users",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - DotX Tasks"
+      ],
+      "requires": "|PS - DotX|"
+    },
+    {
+      "name": "As DotX, Win a Round",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - DotX Tasks"
+      ],
+      "requires": "|PS - DotX|"
+    },
+    {
+      "name": "As DotX, Fail a counter and get stunned",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - DotX Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - DotX|"
+    },
+    {
+      "name": "As Blankstare, Kill/Down a User with Siphon",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Blankstare Tasks"
+      ],
+      "requires": "|PS - Blankstare|"
+    },
+    {
+      "name": "As Blankstare, Kill/Down two Users while in Demon Form",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Blankstare Tasks"
+      ],
+      "requires": "|PS - Blankstare|"
+    },
+    {
+      "name": "As Blankstare, Kill/Down a User with Transmute in Demon Form",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Blankstare Tasks"
+      ],
+      "requires": "|PS - Blankstare|"
+    },
+    {
+      "name": "As Blankstare, Kill/Down a User with Siphon in Demon Form",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Blankstare Tasks"
+      ],
+      "requires": "|PS - Blankstare|"
+    },
+    {
+      "name": "As Blankstare, Enter Demon Form with 2 Pillars down",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Blankstare Tasks"
+      ],
+      "requires": "|PS - Blankstare|"
+    },
+    {
+      "name": "As Blankstare, Teleport to a Totem a User is Destroying",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Blankstare Tasks"
+      ],
+      "requires": "|PS - Blankstare|"
+    },
+    {
+      "name": "As Blankstare, Stare Blankly at a User that whiffed",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Blankstare Tasks"
+      ],
+      "requires": "|PS - Blankstare|"
+    },
+    {
+      "name": "As Blankstare, Get stunned while holding a User",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Blankstare Tasks"
+      ],
+      "requires": "|PS - Blankstare|"
+    },
+    {
+      "name": "As Blankstare, Hit two or more Users with one Transmute in Demon Form",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Blankstare Tasks"
+      ],
+      "requires": "|PS - Blankstare|"
+    },
+    {
+      "name": "As Blankstare, Siphon a User 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Blankstare Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - Blankstare|"
+    },
+    {
+      "name": "As Sweep, Place down 15 Mines",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Sweep Tasks"
+      ],
+      "requires": "|PS - Sweep|"
+    },
+    {
+      "name": "As Sweep, Kill a User with a Mine",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Sweep Tasks"
+      ],
+      "requires": "|PS - Sweep|"
+    },
+    {
+      "name": "As Sweep, Hit two or more Users with one Mine",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Sweep Tasks"
+      ],
+      "requires": "|PS - Sweep|"
+    },
+    {
+      "name": "As Sweep, Have a User down themselves with a mine",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Sweep Tasks"
+      ],
+      "requires": "|PS - Sweep|"
+    },
+    {
+      "name": "As Sweep, Hit a User ragdolled by a Mine",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Sweep Tasks"
+      ],
+      "requires": "|PS - Sweep|"
+    },
+    {
+      "name": "As Sweep, Complete a Minesweeper round",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Sweep Tasks"
+      ],
+      "requires": "|PS - Sweep|"
+    },
+    {
+      "name": "As Sweep, Detonate a Mine and explode a User from a large distance",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Sweep Tasks"
+      ],
+      "requires": "|PS - Sweep|"
+    },
+    {
+      "name": "As Sweep, Use Solver 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Sweep Tasks"
+      ],
+      "requires": "|PS - Sweep|"
+    },
+    {
+      "name": "As Sweep, Directly hit a User with Implant",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Sweep Tasks"
+      ],
+      "requires": "|PS - Sweep|"
+    },
+    {
+      "name": "As Sweep, Kill/Down a User with a direct Implant",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Sweep Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - Sweep|"
+    },
+    {
+      "name": "As Captain Limewire, Hit 2 or more Survivors with on Limelock Shot",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Captain Limewire Tasks"
+      ],
+      "requires": "|PS - Captain Limewire|"
+    },
+    {
+      "name": "As Captain Limewire, Hit a User with Limelock 4 times",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Captain Limewire Tasks"
+      ],
+      "requires": "|PS - Captain Limewire|"
+    },
+    {
+      "name": "As Captain Limewire, Pull a User with Limewire 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Captain Limewire Tasks"
+      ],
+      "requires": "|PS - Captain Limewire|"
+    },
+    {
+      "name": "As Captain Limewire, Limewire Buster a User",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Captain Limewire Tasks"
+      ],
+      "requires": "|PS - Captain Limewire|"
+    },
+    {
+      "name": "As Captain Limewire, Kill/Down a User with Limewire Buster",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Captain Limewire Tasks"
+      ],
+      "requires": "|PS - Captain Limewire|"
+    },
+    {
+      "name": "As Captain Limewire, Close the distance with Torrential Leap 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Captain Limewire Tasks"
+      ],
+      "requires": "|PS - Captain Limewire|"
+    },
+    {
+      "name": "As Captain Limewire, Land on a User with Torrential Leap 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Captain Limewire Tasks"
+      ],
+      "requires": "|PS - Captain Limewire|"
+    },
+    {
+      "name": "As Captain Limewire, Kill/Down a User with Torrential Leap",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Captain Limewire Tasks"
+      ],
+      "requires": "|PS - Captain Limewire|"
+    },
+    {
+      "name": "As Captain Limewire, Kill 3 Users",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Captain Limewire Tasks"
+      ],
+      "requires": "|PS - Captain Limewire|"
+    },
+    {
+      "name": "As Captain Limewire, Kill/Down a Magnetized User",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Captain Limewire Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - Captain Limewire|"
+    },
+    {
+      "name": "As Jack Noir, Land a 3 Chain with Slash",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Jack Noir Tasks"
+      ],
+      "requires": "|PS - Jack Noir|"
+    },
+    {
+      "name": "As Jack Noir, Hit a chain of 3 Beheads",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Jack Noir Tasks"
+      ],
+      "requires": "|PS - Jack Noir|"
+    },
+    {
+      "name": "As Jack Noir, Land Behead then teleport and land the next Behead",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Jack Noir Tasks"
+      ],
+      "requires": "|PS - Jack Noir|"
+    },
+    {
+      "name": "As Jack Noir, Kill/Down a User with Behead",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Jack Noir Tasks"
+      ],
+      "requires": "|PS - Jack Noir|"
+    },
+    {
+      "name": "As Jack Noir, Hit the same User twice with one Behead Chain",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Jack Noir Tasks"
+      ],
+      "requires": "|PS - Jack Noir|"
+    },
+    {
+      "name": "As Jack Noir, Land Eldritch Tentacles 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Jack Noir Tasks"
+      ],
+      "requires": "|PS - Jack Noir|"
+    },
+    {
+      "name": "As Jack Noir, Activate The Red Miles",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Jack Noir Tasks"
+      ],
+      "requires": "|PS - Jack Noir|"
+    },
+    {
+      "name": "As Jack Noir, Kill a User after pulling them in",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Jack Noir Tasks"
+      ],
+      "requires": "|PS - Jack Noir|"
+    },
+    {
+      "name": "As Jack Noir, Have Red Miles hit 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Jack Noir Tasks"
+      ],
+      "requires": "|PS - Jack Noir|"
+    },
+    {
+      "name": "As Jack Noir, Teleport to a User 3 times",
+      "region": "Killer Tasks",
+      "category": [
+        "PS",
+        "PS - Jack Noir Tasks",
+        "Final Task"
+      ],
+      "requires": "|PS - Jack Noir|"
+    },
+    {
       "name": "As Noob, Push an Adversary off an Edge 5 times",
       "region": "Survivor Tasks",
       "category": [
