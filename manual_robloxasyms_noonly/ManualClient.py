@@ -9,6 +9,7 @@ import typing
 from typing import Any, Dict, List, Optional
 from enum import IntEnum
 
+import math
 import requests
 from worlds import AutoWorldRegister, network_data_package
 from worlds.LauncherComponents import icon_paths
@@ -215,6 +216,15 @@ class ManualContext(SuperContext):
         name = self.location_names.lookup_in_game(id)
         return self.get_location_by_name(name)
 
+    def get_goal_progress(self):
+        """(done, needed) for a Completionist goal, or None for other goals."""
+        match = re.search(r"percentOfTasks\((\d+)\)", self.goal_location.get("requires", ""))
+        if not match:
+            return None
+        done = len(self.checked_locations)
+        total = done + len(self.missing_locations)
+        return done, math.ceil(total * int(match.group(1)) / 100)
+    
     def get_location_desc(self, id) -> str:
         """The location's "desc" from locations.json (what you actually have to do), or "" if it has none."""
         desc = self.get_location_by_id(id).get("desc")
@@ -1178,6 +1188,14 @@ class ManualContext(SuperContext):
                                                 show_button_during_search(location_button)
                                                 category_count += 1
 
+                                                if location_button.victory:
+                                                    progress = self.ctx.get_goal_progress()
+                                                    if progress:
+                                                        done, needed = progress
+                                                        location_button.text = f"GOAL: {self.ctx.goal_location['name']} ({done} / {needed})"
+                                                        location_button.disabled = done < needed  # greyed out and unclickable until you've done enough
+                                                        location_button.fit_width()  # the text got longer
+
                                                 if location_button.victory and "__Victory__" in self.ctx.tracker_reachable_events:
                                                     location_button.background_color = self.ctx.colors['location_in_logic']
                                                     reachable_count += 1
@@ -1276,7 +1294,14 @@ class ManualContext(SuperContext):
                             hovered_obj.focus = True
 
                     return
-
+                
+                progress = self.ctx.get_goal_progress()
+                if progress:
+                    done, needed = progress
+                    if done < needed:
+                        logger.info(f"Not yet! You've completed {done} tasks, and need {needed} to win.")
+                        return
+                    
                 self.ctx.items_received.append("__Victory__")
                 self.ctx.syncing = True
 
