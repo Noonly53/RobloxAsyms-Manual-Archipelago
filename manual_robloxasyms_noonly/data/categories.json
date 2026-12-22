@@ -6,7 +6,8 @@
         "hidden": true
     },
     "Forsaken Gens": {
-        "hidden": true
+        "hidden": true,
+        "yaml_option": ["gensanity"]
     },
     "Final Task": {
         "hidden": true
