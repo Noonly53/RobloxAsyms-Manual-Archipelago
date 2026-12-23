@@ -1,7 +1,7 @@
 # Object classes from AP core, to represent an entire MultiWorld and this individual World that's part of it
 from typing import Any
 from worlds.AutoWorld import World
-from BaseClasses import MultiWorld, CollectionState, Item
+from BaseClasses import MultiWorld, CollectionState, Item, ItemClassification
 from Options import OptionError
 
 # Object classes from Manual -- extending AP core -- representing items and locations that are used in generation
@@ -93,11 +93,13 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     """
     # the games list is built by get_games() wherever it's needed, so it always uses this player's final options
 
-    for game in get_games(multiworld, player):
+    games = get_games(multiworld, player)
+    games_disabled = 0
+    for game in games:
         if not game["option"]:
             games_disabled += 1
 
-    if games_disabled == 6:
+    if games_disabled == len(games):  # every game is off (works however many games are in get_games)
         raise OptionError("Turn on a game stupid bitch")
         
     pass
@@ -159,17 +161,18 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
                         locations_to_keep.extend(world.random.sample(locations_in_category, world.random.randint(3, len(locations_in_category))))
                         pass
 
+        survivor_limit = 3
         for game in get_games(multiworld, player):
             if game["option"]:
-                survivor_limit = 3
                 survivor_limit += game["survivoramount"]
 
-        removed_characters = get_option_value(multiworld, player, "removed_characters") if len(get_option_value(multiworld, player, "removed_characters")) < survivor_limit else multiworld.random.sample(len(get_option_value(multiworld, player, "removed_characters")), survivor_limit)
+        multiworld.worlds[player].options.removed_characters.value = get_option_value(multiworld, player, "removed_characters") if len(get_option_value(multiworld, player, "removed_characters")) < survivor_limit else multiworld.random.sample(sorted(get_option_value(multiworld, player, "removed_characters")), survivor_limit)
+        logging.info(get_option_value(multiworld, player, "removed_characters"))
         # Remove any locations that are not in locations_to_keep and not in any special categorys
         for location in location_table:
             if location["name"] not in locations_to_keep and not any(category in location["category"] for category in sacred_categories) and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
-            if any(character in location["requires"] for character in removed_characters) and location["name"] not in locationNamesToRemove:
+            if any(character in location["requires"] for character in get_option_value(multiworld, player, "removed_characters")) and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
 
         # Gensanity Amount Editing
@@ -192,6 +195,40 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
             for location in list(region.locations):
                 if location.name in locationNamesToRemove:
                     region.locations.remove(location)
+
+    # only the Completionist goals need the "Task Done" events; skipping them otherwise keeps generation fast
+    goal_index = get_option_value(multiworld, player, "goal") or 0
+    goal_name = world.victory_names[goal_index] if goal_index < len(world.victory_names) else ""
+    goal_requires = world.location_name_to_location.get(goal_name, {}).get("requires", "")
+    if isinstance(goal_requires, str) and "percentOfTasks" in goal_requires:
+        create_task_done_events(world, multiworld, player)
+
+
+TASK_DONE_EVENT = "Task Done"
+
+def create_task_done_events(world: World, multiworld: MultiWorld, player: int) -> None:
+    """
+    For the Completionist goals: give every remaining check a hidden event location, in the same region,
+    holding a "Task Done" event item. The event is in logic exactly when its check is, so percentOfTasks
+    can just count "Task Done" items instead of re-checking hundreds of locations every time (which was
+    making generation time out).
+    """
+    victory_names = set(getattr(world, "victory_names", []))
+    task_locations = [
+        location for region in multiworld.regions if region.player == player
+        for location in region.locations
+        if location.address is not None and location.name not in victory_names
+    ]
+
+    for task in task_locations:
+        event = ManualLocation(player, f"{task.name} ({TASK_DONE_EVENT})", None, task.parent_region)
+        # the task's own rule is set later by Manual, so look it up when the event is checked, not now
+        event.access_rule = lambda state, task=task: task.access_rule(state)
+        event.show_in_spoiler = False  # keep hundreds of these out of the spoiler log
+        event.place_locked_item(ManualItem(TASK_DONE_EVENT, ItemClassification.progression, None, player=player))
+        task.parent_region.locations.append(event)
+
+    world.task_done_event_count = len(task_locations)
 
 # This hook allows you to access the item names & counts before the items are created. Use this to increase/decrease the amount of a specific item in the pool
 # Valid item_config key/values:
@@ -221,7 +258,8 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
                 removed_items.append(item["name"])
     elif get_option_value(multiworld, player, "move_sanity") == 1:
         for item in item_table:
-            if "Survivors" in item.get("category", []) and item["name"] not in removed_items:
+            # killers are skipped: OM Executioners also have the "Survivors" category, but have no moves to replace them
+            if "Survivors" in item.get("category", []) and "All Killers" not in item.get("category", []) and item["name"] not in removed_items:
                 item_config.pop(item["name"], None)
                 removed_items.append(item["name"])
     else:
@@ -234,7 +272,7 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
             removed_items.append(item["name"])
 
     # Remove Killers if the slider is equal to 0
-    if get_option_value(multiworld, player, "tasks_per_killer"):
+    if get_option_value(multiworld, player, "tasks_per_killer") == 0:
         for item in item_table:
             if "All Killers" in item.get("category", []) and item["name"] not in removed_items:
                 item_config.pop(item["name"], None),
@@ -281,7 +319,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
     if killerAmount > 2:
         killerAmount = 2
 
-    if get_option_value(multiworld, player, "tasks_per_killer"):
+    if get_option_value(multiworld, player, "tasks_per_killer") == 0:
         killerAmount = 0
 
     #Noonotes - before create items starting (the function we in rn) runs after the before create items all, meaning we can just search for any character remaining in the item_pool.
@@ -298,11 +336,12 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
 
     # Change the requires of each location to require both the Survivor and their respective Moves for the location to be in logic
     if get_option_value(multiworld, player, "move_sanity") == 3:
-                for location in location_table:
+                for location in location_table[4:]:
                     location["requires"] = location["requires"].replace("OR", "AND", 1)
                     location["requires"] = location["requires"].replace("(", "")
                     location["requires"] = location["requires"].replace(")", "")
-
+    for location in location_table:
+        logging.info(location["requires"])
     return item_pool
 
 # The item pool after starting items are processed but before filler is added, in case you want to see the raw item pool at that stage

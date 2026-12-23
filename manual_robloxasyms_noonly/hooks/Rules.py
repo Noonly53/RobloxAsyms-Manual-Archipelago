@@ -32,26 +32,14 @@ def percentOfTasks(world: World, multiworld: MultiWorld, state: CollectionState,
     """
     Completionist goals: true once at least `percentage` % of this player's checks are in logic.
     Use it in a requires like {percentOfTasks(70)}; change the number in locations.json to tweak a goal.
-    Counts every real check the player has (tasks, gensanity, moves...), not the Win buttons or events.
+    Counts the hidden "Task Done" events made in hooks/World.py (one per check, not the Win buttons),
+    so it's a quick item count instead of checking every location.
     Logic can only see items, so this means "enough tasks are doable", not "enough tasks are done".
     """
     import math
+    from .World import TASK_DONE_EVENT
 
-    # the list of checks doesn't change once generation reaches the rules, so build it once per player
-    task_locations = getattr(world, "_percent_goal_locations", None)
-    if task_locations is None:
-        task_locations = [
-            location for location in multiworld.get_locations(player)
-            if location.address is not None and location.name not in world.victory_names
-        ]
-        world._percent_goal_locations = task_locations
+    total = getattr(world, "task_done_event_count", 0)
+    needed = math.ceil(total * clamp(percentage, 1, 100) / 100)
+    return state.count(TASK_DONE_EVENT, player) >= needed
 
-    needed = math.ceil(len(task_locations) * clamp(percentage, 1, 100) / 100)
-
-    reachable = 0
-    for location in task_locations:
-        if location.can_reach(state):
-            reachable += 1
-            if reachable >= needed:
-                return True
-    return reachable >= needed
