@@ -168,7 +168,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
                 survivor_limit = 3
                 survivor_limit += game["survivoramount"]
 
-        removed_characters = get_option_value(multiworld, player, "removed_characters") if len(get_option_value(multiworld, player, "removed_characters")) < survivor_limit else multiworld.random.sample(survivor_limit, len(get_option_value(multiworld, player, "removed_characters")))
+        removed_characters = get_option_value(multiworld, player, "removed_characters") if len(get_option_value(multiworld, player, "removed_characters")) < survivor_limit else multiworld.random.sample(len(get_option_value(multiworld, player, "removed_characters")), survivor_limit)
         # Remove any locations that are not in locations_to_keep and not in any special categorys
         for location in location_table:
             if location["name"] not in locations_to_keep and not any(category in location["category"] for category in sacred_categories) and location["name"] not in locationNamesToRemove:
