@@ -101,7 +101,7 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
             games_disabled += 1
 
     if games_disabled == len(games):  # every game is off (works however many games are in get_games)
-        raise OptionError("Turn on a game stupid bitch")
+        raise OptionError("Please enable at least 1 or more games")
         
     pass
 
