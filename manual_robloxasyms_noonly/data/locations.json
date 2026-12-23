@@ -775,7 +775,7 @@
         "Forsaken",
         "Forsaken - Elliot Tasks"
       ],
-      "requires": "|Forsaken - Elliot|"
+      "requires": "|Forsaken - Elliot| OR |Forsaken - Elliot - Pizza Toss|"
     },
     {
       "name": "As Elliot, Heal a teammate 10 times",

@@ -17,6 +17,7 @@ from ..Data import game_table, item_table, location_table, region_table
 from ..Helpers import is_option_enabled, get_option_value, format_state_prog_items_key, ProgItemsCat, remove_specific_item
 
 # calling logging.info("message") anywhere below in this file will output the message to both console and log file
+import copy
 import logging
 import random
 import re
@@ -336,12 +337,13 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
 
     # Change the requires of each location to require both the Survivor and their respective Moves for the location to be in logic
     if get_option_value(multiworld, player, "move_sanity") == 3:
-                for location in location_table[4:]:
-                    location["requires"] = location["requires"].replace("OR", "AND", 1)
-                    location["requires"] = location["requires"].replace("(", "")
-                    location["requires"] = location["requires"].replace(")", "")
-    for location in location_table:
-        logging.info(location["requires"])
+        world.location_table = copy.deepcopy(world.location_table)
+        for location in world.location_table:
+            if location.get("victory") or not isinstance(location.get("requires"), str):
+                continue
+            location["requires"] = location["requires"].replace("OR", "AND", 1)
+            location["requires"] = location["requires"].replace("(", "")
+            location["requires"] = location["requires"].replace(")", "")
     return item_pool
 
 # The item pool after starting items are processed but before filler is added, in case you want to see the raw item pool at that stage
