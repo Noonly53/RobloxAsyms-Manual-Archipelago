@@ -2,6 +2,7 @@
 from typing import Any
 from worlds.AutoWorld import World
 from BaseClasses import MultiWorld, CollectionState, Item
+from Options import OptionError
 
 # Object classes from Manual -- extending AP core -- representing items and locations that are used in generation
 from ..Items import ManualItem
@@ -45,7 +46,7 @@ def get_games(multiworld: MultiWorld, player: int) -> list[dict]:
     because Universal Tracker only applies the real options from slot data AFTER before_generate_early runs
     (so a list built there would have every game turned off), and so two players of this game don't share one list.
     """
-    movesanity = get_option_value(multiworld, player, "movesanity")
+    movesanity = get_option_value(multiworld, player, "move_sanity")
     return [
         {
             "name": "Forsaken",
@@ -63,18 +64,6 @@ def get_games(multiworld: MultiWorld, player: int) -> list[dict]:
             "name": "OM",
             "option": get_option_value(multiworld, player, "playing_om"),
             "survivoramount": 3 if movesanity else 1,
-            "killeramount": 1
-        },
-        {
-            "name": "JOMA",
-            "option": get_option_value(multiworld, player, "playing_joma"),
-            "survivoramount": 2,
-            "killeramount": 1
-        },
-        {
-            "name": "OM",
-            "option": get_option_value(multiworld, player, "playing_om"),
-            "survivoramount": 2 if movesanity else 1,
             "killeramount": 1
         },
         {
@@ -103,7 +92,14 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
     # the games list is built by get_games() wherever it's needed, so it always uses this player's final options
-    
+
+    for game in get_games(multiworld, player):
+        if not game["option"]:
+            games_disabled += 1
+
+    if games_disabled == 6:
+        raise OptionError("Turn on a game stupid bitch")
+        
     pass
 
 # Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.
