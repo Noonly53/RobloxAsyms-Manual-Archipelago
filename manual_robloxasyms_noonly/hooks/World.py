@@ -163,11 +163,17 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
                         locations_to_keep.extend(world.random.sample(locations_in_category, world.random.randint(3, len(locations_in_category))))
                         pass
 
+        for game in get_games(multiworld, player):
+            if game["option"]
+            survivor_limit = 3
+            survivor_limit += game["survivoramount"]
+
+        removed_characters = get_option_value(multiworld, player, "removed_characters") if len(get_option_value(multiworld, player, "removed_characters") < survivor_limit) else multiworld.random.sample(survivor_limit, len(get_option_value(multiworld, player, "removed_characters")))
         # Remove any locations that are not in locations_to_keep and not in any special categorys
         for location in location_table:
             if location["name"] not in locations_to_keep and not any(category in location["category"] for category in sacred_categories) and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
-            if any(character in location["requires"] for character in get_option_value(multiworld, player, "removed_characters")) and location["name"] not in locationNamesToRemove:
+            if any(character in location["requires"] for character in removed_characters) and location["name"] not in locationNamesToRemove:
                 locationNamesToRemove.append(location["name"])
 
         # Gensanity Amount Editing
