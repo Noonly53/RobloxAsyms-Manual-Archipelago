@@ -94,19 +94,22 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     """
     # the games list is built by get_games() wherever it's needed, so it always uses this player's final options
 
+    
+        
+    pass
+
+# Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.
+def before_create_regions(world: World, multiworld: MultiWorld, player: int):
+
     games = get_games(multiworld, player)
     games_disabled = 0
     for game in games:
         if not game["option"]:
             games_disabled += 1
 
-    if games_disabled == len(games):  # every game is off (works however many games are in get_games)
+    if games_disabled == len(games):
         raise OptionError("Please enable at least 1 or more games")
-        
-    pass
-
-# Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.
-def before_create_regions(world: World, multiworld: MultiWorld, player: int):
+    
     pass
 
 # Called after regions and locations are created, in case you want to see or modify that information. Victory location is included.
