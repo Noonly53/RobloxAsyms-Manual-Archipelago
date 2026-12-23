@@ -8,7 +8,37 @@
       "category": [
         "Win Button"
       ],
-      "requires": "|Wintoken:5|"
+      "requires": "{OptionCount(Wintoken, wintoken_amount)}"
+    },
+    {
+      "name": "Win - Completionist",
+      "desc": "Complete 70% of your tasks",
+      "region": "Survivor Tasks",
+      "victory": true,
+      "category": [
+        "Win Button"
+      ],
+      "requires": "{percentOfTasks(70)}"
+    },
+    {
+      "name": "Win - Completionist+",
+      "desc": "Complete 90% of your tasks",
+      "region": "Survivor Tasks",
+      "victory": true,
+      "category": [
+        "Win Button"
+      ],
+      "requires": "{percentOfTasks(90)}"
+    },
+    {
+      "name": "Win - Collect 70% of Survivors",
+      "desc": "Collect 70% of Survivors in the multiworld",
+      "region": "Survivor Tasks",
+      "victory": true,
+      "category": [
+        "Win Button"
+      ],
+      "requires": "|@All Survivors:70%|"
     },
     {
       "name": "As Noob, Stay in chase for a full minute",

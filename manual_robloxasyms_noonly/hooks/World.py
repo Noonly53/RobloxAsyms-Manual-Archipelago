@@ -230,7 +230,14 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
         if any(character in item["name"] for character in world.options.removed_characters.value) and item["name"] not in removed_items:
             item_config.pop(item["name"], None)
             removed_items.append(item["name"])
-            
+
+    # Remove Killers if the slider is equal to 0
+    if get_option_value(multiworld, player, "tasks_per_killer"):
+        for item in item_table:
+            if "All Killers" in item.get("category", []) and item["name"] not in removed_items:
+                item_config.pop(item["name"], None),
+                removed_items.append(item["name"])
+    
     item_config["Wintoken"] = world.options.wintoken_amount.value + 5
 
     if get_option_value(multiworld, player, "goal") != 0:
@@ -240,12 +247,6 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
 
 # The item pool before starting items are processed, in case you want to see the raw item pool at that stage
 def before_create_items_starting(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
-
-    # Edit wintoken required amount
-    for location in location_table:
-        if location["name"] == "Win - Collect your necessary Wintokens":  # only the Wintoken goal, not the Completionist one
-            location["requires"] = f"|Wintoken:{get_option_value(multiworld, player, "wintoken_amount")}|"
-            break
 
 
     auto_balance = is_option_enabled(multiworld, player, "auto_balance_starting_amount")
@@ -277,6 +278,9 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
 
     if killerAmount > 2:
         killerAmount = 2
+
+    if get_option_value(multiworld, player, "tasks_per_killer"):
+        killerAmount = 0
 
     #Noonotes - before create items starting (the function we in rn) runs after the before create items all, meaning we can just search for any character remaining in the item_pool.
     #Just make sure the item's category contains the All Survivors/Killers.

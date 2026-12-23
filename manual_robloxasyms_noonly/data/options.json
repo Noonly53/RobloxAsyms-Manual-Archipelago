@@ -5,13 +5,16 @@
         "goal":{
             "display_name": "Goal Type",
             "description": ["How to Goal in Asyms (yes)",
-                            "Wintokens: collect your Wintokens",
+                            "Wintokens: collect your Wintokens chosen by the slider below",
                             "Completionist: complete 70% of your tasks",
-                            "Completionist+: complete 90% of your tasks"],
+                            "Completionist+: complete 90% of your tasks",
+                            "Survivor Completionist: Collect 70% of your Survivors"],
             "aliases": {"wintokens": 0,
                         "completionist": 1,
                         "completionist+": 2,
-                        "completionist_plus": 2}
+                        "completionist_plus": 2,
+                        "survivor_completionist": 3},
+            "group": "Goal Options"
         },
         "death_link": {
             "default": false
