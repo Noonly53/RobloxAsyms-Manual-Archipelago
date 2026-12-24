@@ -1,4 +1,4 @@
-# RobloxAsyms Random Tasks Archipelago
+# RobloxAsyms Manual Archipelago
 
 <p align="center">
   <img src="./manual_robloxasyms_noonly/icons/robloxasym.png" width="400">
