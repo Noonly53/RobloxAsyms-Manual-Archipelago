@@ -2,6 +2,11 @@
     "Moves": {
         "hidden": true
     },
+    "Wintokens": {
+        "show_if_option": [
+            "goal = 0"
+        ]
+    },
     "Forsaken": {
         "hidden": true
     },
