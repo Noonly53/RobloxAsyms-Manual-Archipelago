@@ -314,23 +314,50 @@ class ManualContext(SuperContext):
 
     def is_category_shown(self, category_name: str) -> bool:
         """False if the category is hidden, or if the options listed in its
-        "yaml_option" / "show_if_option" are not set that way in this slot."""
+        "yaml_option" / "show_if_option" are not set that way in this slot.
+        Entries can be "option" (on), "!option" (off), "option:value" (a choice/number equals that value,
+        e.g. "goal:wintokens" or "goal:0"), "option:a,b" (any of those), and "!option:value" (anything but)."""
         category = self.category_table.get(category_name) or getattr(AutoWorldRegister.world_types[self.game], "category_table", {}).get(category_name, {})
         if category.get("hidden", False):
             return False
         if not self.slot_data:
             return True  # not connected yet, can't tell
         from .Helpers import format_to_valid_identifier
-        for option_name in category.get("yaml_option", []) + category.get("show_if_option", []):
-            required = not option_name.startswith("!")
-            option_name = format_to_valid_identifier(option_name.lstrip("!"))
+        for entry in category.get("yaml_option", []) + category.get("show_if_option", []):
+            required = not entry.startswith("!")
+            entry = entry.lstrip("!")
+            option_name, _, wanted = entry.partition(":")
+            option_name = format_to_valid_identifier(option_name)
             if option_name not in self.slot_data:
                 continue  # option not in slot data, leave the category visible
             value = self.slot_data[option_name]
-            enabled = value > 0 if isinstance(value, (int, float)) else bool(value)
-            if enabled != required:
+
+            if wanted:  # "option:value" form
+                matches = value in self.option_values(option_name, wanted)
+            else:       # plain "option" form: on/off
+                matches = value > 0 if isinstance(value, (int, float)) else bool(value)
+
+            if matches != required:
                 return False
         return True
+
+    def option_values(self, option_name: str, wanted: str) -> set:
+        """Turn "wintokens" / "0" / "completionist,completionist+" into the numbers slot data uses for that option."""
+        option_class = None
+        options_dataclass = getattr(AutoWorldRegister.world_types[self.game], "options_dataclass", None)
+        if options_dataclass is not None:
+            option_class = getattr(options_dataclass, "type_hints", {}).get(option_name)
+        names = getattr(option_class, "options", {})  # Choice names and aliases -> number
+        values = set()
+        for part in wanted.split(","):
+            part = part.strip().lower()
+            if part.lstrip("-").isdigit():
+                values.add(int(part))
+            elif part in names:
+                values.add(names[part])
+            elif part in ("true", "false"):
+                values.add(part == "true")
+        return values
 
     def is_event_visible(self, event_name, category_name):
         if event_name not in self.visible_events:
