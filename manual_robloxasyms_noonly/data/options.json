@@ -13,8 +13,7 @@
                         "completionist": 1,
                         "completionist+": 2,
                         "completionist_plus": 2,
-                        "survivor_completionist": 3},
-            "group": "Goal Options"
+                        "survivor_completionist": 3}
         },
         "death_link": {
             "default": false

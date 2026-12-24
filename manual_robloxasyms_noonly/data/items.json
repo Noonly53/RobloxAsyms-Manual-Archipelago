@@ -2796,6 +2796,46 @@
       "count": 5
     },
     {
+      "name": "Trap - Play a Round in First Person",
+      "category": [
+        "Traps"
+      ],
+      "trap": true,
+      "count": 1
+    },
+    {
+      "name": "Trap - No Shift-Lock for the next round",
+      "category": [
+        "Traps"
+      ],
+      "trap": true,
+      "count": 1
+    },
+    {
+      "name": "Trap - No Using Moves for 10 seconds",
+      "category": [
+        "Traps"
+      ],
+      "trap": true,
+      "count": 2
+    },
+    {
+      "name": "Trap - Lowest Sensitivity for a round",
+      "category": [
+        "Traps"
+      ],
+      "trap": true,
+      "count": 1
+    },
+    {
+      "name": "Trap - Max Sensitivity for a round",
+      "category": [
+        "Traps"
+      ],
+      "trap": true,
+      "count": 1
+    },
+    {
       "name": "Forsaken - Noob Skin - Milestones",
       "category": [
         "All Skins",

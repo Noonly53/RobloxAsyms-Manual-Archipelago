@@ -18,7 +18,6 @@
 - Die of Death
 - Outcome Memories
 - Pursuitcore
-- Break in and Steal Thingz
 - Just one More Asym
 - 99 Seconds to Survive
 
@@ -27,8 +26,9 @@
 ### Goal Options
 
 - Collect an amount of Macguffins named 'Wintokens'
-- Collect all of your Survivors and Killers
-- Complete a percentage of Challenges
+- Complete 70% of Tasks
+- Complete 90% of Tasks
+- Collect 70% of your Survivors
 
 ### Items
 
@@ -54,14 +54,28 @@
 
 ## Yaml Options
 
+### Goal Type
+
+#### Wintokens
+- Adds a selected amount of Wintokens to the item pool that are required to goal
+- The Wintokens do nothing in game, once you have the amount specified by a slider called Wintoken Amount, you have goaled
+    - The more wintokens you have, the longer your gameplay will be
+#### Completionist
+- Requires you to complete either 70% of all Locations or 90% of all Locations
+- You can track this by looking at the Win Location in the Win Button category
+#### Survivor Completionist
+- Requires you to collect 70% of your Survivors, if you want your macguffins to be impactful
+
 ### General
 
 #### Tasks Per Character
-- A slider to choose how many challenges you want to do for each character
+- Two sliders for Killers and Survivors to choose how many tasks each group of characters will have
     - Some characters don't have 10 tasks, and will generalize to their highest value
+        - This includes survivors for Die of Death, and 99 Seconds to Survive
     - There is an option to have a random amount of task for each individual character
         - As an example: Noob could have 5 tasks and 007n7 could have 3
     - These are chosen randomly, so each generation will have different tasks
+    - Setting the Killer Tasks to 0 will disable Killers in generation, meaning you will not have to play them
 
 #### Move Sanity
 - An option to change the logic of tasks for Survivors NOT KILLERS
@@ -71,7 +85,13 @@
         - For example: You can do every task for Noob if you have Noob, but only 1 task if you have Bloxy Cola
     - Both, Connected: Both the Survivors and their Moves will be included as items, however you will require the Survivor and their moves for a given location
         - Currently somewhat bugged logic, be careful with this option
-- Currently only supports Forsaken, Outcome Memories, Pursuitcore, JOMA
+- Currently supports Forsaken, Outcome Memories, Pursuitcore, JOMA
+
+#### Removed Characters
+- An option to remove specified characters from being included in generation
+    - There is a soft cap of removing 4 characters, so you can't just remove every character
+        - This cap increases for each game added
+    - Each character is formatted as: [game name] - [game character]
 
 ### Forsaken
 
@@ -79,6 +99,12 @@
 - Adds each individual Map for forsaken as a Progression Item
 - Adds a specified amount of locations for completing a Generator on each map
     - This is chosen by a seperate slider
+
+### Die of Death
+
+#### Synergies
+- Adds the Die of Death Synergies as recievable items with their own Tasks
+    - Typically off due to how rare they are
 
 ##### Credits
 ###### Noonly - Lead Programmer, Planner and Founder
