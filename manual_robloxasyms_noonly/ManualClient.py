@@ -416,13 +416,13 @@ class ManualContext(SuperContext):
             id: int = None
             desc: str = None  # the location's "desc", shown in the hover tooltip
 
-            shared_width = dp(400)  # every location button is this wide: the widest one's width, set after the list is built
+            group_width = dp(400)  # the width of the widest button in this button's category, set once the category is built
 
             def fit_width(self):
-                """Measure how wide this button's text needs it to be, then use the shared width (or its own, if that's somehow wider)."""
+                """Measure how wide this button's text needs it to be, then use its category's width (or its own, if that's somehow wider)."""
                 self.texture_update()
                 self.natural_width = self.texture_size[0] + dp(24)
-                self.width = max(TreeViewButton.shared_width, self.natural_width)
+                self.width = max(self.group_width, self.natural_width)
 
         class TreeViewScrollView(ScrollView, TreeViewNode):
             pass
@@ -773,7 +773,6 @@ class ManualContext(SuperContext):
                     self._tooltip_touch_bound = True
                 self.hide_location_tooltip()
                 self.location_buttons = []
-                TreeViewButton.shared_width = dp(400)  # recalculated below once every button exists
 
                 self.controls_panel.clear_widgets()
                 self.tracker_and_locations_panel.clear_widgets()
@@ -927,6 +926,7 @@ class ManualContext(SuperContext):
                     category_layout = GridLayout(cols=1, size_hint_y=None)
                     category_layout.bind(minimum_height = category_layout.setter('height'))
                     category_scroll.add_widget(category_layout)
+                    category_buttons = []  # this category's buttons, so they can all be made the same width
 
                     for location_id in self.listed_locations[location_category]:
                         location_button = TreeViewButton(text=self.ctx.location_names.lookup_in_game(location_id), size_hint=(None, None), height=30, width=400)
@@ -935,6 +935,7 @@ class ManualContext(SuperContext):
                         location_button.desc = self.ctx.get_location_desc(location_id) or None  # shown in the hover tooltip
                         location_button.fit_width()
                         self.location_buttons.append(location_button)
+                        category_buttons.append(location_button)
                         category_layout.add_widget(location_button)
 
                     # if this is the category that Victory is in, display the Victory button
@@ -947,13 +948,15 @@ class ManualContext(SuperContext):
                         location_button.victory = True
                         location_button.fit_width()
                         self.location_buttons.append(location_button)
+                        category_buttons.append(location_button)
                         location_button.bind(on_release=self.victory_button_callback)
                         category_layout.add_widget(location_button)
 
-                # make every location button as wide as the widest one, so the list lines up
-                TreeViewButton.shared_width = max([dp(400)] + [btn.natural_width for btn in self.location_buttons])
-                for btn in self.location_buttons:
-                    btn.width = TreeViewButton.shared_width
+                    # make every button in this category as wide as the category's widest one (only this seed's locations are listed)
+                    category_width = max([dp(400)] + [btn.natural_width for btn in category_buttons])
+                    for btn in category_buttons:
+                        btn.group_width = category_width
+                        btn.width = category_width
 
                 tracker_panel_scrollable.add_widget(tracker_panel)
                 locations_panel_scrollable.add_widget(locations_panel)

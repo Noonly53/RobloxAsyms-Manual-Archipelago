@@ -4,10 +4,10 @@
     "core": {
         "goal":{
             "display_name": "Goal Type",
-            "description": ["How to Goal in Asyms (yes)",
-                            "Wintokens: collect your Wintokens chosen by the slider below",
-                            "Completionist: complete 70% of your tasks",
-                            "Completionist+: complete 90% of your tasks",
+            "description": ["How to Goal in Asyms (hmmm yes)",
+                            "Wintokens: Collect your Wintokens chosen by the slider below",
+                            "Completionist: Complete 70% of your tasks",
+                            "Completionist+: Complete 90% of your tasks",
                             "Survivor Completionist: Collect 70% of your Survivors"],
             "aliases": {"wintokens": 0,
                         "completionist": 1,
@@ -91,6 +91,30 @@
             "default": true,
             "display_name": "Auto-balance Starting Character Amount",
             "description": "When on, the player starts with an amount of characters reletive to the amount of games played.",
+            "group": "Global Options"
+        },
+        "override_starting_killer_amount":{
+            "type": "Range",
+            "range_start": 1,
+            "default": -1,
+            "range_end": 5,
+            "values": {
+                "Disabled":-1
+            },
+            "display_name": "Override Starting Killer Amount",
+            "description": "The player starts with this amount of Killers, cannot be enabled alongside Auto-Balance Starting Character Amount",
+            "group": "Global Options"
+        }, 
+        "override_starting_survivor_amount":{
+            "type": "Range",
+            "range_start": 1,
+            "default": -1,
+            "range_end": 5,
+            "values": {
+                "Disabled":-1
+            },
+            "display_name": "Auto-balance Starting Character Amount",
+            "description": "The player starts with this amount of Survivors, cannot be enabled alongside Auto-Balance Starting Character Amount",
             "group": "Global Options"
         },
         "playing_forsaken":{

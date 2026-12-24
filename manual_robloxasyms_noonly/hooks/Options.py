@@ -124,6 +124,12 @@ def after_options_defined(options: Type[PerGameCommonOptions]):
 def before_option_groups_created(groups: dict[str, list[Type[Option[Any]]]]) -> dict[str, list[Type[Option[Any]]]]:
     # Uses the format groups['GroupName'] = [TotalCharactersToWinWith]
     groups.setdefault('Global Options', []).append(RemovedCharacters)
+
+    from ..Options import manual_options
+    goal_option = manual_options.get('goal')
+    goal_options_group = groups.setdefault('Goal Options', [])
+    if goal_option not in goal_options_group:
+            goal_options_group.insert(0, goal_option)
     return groups
 
 def after_option_groups_created(groups: list[OptionGroup]) -> list[OptionGroup]:

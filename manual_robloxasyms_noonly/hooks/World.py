@@ -171,7 +171,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
                 survivor_limit += game["survivoramount"]
 
         multiworld.worlds[player].options.removed_characters.value = get_option_value(multiworld, player, "removed_characters") if len(get_option_value(multiworld, player, "removed_characters")) < survivor_limit else multiworld.random.sample(sorted(get_option_value(multiworld, player, "removed_characters")), survivor_limit)
-        logging.info(get_option_value(multiworld, player, "removed_characters"))
+        # logging.info(get_option_value(multiworld, player, "removed_characters"))
         # Remove any locations that are not in locations_to_keep and not in any special categorys
         for location in location_table:
             if location["name"] not in locations_to_keep and not any(category in location["category"] for category in sacred_categories) and location["name"] not in locationNamesToRemove:
@@ -192,7 +192,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
                 if match and int(match.group(1)) > genAmount:
                     locationNamesToRemove.append(location["name"])
 
-    logging.info(f"Locations Removed: {locationNamesToRemove}")
+    # logging.info(f"Locations Removed: {locationNamesToRemove}")
     
     for region in multiworld.regions:
         if region.player == player:
@@ -294,6 +294,8 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
 
 
     auto_balance = is_option_enabled(multiworld, player, "auto_balance_starting_amount")
+    surv_overide = True if get_option_value(multiworld, player, "override_starting_survivor_amount") != -1 else False
+    killer_overide = True if get_option_value(multiworld, player, "override_starting_killer_amount") != -1 else False
     #Noonotes - Default values for when auto-balance is off
     survivorAmount = 2
     killerAmount = 1
@@ -325,6 +327,12 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
 
     if get_option_value(multiworld, player, "tasks_per_killer") == 0:
         killerAmount = 0
+
+    if surv_overide:
+        survivorAmount = get_option_value(multiworld, player, "override_starting_survivor_amount")
+
+    if killer_overide:
+        killerAmount = get_option_value(multiworld, player, "override_starting_killer_amount")
 
     #Noonotes - before create items starting (the function we in rn) runs after the before create items all, meaning we can just search for any character remaining in the item_pool.
     #Just make sure the item's category contains the All Survivors/Killers.
