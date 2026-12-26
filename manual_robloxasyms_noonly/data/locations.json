@@ -4164,7 +4164,7 @@
       "requires": "|DoD - Cloak|"
     },
     {
-      "name": "As Cloak, Use up all your stamina while Cloaked 3 times",
+      "name": "As Cloak, Use Cloak while at 0 Stamina 3 times",
       "region": "Survivor Tasks",
       "category": [
         "DoD",
