@@ -10715,6 +10715,52 @@
       "requires": "|99STS - Murmur|"
     },
     {
+      "name": "As Arachnid, Bite the killer 5 times",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Arachnid Tasks"
+      ],
+      "requires": "|99STS - Arachnid|"
+    },
+    {
+      "name": "As Arachnid, Jump off a Friend onto the Killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Arachnid Tasks"
+      ],
+      "requires": "|99STS - Arachnid|"
+    },
+    {
+      "name": "As Arachnid, Escape the Killer by jumping on walls",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Arachnid Tasks"
+      ],
+      "requires": "|99STS - Arachnid|"
+    },
+    {
+      "name": "As Arachnid, Jump on two walls then the Killer",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Arachnid Tasks"
+      ],
+      "requires": "|99STS - Arachnid|"
+    },
+    {
+      "name": "As Arachnid, Cancel a Killer's move with Bite",
+      "region": "Survivor Tasks",
+      "category": [
+        "99STS",
+        "99STS - Arachnid Tasks",
+        "Final Task"
+      ],
+      "requires": "|99STS - Arachnid|"
+    },
+    {
       "name": "As Vernon, Kill a Survivor with Kneecaps",
       "region": "Killer Tasks",
       "category": [
@@ -10869,6 +10915,15 @@
       "requires": "|99STS - Emory|"
     },
     {
+      "name": "As Emory, Hit 2 or more Survivors with one Reverie usage",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Emory Tasks"
+      ],
+      "requires": "|99STS - Emory|"
+    },
+    {
       "name": "As Emory, Have a Survivor escape the Hereafter",
       "region": "Killer Tasks",
       "category": [
@@ -10915,7 +10970,7 @@
       "requires": "|99STS - Bloom Eye|"
     },
     {
-      "name": "As Bloom Eye, Trap a Survivor with your lanter",
+      "name": "As Bloom Eye, Trap a Survivor with your lantern 3 times",
       "region": "Killer Tasks",
       "category": [
         "99STS",
@@ -10970,6 +11025,15 @@
     },
     {
       "name": "As Bloom Eye, Hit two or more Survivors with one Full Blossom",
+      "region": "Killer Tasks",
+      "category": [
+        "99STS",
+        "99STS - Bloom Eye Tasks"
+      ],
+      "requires": "|99STS - Bloom Eye|"
+    },
+    {
+      "name": "As Bloom Eye, Hit a Survivor with Slide",
       "region": "Killer Tasks",
       "category": [
         "99STS",

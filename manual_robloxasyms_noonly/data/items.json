@@ -2745,6 +2745,15 @@
       "progression": true
     },
     {
+      "name": "99STS - Arachnid",
+      "category": [
+        "All Survivors",
+        "99STS",
+        "99STS Survivors"
+      ],
+      "progression": true
+    },
+    {
       "name": "99STS - Vernon",
       "category": [
         "All Killers",
