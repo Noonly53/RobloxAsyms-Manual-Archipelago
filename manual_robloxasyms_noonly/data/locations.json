@@ -7998,6 +7998,15 @@
       "requires": "|JOMA - Brawler| OR |JOMA - Brawler - Punch|"
     },
     {
+      "name": "As Brawler, Hit 3 different Targets with each attack of a Punch Combo",
+      "region": "Survivor Tasks",
+      "category": [
+        "JOMA",
+        "JOMA - Brawler Tasks"
+      ],
+      "requires": "|JOMA - Brawler| OR |JOMA - Brawler - Punch|"
+    },
+    {
       "name": "As Brawler, Proc an Adversary's weakpoint 3 times",
       "region": "Survivor Tasks",
       "category": [
