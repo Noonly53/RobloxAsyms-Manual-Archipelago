@@ -5972,7 +5972,7 @@
       "requires": "|OM - Blaze| OR |OM - Blaze - Roundhouse Kick / Sol Dash / Sol Boost|"
     },
     {
-      "name": "As Blaze, Send the killer away with Burning Javelin 3 Times in one round",
+      "name": "As Blaze, Send the Executioner away with Burning Javelin 3 Times in one round",
       "region": "Survivor Tasks",
       "category": [
         "OM",
@@ -5981,7 +5981,7 @@
       "requires": "|OM - Blaze| OR |OM - Blaze - Burning Javelin / Sol Flame|"
     },
     {
-      "name": "As Blaze, Push a kiler off an Edge with Burning Javelin or Sol Flame",
+      "name": "As Blaze, Push the Executioner off an Edge with Burning Javelin or Sol Flame",
       "region": "Survivor Tasks",
       "category": [
         "OM",
