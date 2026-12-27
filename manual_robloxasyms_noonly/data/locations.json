@@ -5799,7 +5799,8 @@
       "requires": "|OM - Metal Sonic| OR |OM - Metal Sonic - Destructive Charge|"
     },
     {
-      "name": "As Metal Sonic, Protect Father with Destructive Charge 3 Times",
+      "name": "As Metal Sonic, Protect one of your Caretakers with Destructive Charge 3 Times",
+      "desc": "Tails and Eggman count",
       "region": "Survivor Tasks",
       "category": [
         "OM",
