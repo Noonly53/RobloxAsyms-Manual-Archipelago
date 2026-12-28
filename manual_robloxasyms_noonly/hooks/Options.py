@@ -54,6 +54,7 @@ class RemovedCharacters(OptionSet):
         "Forsaken - Nosferatu",
         "Forsaken - Guest 666",
         "Forsaken - Azure",
+        "Forsaken - Stalker",
         "DoD - Adrenaline",
         "DoD - Banana Peel",
         "DoD - Block",
@@ -139,6 +140,7 @@ class RemovedCharacters(OptionSet):
         "99STS - Tracker",
         "99STS - Shine",
         "99STS - Murmur",
+        "99STS - Arachnid",
         "99STS - Vernon",
         "99STS - Emory",
         "99STS - Bloom Eye"

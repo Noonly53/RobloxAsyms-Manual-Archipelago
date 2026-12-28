@@ -162,7 +162,7 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
                         pass
                     elif "Final Task" in location["category"] and option == 11:
                         # If random for each is on, make it so each category has a random amount of locations based on how many locations are in the category
-                        locations_to_keep.extend(world.random.sample(locations_in_category, world.random.randint(3, len(locations_in_category) if len(locations_in_category) <= 10 else 10)))
+                        locations_to_keep.extend(world.random.sample(locations_in_category, world.random.randint(1, len(locations_in_category) if len(locations_in_category) <= 10 else 10)))
                         pass
 
         survivor_limit = 3
