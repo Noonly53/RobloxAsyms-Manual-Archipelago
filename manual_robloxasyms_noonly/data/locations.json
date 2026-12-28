@@ -1952,7 +1952,7 @@
       "requires": "|Forsaken - Azure|"
     },
     {
-      "name": "As Stalker, ",
+      "name": "As Stalker, Kill a by slamming them with Wall Climb",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1961,7 +1961,7 @@
       "requires": "|Forsaken - Stalker|"
     },
     {
-      "name": "As Stalker, ",
+      "name": "As Stalker, Hit 2+ Survivors with Mutilation",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1970,7 +1970,7 @@
       "requires": "|Forsaken - Stalker|"
     },
     {
-      "name": "As Stalker, ",
+      "name": "As Stalker, Kill 5 Survivors While in Nightfall",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1979,7 +1979,7 @@
       "requires": "|Forsaken - Stalker|"
     },
     {
-      "name": "As Stalker, ",
+      "name": "As Stalker, Land a Direct Telekenis while on a wall",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1988,7 +1988,7 @@
       "requires": "|Forsaken - Stalker|"
     },
     {
-      "name": "As Stalker, ",
+      "name": "As Stalker, Hit 3 Different Survivors with each attack of Slash",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -1997,7 +1997,7 @@
       "requires": "|Forsaken - Stalker|"
     },
     {
-      "name": "As Stalker, ",
+      "name": "As Stalker, Kill with the one of the first 2 hits of Slash",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
@@ -2006,41 +2006,42 @@
       "requires": "|Forsaken - Stalker|"
     },
     {
-      "name": "As Stalker, ",
+      "name": "As Stalker, Leap across the map to get closer to a Survivor",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Stalker Tasks"
       ],
-      "requires": "|Forsaken - Stalker|"
+      "requires": "|Forsaken - Stalkker|"
     },
     {
-      "name": "As Stalker, ",
+      "name": "As Stalker, Have a rock suspended long enough that it breaks",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Stalker Tasks"
       ],
-      "requires": "|Forsaken - Stalker|"
+      "requires": "|Forsaken - Stalkker|"
     },
     {
-      "name": "As Stalker, ",
+      "name": "As Stalker, Wall Grab back and forth repeatedly while someone watches.",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Stalker Tasks"
       ],
-      "requires": "|Forsaken - Stalker|"
+      "requires": "|Forsaken - Stalkker|"
     },
     {
-      "name": "As Stalker, ",
+      "name": "As Stalker, Activate Nightfall right before the round ends",
+      "desc": "Wait, I thought this paused the timer?",
       "region": "Killer Tasks",
       "category": [
         "Forsaken",
         "Forsaken - Stalker Tasks",
         "Final Task"
       ],
-      "requires": "|Forsaken - Stalker|"
+      "requires": "|Forsaken - Stalkker|"
     },
     {
       "name": "Brandonworks - Gen 1",
