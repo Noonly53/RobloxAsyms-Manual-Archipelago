@@ -5659,7 +5659,8 @@
       "region": "Survivor Tasks",
       "category": [
         "OM",
-        "OM - Amy Tasks"
+        "OM - Amy Tasks",
+        "Final Task"
       ],
       "requires": "|OM - Amy| OR |OM - Amy - Hammer Throw|"
     },
