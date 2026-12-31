@@ -2012,7 +2012,7 @@
         "Forsaken",
         "Forsaken - Stalker Tasks"
       ],
-      "requires": "|Forsaken - Stalkker|"
+      "requires": "|Forsaken - Stalker|"
     },
     {
       "name": "As Stalker, Have a rock suspended long enough that it breaks",
@@ -2021,7 +2021,7 @@
         "Forsaken",
         "Forsaken - Stalker Tasks"
       ],
-      "requires": "|Forsaken - Stalkker|"
+      "requires": "|Forsaken - Stalker|"
     },
     {
       "name": "As Stalker, Wall Grab back and forth repeatedly while someone watches.",
@@ -2030,7 +2030,7 @@
         "Forsaken",
         "Forsaken - Stalker Tasks"
       ],
-      "requires": "|Forsaken - Stalkker|"
+      "requires": "|Forsaken - Stalker|"
     },
     {
       "name": "As Stalker, Activate Nightfall right before the round ends",
@@ -2041,7 +2041,7 @@
         "Forsaken - Stalker Tasks",
         "Final Task"
       ],
-      "requires": "|Forsaken - Stalkker|"
+      "requires": "|Forsaken - Stalker|"
     },
     {
       "name": "Brandonworks - Gen 1",
