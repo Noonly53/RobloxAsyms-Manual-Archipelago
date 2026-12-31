@@ -53,37 +53,43 @@ def get_games(multiworld: MultiWorld, player: int) -> list[dict]:
             "name": "Forsaken",
             "option": get_option_value(multiworld, player, "playing_forsaken"),
             "survivoramount": 2 if movesanity else 1,
-            "killeramount": 1
+            "killeramount": 1,
+            "startingskins": 20
         },
         {
             "name": "DoD",
             "option": get_option_value(multiworld, player, "playing_dod"),
             "survivoramount": 1,
-            "killeramount": 1
+            "killeramount": 1,
+            "startingskins": 5
         },
         {
             "name": "OM",
             "option": get_option_value(multiworld, player, "playing_om"),
             "survivoramount": 3 if movesanity else 1,
-            "killeramount": 1
+            "killeramount": 1,
+            "startingskins": 0
         },
         {
             "name": "PS",
             "option": get_option_value(multiworld, player, "playing_ps"),
             "survivoramount": 2 if movesanity else 1,
-            "killeramount": 1
+            "killeramount": 1,
+            "startingskins": 5
         },
         {
             "name": "JOMA",
             "option": get_option_value(multiworld, player, "playing_joma"),
             "survivoramount": 4 if movesanity else 2,
             "killeramount": 1,
+            "startingskins": 10
         },
         {
             "name": "99STS",
             "option": get_option_value(multiworld, player, "playing_99sts"),
             "survivoramount": 1,
-            "killeramount": 0
+            "killeramount": 0,
+            "startingskins": 2
         }
     ]
 
@@ -306,12 +312,14 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
         survivorAmount = 0
         killerAmount = 0
         gamesPlayed = 0
+        startingSkins = 0
 
         for game in get_games(multiworld, player):
             if game["option"]:
                 survivorAmount += game["survivoramount"]
                 killerAmount += game["killeramount"]
                 gamesPlayed += 1
+                startingSkins += game["startingskins"]
 
         # Noonotes - use this template for other games
         # if is_option_enabled(multiworld, player, "enter game name")
@@ -345,6 +353,11 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
     for character in world.random.sample(killers, min(killerAmount, len(killers))):
         remove_specific_item(item_pool, character)
         multiworld.push_precollected(character)
+
+    skins = [i for i in item_pool if "All Skins" in world.item_name_to_item[i.name].get("category", [])]
+    for skin in world.random.sample(skins, min(startingSkins, len(skins))):
+        remove_specific_item(item_pool, skin)
+        multiworld.push_precollected(skin)
 
     # Change the requires of each location to require both the Survivor and their respective Moves for the location to be in logic
     if get_option_value(multiworld, player, "move_sanity") == 3:
